@@ -110,13 +110,13 @@ function main() {
     const gridStart = sectionStart === -1 ? -1 : html.indexOf(gridOpen, sectionStart);
     if (gridStart !== -1) {
       const contentStart = gridStart + gridOpen.length;
-      const divTags = /<\\/?div\\b[^>]*>/gi;
+      const divTags = /<\/?div\b[^>]*>/gi;
       divTags.lastIndex = contentStart;
       let depth = 1;
       let closeStart = -1;
       let match;
       while ((match = divTags.exec(html)) && depth > 0) {
-        if (/^<div\\b/i.test(match[0])) depth++;
+        if (/^<div\b/i.test(match[0])) depth++;
         else depth--;
         if (depth === 0) closeStart = match.index;
       }
