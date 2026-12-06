@@ -179,3 +179,10 @@ Automated checks can help, but manual testing is still important. Test the compo
 ## Final thoughts
 
 AI can speed up the first draft of a React and Tailwind component, but the quality of the result depends on the brief and the review process. Define the component, share the project setup, describe responsive behavior and interactions, then run and test the code locally. Use the master prompt as a starting point and adapt it to your actual project rather than treating generated code as production-ready without review.
+
+## Official references
+
+- [React: Learn React](https://react.dev/learn) — official guidance on React components, props, state and application structure.
+- [Tailwind CSS: Responsive design](https://tailwindcss.com/docs/responsive-design) — official documentation for responsive utility variants and mobile-first breakpoints.
+
+Check the documentation for the versions installed in your project before using generated code. A prompt cannot verify that dependencies, APIs or configuration match your local codebase.
