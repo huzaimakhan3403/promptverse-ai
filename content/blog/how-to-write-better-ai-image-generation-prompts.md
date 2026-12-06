@@ -155,3 +155,10 @@ Before generating, check that your prompt answers these questions:
 Think of an image prompt as a short creative brief. Start with the subject, add the scene and composition, then guide lighting, color and style. Generate a first version, identify the most important mismatch and revise deliberately. A clear process is more useful than simply adding more keywords.
 
 Explore the PromptVerse AI prompt library for more starting points, and adapt every prompt to your own subject, audience and image tool.
+
+## Official references
+
+- [Midjourney: Prompt Basics](https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics) — official guidance on subjects, style, environment, lighting, color, mood and composition.
+- [Midjourney: Getting Started Guide](https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide) — current product workflow and links to image creation features.
+
+Prompt syntax and available controls differ between image-generation tools and may change over time. Check the documentation for the tool and model you use.
