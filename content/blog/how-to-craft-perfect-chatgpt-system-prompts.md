@@ -1,5 +1,5 @@
 ---
-title: "How to Craft Perfect ChatGPT System Prompts"
+title: "How to Craft Effective ChatGPT System Prompts"
 slug: "how-to-craft-perfect-chatgpt-system-prompts"
 date: "2026-11-11"
 category: "Prompt Engineering"
@@ -7,7 +7,7 @@ description: "Learn a practical framework for clear system prompts using roles, 
 featured_image: "/images/blog-system-prompts.svg"
 image_alt: "How to Craft Perfect ChatGPT System Prompts"
 draft: false
-seo_title: "How to Craft Perfect ChatGPT System Prompts | PromptVerse AI"
+seo_title: "How to Craft Effective ChatGPT System Prompts | PromptVerse AI"
 seo_description: "Build clearer ChatGPT system prompts with a reusable framework, worked examples, boundaries and a practical testing checklist."
 ---
 
