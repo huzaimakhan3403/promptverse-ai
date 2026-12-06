@@ -5,7 +5,7 @@ date: "2026-12-06"
 category: "Prompt Engineering"
 description: "A repeatable method for testing AI prompts with realistic inputs, a scoring rubric, failure analysis and revision logs—so you can judge results instead of relying on impressive-looking answers."
 draft: false
-seo_title: "How to Test and Improve AI Prompts | PromptVerse AI"
+seo_title: "How to Test and Improve AI Prompts"
 seo_description: "Learn a practical prompt-testing workflow: define success, build test cases, score outputs, diagnose failures and improve prompts without guesswork."
 image_alt: "Practical prompt testing and evaluation workflow"
 ---
