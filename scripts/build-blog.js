@@ -73,7 +73,7 @@ function article(p, posts) {
     schema.datePublished = date;
     schema.dateModified = date;
   }
-  return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
+  return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script async src="https://www.googletagmanager.com/gtag/js?id=G-9KQMHVC90N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-9KQMHVC90N");</script>' +
     '<title>' + esc(pageTitle) + '</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
     '<meta property="og:type" content="article"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + esc(imageUrl) + '">' +
     '<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">' + JSON.stringify(schema) + '</scr' + 'ipt><script src="https://cdn.tailwindcss.com"></scr' + 'ipt><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">' +
@@ -89,7 +89,7 @@ function main() {
   fs.rmSync(OUT, {recursive:true, force:true});
   fs.mkdirSync(OUT, {recursive:true});
   for (const name of fs.readdirSync(ROOT)) {
-    if (['.git','node_modules','dist','.vercel','public'].includes(name)) continue;
+    if (['.git','node_modules','dist','.vercel','public','promptverse-ai.zip','README-CMS.md'].includes(name)) continue;
     fs.cpSync(path.join(ROOT,name), path.join(OUT,name), {recursive:true});
   }
 
