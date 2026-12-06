@@ -22,7 +22,7 @@
     "id": 2,
     "title": "Viral Social Media Post Creator",
     "category": "Marketing",
-    "desc": "Writes high-converting hooks and structured posts for LinkedIn & Twitter.",
+    "desc": "Draft platform-specific social posts with clear hooks, useful structure, and a call to action that fits the audience.",
     "prompt": "Act as a viral content strategist. Write a 5-part social media post about [Topic]. Start with a powerful hook line to stop scrolling, use short scannable sentences, add 3 actionable tips, and finish with a strong call-to-action.",
     "tags": [
       "LinkedIn",
@@ -60,7 +60,7 @@
     "id": 4,
     "title": "SEO Article & Outline Generator",
     "category": "Writing",
-    "desc": "Creates complete blog posts structured to rank high on Google search.",
+    "desc": "Create a search-focused article outline and draft that addresses the reader's query with clear sections and useful supporting detail.",
     "prompt": "Act as an SEO expert. Write an engaging 1000-word article on [Insert Keyword/Topic]. Include an optimized Meta Description, H1 Title, H2/H3 Subheadings, key bullet points, and a concluding Summary with FAQ section.",
     "tags": [
       "SEO",
@@ -137,7 +137,7 @@
     "id": 102,
     "title": "High-Converting Viral Ad Copywriter",
     "category": "Marketing",
-    "desc": "Generate high-CTR marketing hooks and ad copy frameworks (AIDA/PAS) for social media campaigns.",
+    "desc": "Generate alternative ad hooks and copy frameworks such as AIDA and PAS for review and testing in a defined campaign.",
     "prompt": "Act as a world-class Direct Response Copywriter. Write 5 high-converting ad hooks and a full-length ad copy using the PAS (Problem-Agitate-Solution) framework for the following product/service. Target Audience: [Insert audience]. Product details: [Insert details]",
     "tags": [
       "Marketing",
@@ -634,7 +634,7 @@
     "id": 128,
     "title": "Landing Page Copywriting Master (AIDA)",
     "category": "Marketing",
-    "desc": "Create high-converting landing page copy from Hero section to FAQ.",
+    "desc": "Draft landing-page copy using the AIDA framework, from the hero section through benefits, proof points, and FAQs.",
     "prompt": "Act as a conversion rate optimization (CRO) copywriter. Write high-converting landing page copy for [Product/Service] using the AIDA (Attention, Interest, Desire, Action) framework. Include a punchy hero headline, subheadline, 3 core benefit blocks, and a CTA.",
     "tags": [
       "Landing Page",
@@ -1290,7 +1290,7 @@
     "id": 162,
     "title": "Product Hunt Launch Day Copy & First Comment",
     "category": "Marketing",
-    "desc": "Craft a viral Product Hunt tagline, gallery captions, and maker's first comment.",
+    "desc": "Prepare a Product Hunt tagline, gallery captions, and a maker comment that clearly explain the product and its intended audience.",
     "prompt": "Act as a top Product Hunt launch strategist. Prepare complete launch copy for my product '[Product Name]', which does '[What It Does]'. Provide: 1) A 60-character tagline, 2) Short description (260 chars), 3) 5 screenshot headline captions, and 4) An authentic Maker's First Comment that sparks upvotes and feedback.",
     "tags": [
       "Product Hunt",
@@ -1310,7 +1310,7 @@
     "id": 163,
     "title": "Viral Free Mini-Tool Lead Magnet Ideator",
     "category": "Marketing",
-    "desc": "Generate free interactive calculator/generator ideas that drive massive organic SEO traffic.",
+    "desc": "Develop practical ideas for free calculators or generators, including their audience, core function, and potential search intent.",
     "prompt": "Act as a Product-Led Growth (PLG) marketer. Suggest 5 free browser-based mini-tools or calculators I can build on my website in the '[Niche]' space to attract organic search traffic and convert visitors into users of my main offer '[Main Offer]'.",
     "tags": [
       "Engineering as Marketing",
@@ -1322,7 +1322,7 @@
       "how_to_customize": "Replace the prompt fields (Niche, Main Offer) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Product-Led Growth (PLG) marketer. Suggest 5 free browser-based mini-tools or calculators I can build on my website in the 'independent e-commerce retailers' space to attract organic search traffic and convert visitors into users of my main offer 'an appointment-booking platform for independent clinics'.",
       "expected_output": "Expect a transparent calculation or financial model with stated assumptions for viral free mini-tool lead magnet ideator. It should match this brief: generate free interactive calculator/generator ideas that drive massive organic SEO traffic and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral Free Mini-Tool Lead Magnet Ideator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Keep the tool focused on one task and make the result genuinely useful without requiring an email address. Test it with people in the intended audience, check mobile usability, and explain any assumptions behind its calculations."
     }
   },
   {
@@ -1406,7 +1406,7 @@
     "id": 168,
     "title": "Programmatic SEO Page Template Architect",
     "category": "Marketing",
-    "desc": "Design scalable pSEO landing page templates to rank for hundreds of long-tail keywords.",
+    "desc": "Plan reusable page templates for structured datasets, with guidance on unique value, search intent, and quality checks.",
     "prompt": "Act as a Programmatic SEO specialist. Design a high-converting page template for '[Niche, e.g., Best AI Tools for {Profession}]'. Define dynamic variables, H1/H2 structure, unique data blocks to avoid thin-content penalties, and internal linking logic.",
     "tags": [
       "Programmatic SEO",
@@ -1418,7 +1418,7 @@
       "how_to_customize": "Replace the prompt fields (Niche, e.g., Best AI Tools for {Profession}) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Programmatic SEO specialist. Design a high-converting page template for 'independent e-commerce retailers'. Define dynamic variables, H1/H2 structure, unique data blocks to avoid thin-content penalties, and internal linking logic.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for programmatic seo page template architect. It should match this brief: design scalable pSEO landing page templates to rank for hundreds of long-tail keywords and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Programmatic SEO Page Template Architect, map each message to a real search intent and avoid repeating keywords unnaturally; check that the page delivers the promise made by its headline."
+      "pro_tips": "Create a page only when the underlying data supports a distinct user need. Add unique, accurate information to each page, prevent near-duplicate or empty variants, and manually review representative URLs before publishing at scale."
     }
   },
   {
@@ -1710,7 +1710,7 @@
       "how_to_customize": "Replace the prompt fields (Product/App) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a SaaS retention specialist. Design a 3-step cancellation offboarding flow for 'an appointment-booking platform for independent clinics'. Include 5 multiple-choice cancellation reasons, tailored dynamic save offers for each reason (e.g., pause subscription, 30% discount, free onboarding call), and a follow-up win-back email.",
       "expected_output": "Expect a practical business document, workflow, or decision aid for customer churn win-back & cancellation flow. It should match this brief: design empathetic cancellation survey flows and win-back offers that save departing subscribers and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Customer Churn Win-Back & Cancellation Flow, use the actual customer history and published policy; acknowledge the concern clearly and never promise a refund, deadline, or action that is unconfirmed."
+      "pro_tips": "Make cancellation straightforward and ask for feedback without obstructing the user's choice. Offer a relevant alternative only when appropriate, explain its terms clearly, and honour the customer's decision and applicable cancellation rules."
     }
   },
   {
@@ -1736,7 +1736,7 @@
     "id": 185,
     "title": "Digital Product Gumroad / LemonSqueezy Sales Page",
     "category": "Business",
-    "desc": "Write high-converting product descriptions for templates, prompt packs, and Notion systems.",
+    "desc": "Draft clear product-page copy for templates, prompt packs, and digital resources, including features, limitations, and buyer FAQs.",
     "prompt": "Write a persuasive product description page for Gumroad/LemonSqueezy selling '[Digital Product Name]'. Include a benefit-driven headline, 'Who is this for?' checklist, bulleted 'What's Inside' breakdown, 3 objection-handling FAQs, and an urgent CTA.",
     "tags": [
       "Gumroad",
@@ -2463,7 +2463,7 @@
     "id": 222,
     "title": "Product Comparison & 'Best X vs Y' SEO Review Writer",
     "category": "Writing",
-    "desc": "Write unbiased, high-converting comparison articles with pros/cons tables and buyer recommendations.",
+    "desc": "Structure a balanced comparison with transparent criteria, evidence-based pros and cons, and clearly disclosed limitations.",
     "prompt": "Act as a Tech Product Reviewer. Write a comprehensive, objective comparison guide between '[Product A]' and '[Product B]' for [Target User]. Include a quick verdict summary box, a Markdown feature comparison table, pros/cons for each, and 'Who should buy which?' recommendations.",
     "tags": [
       "Affiliate SEO",
@@ -2857,7 +2857,7 @@
     "id": 242,
     "title": "App Store (ASO) & Chrome Web Store Listing Optimizer",
     "category": "Marketing",
-    "desc": "Rank higher in app and extension marketplaces with keyword-dense titles and benefit-led descriptions.",
+    "desc": "Improve app and extension listing titles, descriptions, and feature summaries while keeping claims accurate and relevant.",
     "prompt": "Act as an App Store Optimization (ASO) Specialist. Write an optimized listing for '[App/Extension Name]' which does '[Core Function]'. Provide: 1) Keyword-rich Title, 2) Short summary tagline, 3) Scannable feature bullets, and 4) High-intent search tags.",
     "tags": [
       "ASO",
@@ -2889,14 +2889,14 @@
       "how_to_customize": "Replace the prompt fields (Product/Website) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a User Research Lead. Create a short, high-response 5-question user survey for 'an appointment-booking platform for independent clinics' based on the Sean Ellis Product-Market Fit framework. Include multiple-choice options and open-ended follow-ups that reveal what users love most.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for customer survey & pmf (product-market fit) questions. It should match this brief: design a 5-question user feedback survey using the Sean Ellis PMF test to uncover growth levers and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Customer Survey & PMF (Product-Market Fit) Questions, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Ask about recent behaviour and specific alternatives rather than leading users toward praise. Keep questions neutral, avoid collecting unnecessary personal data, and interpret a small sample as directional feedback rather than proof of product-market fit."
     }
   },
   {
     "id": 244,
     "title": "YouTube Shorts / Reels Trend-Jacking Angle Finder",
     "category": "Marketing",
-    "desc": "Connect breaking AI or industry news to your niche for fast viral short-form reach.",
+    "desc": "Explore timely topic angles for short-form videos and assess whether each trend is relevant to the channel's audience.",
     "prompt": "Act as a Viral Content Strategist. Take this trending news/topic: '[Trending News/Tool]' and give me 5 creative ways to tie it back to my niche '[My Niche/Website]' for a 45-second Reel/Short, complete with opening hooks.",
     "tags": [
       "Trend Jacking",
@@ -2954,7 +2954,7 @@
     "id": 247,
     "title": "LinkedIn Comment-to-DM Lead Magnet Funnel",
     "category": "Marketing",
-    "desc": "Write viral LinkedIn 'Comment [WORD] and I'll send you...' posts that explode reach and leads.",
+    "desc": "Draft a LinkedIn post and follow-up message for an optional resource, with a clear offer and no misleading engagement bait.",
     "prompt": "Act as a LinkedIn Growth Hacker. Write a high-engagement post offering my free resource '[Free Resource/Tool Name]'. Include a results-backed hook, a 4-bullet preview of what's inside, and a clear 'Comment [KEYWORD] below and I'll DM it to you' CTA.",
     "tags": [
       "LinkedIn",
@@ -2973,7 +2973,7 @@
     "id": 248,
     "title": "Google AdSense & Display Ad Placement Layout Advisor",
     "category": "Marketing",
-    "desc": "Plan high-RPM, user-friendly ad placements that maximize revenue without hurting Core Web Vitals.",
+    "desc": "Review ad placement options with attention to policy, readability, mobile experience, and Core Web Vitals.",
     "prompt": "Act as a Publisher Monetization & AdOps Specialist. Recommend an optimal, policy-compliant Google AdSense / display ad layout for a '[Website Type, e.g., AI Tools & Blog Directory]' on both desktop and mobile. Specify container reservations to prevent Cumulative Layout Shift (CLS) and protect UX.",
     "tags": [
       "AdSense",
@@ -2986,7 +2986,7 @@
       "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Tools & Blog Directory) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher Monetization & AdOps Specialist. Recommend an optimal, policy-compliant Google AdSense / display ad layout for a 'AI tools and tutorial directory' on both desktop and mobile. Specify container reservations to prevent Cumulative Layout Shift (CLS) and protect UX.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for google adsense & display ad placement layout advisor. It should match this brief: plan high-RPM, user-friendly ad placements that maximize revenue without hurting Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Google AdSense & Display Ad Placement Layout Advisor, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Prioritize readable content and predictable page layout. Reserve space for ad slots, avoid placing ads where they can be mistaken for navigation or download controls, and check layout shifts and mobile usability after implementation."
     }
   },
   {
@@ -3382,7 +3382,7 @@
       "how_to_customize": "Replace the prompt fields (Old Rate, New Rate, Date) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Pricing Consultant. Write a transparent, appreciative email notifying a long-term client that my retainer/hourly rate is increasing from $$60 per hour to $$75 per hour effective the next 30 days. Highlight recent value delivered, offer a loyalty grace period, and keep the relationship strong.",
       "expected_output": "Expect a ready-to-edit email or message draft for existing client rate increase announcement email. It should match this brief: raise your freelance or retainer prices confidently without losing your best long-term clients and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Existing Client Rate Increase Announcement Email, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Explain what is changing, when it takes effect, and which existing terms remain unchanged. Give the client reasonable notice, use a respectful tone, and avoid implying that the client has agreed before they respond."
     }
   },
   {
@@ -3422,7 +3422,7 @@
       "how_to_customize": "Replace the prompt fields (Policy Topic, e.g., Responsible Workplace AI Tool Usage & Data Privacy) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an Operations & HR Policy Lead. Write a clear, jargon-free company policy on 'how a small team can use a clear, repeatable process to solve a common problem'. Include purpose, approved tools, strict confidential-data rules, quality verification steps, and real examples.",
       "expected_output": "Expect a structured policy, handbook, procedure, or scope document for plain-english employee handbook & ai usage policy. It should match this brief: draft clear, practical company guidelines for safe AI tool usage, data privacy, and remote work and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Plain-English Employee Handbook & AI Usage Policy, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Write rules employees can follow in real situations, including approved tools, information that must not be entered, review responsibilities, and where to ask for help. Flag legal or regulatory provisions for review by a qualified person."
     }
   },
   {
@@ -3501,7 +3501,7 @@
       "how_to_customize": "Replace the prompt fields (Partner Company, My Platform) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Business Development Lead. Write a concise partnership outreach email to 'a 15-person B2B software company serving independent retailers' proposing a co-marketing collaboration (e.g., newsletter swap / tool bundle / joint guide) between their audience and my platform 'LinkedIn'. Focus on mutual audience value.",
       "expected_output": "Expect a practical business document, workflow, or decision aid for partnership & co-marketing joint venture pitch. It should match this brief: propose win-win newsletter swaps, bundle deals, or co-hosted events to complementary brands and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Partnership & Co-Marketing Joint Venture Pitch, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Define the shared audience, each partner's contribution, responsibilities, timeline, costs, and success measures. Confirm permission to use each other's names or materials and agree how leads and data will be handled."
     }
   },
   {
@@ -3520,14 +3520,14 @@
       "how_to_customize": "Replace the prompt fields (Issue/Complaint) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Head of Customer Experience. Write a calm, empathetic response to an upset customer experiencing 'A project deadline moved forward while two key requirements remain unclear'. Acknowledge frustration sincerely without corporate defensiveness, explain the immediate fix/refund/credit, and restore trust.",
       "expected_output": "Expect a practical business document, workflow, or decision aid for customer support escalation & refund de-escalation. It should match this brief: turn angry customer complaints into loyal fans with empathetic, solution-first support replies and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Customer Support Escalation & Refund De-Escalation, use the actual customer history and published policy; acknowledge the concern clearly and never promise a refund, deadline, or action that is unconfirmed."
+      "pro_tips": "Acknowledge the customer's specific issue, summarize what is known, and explain the next step and expected response time only when confirmed. Follow the published refund policy and escalate cases that need authorization."
     }
   },
   {
     "id": 276,
     "title": "Competitive SWOT & Blue-Ocean Strategy Workshop",
     "category": "Business",
-    "desc": "Uncover uncontested market angles where your small business or website can dominate.",
+    "desc": "Explore competitive alternatives and potential market gaps using explicit assumptions and evidence that can be checked.",
     "prompt": "Act as a Business Strategy Consultant. Conduct a sharp SWOT analysis and Blue-Ocean Strategy assessment for '[Business/Website Idea]' in the '[Industry]' market. Identify 3 overcrowded features to eliminate and 3 high-value differentiators to double down on.",
     "tags": [
       "Strategy",
@@ -3725,7 +3725,7 @@
     "id": 286,
     "title": "Fiverr & Freelance Gig Title, SEO Tags & Package Optimizer",
     "category": "Career",
-    "desc": "Rank higher on Fiverr search with buyer-intent gig titles, 3-tier packages, and FAQ sections.",
+    "desc": "Refine freelance gig titles, tags, package descriptions, and FAQs for clarity and relevance to the service offered.",
     "prompt": "Act as a Top-Rated Fiverr Marketplace Strategist. Optimize my freelance gig offering '[Service, e.g., AI Website Integration / SEO Blog Writing]'. Provide an SEO-friendly gig title, 5 high-volume search tags, Basic/Standard/Premium tier breakdowns, and persuasive description copy.",
     "tags": [
       "Fiverr",
@@ -3998,14 +3998,14 @@
       "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Prompt Library / Tech Blog) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a 'AI prompt library and practical tech blog' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-rpm adsense layout & core web vitals protector. It should match this brief: deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-RPM AdSense Layout & Core Web Vitals Protector, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Measure page performance before and after each layout change. Reserve ad space to reduce unexpected shifts, keep ads separate from interactive controls, and do not sacrifice readability or navigation for additional placements."
     }
   },
   {
     "id": 300,
     "title": "Programmatic SEO (pSEO) Data-Driven Page Generator",
     "category": "Marketing",
-    "desc": "Architect scalable landing page templates and variable datasets to rank for thousands of long-tail search queries.",
+    "desc": "Plan data-backed page templates and variable datasets, with checks for originality, accuracy, and meaningful user value.",
     "prompt": "Act as a Programmatic SEO Director. Design a high-converting pSEO template for '[Niche, e.g., Best AI Prompts for {Profession}]'. Define dynamic CSV variables, unique data-interpolation blocks to avoid thin-content flags, internal linking logic, and FAQ schema integration.",
     "tags": [
       "Programmatic SEO",
@@ -4018,7 +4018,7 @@
       "how_to_customize": "Replace the prompt fields (Niche, e.g., Best AI Prompts for {Profession}) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Programmatic SEO Director. Design a high-converting pSEO template for 'independent e-commerce retailers'. Define dynamic CSV variables, unique data-interpolation blocks to avoid thin-content flags, internal linking logic, and FAQ schema integration.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for programmatic seo (pseo) data-driven page generator. It should match this brief: architect scalable landing page templates and variable datasets to rank for thousands of long-tail search queries and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Programmatic SEO (pSEO) Data-Driven Page Generator, map each message to a real search intent and avoid repeating keywords unnaturally; check that the page delivers the promise made by its headline."
+      "pro_tips": "Validate the source dataset, define rules for missing or outdated values, and generate pages only where each combination offers useful information. Review samples for duplication, factual errors, and thin content before indexing."
     }
   },
   {
@@ -4503,7 +4503,7 @@
     "id": 325,
     "title": "Programmatic SEO (pSEO) Dataset & Matrix Planner",
     "category": "Writing",
-    "desc": "Map out high-intent data variables and programmatic article structures for massive organic traffic scaling.",
+    "desc": "Organize useful data variables and article structures for scalable publishing, while identifying where unique information is needed.",
     "prompt": "Act as a Programmatic SEO Strategist. Build a comprehensive pSEO data matrix for the seed modifier '[Seed Modifier, e.g., Best AI Tool for {Profession} in {City}]'. Define 3 primary modifier categories, 20 variable combinations, and unique data table structures to prevent thin content flags.",
     "tags": [
       "Programmatic SEO",
@@ -4623,7 +4623,7 @@
     "id": 331,
     "title": "Zero-Budget Product Hunt Launch Strategy & Copy",
     "category": "Marketing",
-    "desc": "Dominate Product Hunt leaderboard with optimized maker comments, taglines, and hunter outreach.",
+    "desc": "Prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps.",
     "prompt": "Act as a Product Hunt launch expert. Create a complete launch day playbook for '[Product Name]': 1) 60-character catchy tagline, 2) First comment maker story, 3) Social media announcement templates, and 4) Community engagement checklist for launch day.",
     "tags": [
       "Product Hunt",
@@ -4643,7 +4643,7 @@
     "id": 332,
     "title": "Meta & TikTok UGC Ad Creative Brief Generator",
     "category": "Marketing",
-    "desc": "Write high-converting User-Generated Content briefs that creators can shoot immediately.",
+    "desc": "Create practical user-generated-content ad briefs with audience context, creative direction, required disclosures, and deliverables.",
     "prompt": "Act as a Paid Media Growth Marketer. Create a detailed UGC ad creative brief for '[Product]' targeting '[Audience]'. Include hook angles (Problem/Solution, Unboxing, Reaction), body talking points, visual overlays, and call-to-action guidelines.",
     "tags": [
       "UGC",
@@ -4663,7 +4663,7 @@
     "id": 333,
     "title": "Google AdSense High-RPM Ad Layout & Policy Optimizer",
     "category": "Marketing",
-    "desc": "Maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals.",
+    "desc": "Review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience.",
     "prompt": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
     "tags": [
       "AdSense",
@@ -4676,7 +4676,7 @@
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
       "expected_output": "Expect a structured policy, handbook, procedure, or scope document for google adsense high-rpm ad layout & policy optimizer. It should match this brief: maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Google AdSense High-RPM Ad Layout & Policy Optimizer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Check every proposed placement against current AdSense programme policies and the actual page layout. Keep ads clearly distinguishable from content and navigation, and verify performance and usability on mobile as well as desktop."
     }
   },
   {
@@ -4723,7 +4723,7 @@
     "id": 336,
     "title": "Reddit Organic Growth & Community Value Funnel",
     "category": "Marketing",
-    "desc": "Drive massive targeted traffic from Reddit subreddits without violating self-promotion rules.",
+    "desc": "Plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits.",
     "prompt": "Act as a Community Growth Marketer. Outline an organic Reddit engagement strategy for r/[Subreddit]. Provide 3 post angles that share deep educational value or lessons learned while organically positioning '[Your Tool/Resource]' as part of the solution.",
     "tags": [
       "Reddit",
@@ -4776,7 +4776,7 @@
       "how_to_customize": "Replace the prompt fields (SaaS/Digital Product) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Partner Marketing Director. Design a competitive affiliate program structure for 'an appointment-booking platform for independent clinics'. Recommend recurring commission percentages, cookie duration windows, tier bonuses, and promotional resource swipe copy for partners.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for affiliate & partner program commission structure designer. It should match this brief: design attractive recurring affiliate programs that incentivize top creators to promote your software and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Affiliate & Partner Program Commission Structure Designer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Set commission rates using realistic margins, refund rates, payment costs, and the expected customer lifetime. Document attribution windows, eligibility, payout timing, and disclosure requirements before inviting partners."
     }
   },
   {
@@ -5003,7 +5003,7 @@
     "id": 350,
     "title": "Remote Async Work Culture & Handbook Architect",
     "category": "Business",
-    "desc": "Draft clear async communication guidelines and remote team handbooks that eliminate endless meetings.",
+    "desc": "Draft practical async-work guidelines covering documentation, response expectations, decision ownership, and team coordination.",
     "prompt": "Act as a Remote Work Operations Lead. Write a concise asynchronous work policy for distributed teams covering communication tools (Slack vs Notion vs Loom), expected response time SLAs, meeting reduction rules, and deep-work protection blocks.",
     "tags": [
       "Remote Work",
@@ -5016,7 +5016,7 @@
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Remote Work Operations Lead. Write a concise asynchronous work policy for distributed teams covering communication tools (Slack vs Notion vs Loom), expected response time SLAs, meeting reduction rules, and deep-work protection blocks.",
       "expected_output": "Expect a structured policy, handbook, procedure, or scope document for remote async work culture & handbook architect. It should match this brief: draft clear async communication guidelines and remote team handbooks that eliminate endless meetings and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Remote Async Work Culture & Handbook Architect, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Set clear expectations for response times, documentation, decision ownership, meeting use, and escalation. Include examples across time zones and distinguish urgent communication from routine updates."
     }
   }
 ]
