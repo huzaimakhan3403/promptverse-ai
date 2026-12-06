@@ -5460,7 +5460,7 @@ Finish with exact file names, where each change belongs, and a practical test ch
 
         function runTokenEstimator() {
             const text = document.getElementById('tokenInput').value;
-            const words = text.trim() ? text.trim().split(/\\s+/).length : 0;
+            const words = text.trim() ? text.trim().split(/\s+/).length : 0;
             const tokens = Math.ceil(words * 1.33);
             const rate = Number(document.getElementById('tokenRate').value);
             const cost = Number.isFinite(rate) && rate > 0 ? (tokens / 1000000) * rate : null;
