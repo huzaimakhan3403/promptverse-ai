@@ -42,7 +42,7 @@ function cards(posts) {
       '<a href="' + url + '" class="text-indigo-400 font-semibold text-sm">Read article <i class="fa-solid fa-arrow-right ml-1"></i></a></div></article>';
   }).join('\n');
 }
-function article(p) {
+function article(p, posts) {
   const url = BASE + '/blog/' + p.slug + '.html';
   const title = p.seo_title || p.title;
   const pageTitle = /\s\|\sPromptVerse AI$/i.test(title) ? title : title + ' | PromptVerse AI';
@@ -129,7 +129,7 @@ function main() {
   for (const p of posts) {
     const file = path.join(OUT,'blog',p.slug+'.html');
     fs.mkdirSync(path.dirname(file),{recursive:true});
-    fs.writeFileSync(file,article(p));
+    fs.writeFileSync(file,article(p, posts));
   }
   const sitemapPath = path.join(OUT,'sitemap.xml');
   if (fs.existsSync(sitemapPath)) {
