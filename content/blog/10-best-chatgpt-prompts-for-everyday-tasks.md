@@ -154,3 +154,10 @@ ChatGPT can help create drafts and organize ideas, but its output should not be 
 ## Key takeaway
 
 Save the templates that match tasks you repeat, then adapt them to the situation. Clear context, realistic constraints and a review step usually make a prompt more useful than adding extra adjectives or demanding a “perfect” answer. Explore the PromptVerse AI library for more starting points, and keep only the instructions that genuinely improve your workflow.
+
+## Official references
+
+- [OpenAI: Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt) — guidance on writing clear instructions and refining prompts.
+- [ChatGPT: Prompting guide](https://learn.chatgpt.com/docs/prompting) — examples for everyday tasks, adding context and describing the result you need.
+
+Provider features and settings can change. Check the current documentation for the product and plan you use.
