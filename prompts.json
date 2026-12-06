@@ -60,19 +60,19 @@
     "id": 4,
     "title": "SEO Article & Outline Generator",
     "category": "Writing",
-    "desc": "Create a search-focused article outline and draft that addresses the reader's query with clear sections and useful supporting detail.",
-    "prompt": "Act as an SEO expert. Write an engaging 1000-word article on [Insert Keyword/Topic]. Include an optimized Meta Description, H1 Title, H2/H3 Subheadings, key bullet points, and a concluding Summary with FAQ section.",
+    "desc": "Create a search-focused article outline and draft that answers the reader's query with useful sections and supporting detail.",
+    "prompt": "Act as an SEO content editor. Draft an article about [Topic] for [Target Reader]. Start by identifying the likely search intent, then create a useful outline with an H1, logical H2/H3 sections, a concise meta description, practical examples and an FAQ. Use only facts and sources supplied or clearly identified for verification. Do not promise search rankings or invent statistics, citations or expertise.",
     "tags": [
       "SEO",
       "Blogging",
       "Writing"
     ],
     "guide": {
-      "when_to_use": "Use SEO Article & Outline Generator when you need to create complete blog posts structured to rank high on Google search. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when planning an article around a clearly defined reader question and search intent.",
       "how_to_customize": "Replace the prompt fields (Insert Keyword/Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an SEO expert. Write an engaging 1000-word article on a practical guide to improving search visibility for a small business website. Include an optimized Meta Description, H1 Title, H2/H3 Subheadings, key bullet points, and a concluding Summary with FAQ section.",
-      "expected_output": "Expect a structured written draft or research synthesis for seo article & outline generator. It should create complete blog posts structured to rank high on Google search and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For SEO Article & Outline Generator, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
+      "example_input": "Draft an article for first-time small-business owners explaining how to create a simple website content plan. Include an outline, practical examples, an FAQ and a short list of claims that need sources.",
+      "expected_output": "A structured article brief or draft with clear headings, practical explanations, a meta description and questions to verify. Search performance is not guaranteed.",
+      "pro_tips": "Review the search intent, compare the outline with reliable sources, and make sure each section adds information the reader cannot get from a generic introduction."
     }
   },
   {
@@ -311,19 +311,19 @@
     "id": 111,
     "title": "High-Converting Cold Email Sequence",
     "category": "Marketing",
-    "desc": "Generate a 3-step B2B cold outreach email sequence that gets replies without sounding spammy.",
-    "prompt": "Write a 3-email B2B cold outreach sequence targeting [Job Title] at [Company Type] to pitch [Product/Service]. Email 1 should focus on a specific pain point and be under 100 words. Email 2 (3 days later) should share a quick case study/metric. Email 3 (7 days later) should be a polite breakup email.",
+    "desc": "Draft a three-email B2B outreach sequence with relevant, respectful follow-ups.",
+    "prompt": "Write a 3-email B2B outreach sequence for [Product/Service], targeting [Job Title] at [Company Type]. Keep the first email under 100 words, make the value proposition specific, and use a polite follow-up after 3 days and a final close-the-loop message after 7 days. Use case studies, customer results or metrics only when I provide verifiable details; otherwise use a useful observation without inventing proof.",
     "tags": [
       "Cold Email",
       "B2B",
       "Outreach"
     ],
     "guide": {
-      "when_to_use": "Use High-Converting Cold Email Sequence when you need a deliverable for this brief: Generate a 3-step B2B cold outreach email sequence that gets replies without sounding spammy. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when you have a clearly defined B2B offer and want a short, respectful outreach sequence.",
       "how_to_customize": "Replace the prompt fields (Job Title, Company Type, Product/Service) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Write a 3-email B2B cold outreach sequence targeting Junior Product Manager at a growing B2B SaaS company to pitch an appointment-booking platform for independent clinics. Email 1 should focus on a specific pain point and be under 100 words. Email 2 (3 days later) should share a quick case study/metric. Email 3 (7 days later) should be a polite breakup email.",
-      "expected_output": "Expect a ready-to-edit email or message draft for high-converting cold email sequence. It should match this brief: generate a 3-step B2B cold outreach email sequence that gets replies without sounding spammy and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-Converting Cold Email Sequence, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "example_input": "Write a three-email sequence for a scheduling platform aimed at clinic operations managers. I have no customer case studies yet, so do not invent metrics or testimonials.",
+      "expected_output": "Three concise emails with a clear purpose, one relevant offer and a low-pressure next step. Any evidence-based claim should come from information supplied by the user.",
+      "pro_tips": "Personalize each opening with a verified detail, keep one clear offer, and make the reply request easy to answer."
     }
   },
   {
@@ -615,19 +615,19 @@
     "id": 127,
     "title": "Long-Form eBook Chapter Writer",
     "category": "Writing",
-    "desc": "Draft comprehensive, engaging book chapters with real-world case studies and actionable takeaways.",
-    "prompt": "Act as a professional ghostwriter. Write Chapter [Number] titled '[Chapter Title]' for a book about [Book Topic]. Use an engaging storytelling voice, include a real-world case study, and end with 3 key actionable takeaways.",
+    "desc": "Draft engaging book chapters with clearly identified examples and practical takeaways.",
+    "prompt": "Act as a professional ghostwriter. Draft Chapter [Number], titled '[Chapter Title]', for a book about [Book Topic]. Use an engaging narrative voice and end with three actionable takeaways. Include a real-world case study only when reliable source material is provided; otherwise use a clearly labelled hypothetical example. Never invent a person, event, quotation, result or statistic.",
     "tags": [
       "eBook",
       "Writing",
       "Author"
     ],
     "guide": {
-      "when_to_use": "Use Long-Form eBook Chapter Writer when you need a deliverable for this brief: Draft comprehensive, engaging book chapters with real-world case studies and actionable takeaways. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when developing a chapter with a defined audience, central idea and source material.",
       "how_to_customize": "Replace the prompt fields (Number, Chapter Title, Book Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a professional ghostwriter. Write Chapter 5 titled 'A practical beginner's guide to building better study habits' for a book about how a small team can use a clear, repeatable process to solve a common problem. Use an engaging storytelling voice, include a real-world case study, and end with 3 key actionable takeaways.",
-      "expected_output": "Expect a structured written draft or research synthesis for long-form ebook chapter writer. It should match this brief: draft comprehensive, engaging book chapters with real-world case studies and actionable takeaways and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Long-Form eBook Chapter Writer, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Draft a chapter about building consistent study habits for adult learners. Use a clearly labelled hypothetical student example because no sourced case study is provided.",
+      "expected_output": "A coherent chapter draft with a clear argument, relevant examples and three practical takeaways. Hypothetical illustrations are labelled and factual case studies are supported by supplied sources.",
+      "pro_tips": "Define the reader and the change the chapter should create. Keep examples relevant, label hypothetical scenarios, and verify any real-world claims before publication."
     }
   },
   {
@@ -938,8 +938,8 @@
     "id": 144,
     "title": "Autonomous AI Agent System Prompt Architect",
     "category": "Coding",
-    "desc": "Design deterministic system prompts with tool-calling guardrails and self-correction loops for AI agents.",
-    "prompt": "Act as an AI Systems Architect. Write a production-grade system prompt for an autonomous AI agent tasked with [Agent Role, e.g., Customer Support Triage / Research Analyst]. Include explicit tool-use decision rules, JSON output schema enforcement, hallucination guardrails, and a step-by-step chain-of-thought reasoning protocol before taking any action.",
+    "desc": "Design system prompts for AI agents with clear tool rules, output schemas and safety checks.",
+    "prompt": "Act as an AI Systems Architect. Write a system prompt for an AI agent tasked with [Agent Role]. Specify its goal, allowed and prohibited actions, available tools and when to use them, input validation, output schema, privacy boundaries, error handling, escalation rules and test cases. Require a concise rationale summary and verifiable checks, not hidden chain-of-thought. Include safeguards against unsupported claims and unauthorized actions.",
     "tags": [
       "AI Agents",
       "System Prompt",
@@ -947,11 +947,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Autonomous AI Agent System Prompt Architect when you need a deliverable for this brief: Design deterministic system prompts with tool-calling guardrails and self-correction loops for AI agents. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when designing an agent that can use tools or take multi-step actions and needs explicit boundaries.",
       "how_to_customize": "Replace the prompt fields (Agent Role, e.g., Customer Support Triage / Research Analyst) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an AI Systems Architect. Write a production-grade system prompt for an autonomous AI agent tasked with Customer Support Triage. Include explicit tool-use decision rules, JSON output schema enforcement, hallucination guardrails, and a step-by-step chain-of-thought reasoning protocol before taking any action.",
-      "expected_output": "Expect a code implementation or technical design with validation steps for autonomous ai agent system prompt architect. It should match this brief: design deterministic system prompts with tool-calling guardrails and self-correction loops for AI agents and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Autonomous AI Agent System Prompt Architect, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "example_input": "Create a system prompt for a customer-support triage agent. It may classify tickets and draft replies but must ask a human before issuing refunds, changing account details or sending messages.",
+      "expected_output": "A structured system prompt with tool-use rules, clear permission boundaries, output requirements, failure handling and test cases. It should not request private hidden reasoning.",
+      "pro_tips": "List every tool and its permissions, define which actions require human approval, and test refusal, ambiguity, tool failure and prompt-injection cases."
     }
   },
   {
@@ -1136,8 +1136,8 @@
     "id": 154,
     "title": "Faceless YouTube Shorts & Reels Automation Script",
     "category": "Writing",
-    "desc": "Write fast-paced 60-second vertical video scripts paired with AI voiceover and visual prompts.",
-    "prompt": "Act as a viral faceless video producer. Write a 60-second script about '[Topic]' engineered for 90%+ average percentage viewed. Format as a two-column table: Column 1 = Punchy Voiceover Narration (140 words max); Column 2 = Exact AI Image/Video generation prompt for each 4-second scene.",
+    "desc": "Create a 60-second vertical video script with narration and scene-by-scene visual prompts.",
+    "prompt": "Act as a short-form video producer. Write a 60-second script about '[Topic]' for [Audience]. Use a clear opening, one main idea, a logical progression and a concise ending. Format it as a two-column table: voiceover narration (about 120–140 words maximum) and a visual prompt for each scene. Aim for clear pacing and viewer value; do not promise a particular retention rate or virality.",
     "tags": [
       "Faceless Video",
       "YouTube Shorts",
@@ -1145,19 +1145,19 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Faceless YouTube Shorts & Reels Automation Script when you need a deliverable for this brief: Write fast-paced 60-second vertical video scripts paired with AI voiceover and visual prompts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when turning one focused idea into a short vertical video with a practical visual plan.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a viral faceless video producer. Write a 60-second script about 'practical ways small businesses can use AI responsibly' engineered for 90%+ average percentage viewed. Format as a two-column table: Column 1 = Punchy Voiceover Narration (140 words max); Column 2 = Exact AI Image/Video generation prompt for each 4-second scene.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for faceless youtube shorts & reels automation script. It should match this brief: write fast-paced 60-second vertical video scripts paired with AI voiceover and visual prompts and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Faceless YouTube Shorts & Reels Automation Script, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Create a 60-second explainer about three ways a small business can use AI responsibly. Keep claims factual and include a visual idea for each scene.",
+      "expected_output": "A concise spoken script and a scene-by-scene visual plan that fit the requested duration and audience. Performance metrics are not guaranteed.",
+      "pro_tips": "Keep one central message, make the first seconds clearly relevant, use visuals that explain rather than distract, and check timing by reading the script aloud."
     }
   },
   {
     "id": 155,
     "title": "AI Search (GEO) Answer-Engine Optimizer",
     "category": "Writing",
-    "desc": "Structure articles so ChatGPT, Perplexity, and Google AI Overviews cite your website as the top source.",
-    "prompt": "Act as a Generative Engine Optimization (GEO) specialist. Rewrite and structure the following content on '[Topic]' so AI answer engines (Perplexity, ChatGPT Search, Google AI Overviews) prioritize citing it. Include direct 40-word answer blocks, clear statistical claims, comparison tables, and structured FAQ schema.",
+    "desc": "Improve an article's clarity and structure for readers and answer engines without promising citations or rankings.",
+    "prompt": "Act as a Generative Engine Optimization (GEO) editor. Improve the structure of the content on '[Topic]' so readers and answer engines can understand it clearly. Add a concise answer near the top, descriptive headings, definitions, useful comparisons and an FAQ where appropriate. Use statistics only when reliable sources are supplied or can be verified. Do not imply that any search or AI platform will cite, rank or recommend the page.",
     "tags": [
       "GEO",
       "AI SEO",
@@ -1165,11 +1165,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use AI Search (GEO) Answer-Engine Optimizer when you need a deliverable for this brief: Structure articles so ChatGPT, Perplexity, and Google AI Overviews cite your website as the top source. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when editing an existing article for clarity, direct answers and well-organized supporting information.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Generative Engine Optimization (GEO) specialist. Rewrite and structure the following content on 'practical ways small businesses can use AI responsibly' so AI answer engines (Perplexity, ChatGPT Search, Google AI Overviews) prioritize citing it. Include direct 40-word answer blocks, clear statistical claims, comparison tables, and structured FAQ schema.",
-      "expected_output": "Expect a structured written draft or research synthesis for ai search (geo) answer-engine optimizer. It should match this brief: structure articles so ChatGPT, Perplexity, and Google AI Overviews cite your website as the top source and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI Search (GEO) Answer-Engine Optimizer, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "example_input": "Improve a guide about responsible AI use for small businesses. Keep the original meaning, add a short answer and clear headings, and flag unsupported statistics for verification.",
+      "expected_output": "A clearer, well-structured article with direct explanations, useful headings and a list of claims requiring verification. Citations and rankings are not guaranteed.",
+      "pro_tips": "Prioritize reader usefulness, provide trustworthy sources for factual claims, and avoid adding statistics or FAQ schema that the page does not substantively support."
     }
   },
   {
@@ -4023,10 +4023,10 @@
   },
   {
     "id": 301,
-    "title": "DeepSeek R1 Reasoning Chain-of-Thought Prompt Builder",
+    "title": "DeepSeek R1 Structured Reasoning Prompt Builder",
     "category": "Coding",
-    "desc": "Engineer specialized prompts that harness advanced reasoning models for complex mathematical and logical problem solving.",
-    "prompt": "Act as an Advanced Reasoning AI Architect. Structure a reasoning prompt for [Complex Logic Problem] that forces the model to articulate explicit step-by-step chain-of-thought hypothesis generation, self-verification checkpoints, and rigorous edge-case testing before delivering the final answer.",
+    "desc": "Create checkable reasoning instructions for complex maths and logic tasks without requesting hidden chain-of-thought.",
+    "prompt": "Act as an AI reasoning-workflow designer. Create a prompt for [Complex Logic Problem] that asks the model to state assumptions, break the task into checkable steps, test edge cases, verify calculations and present a concise explanation of the method and final answer. Do not request hidden chain-of-thought or private internal reasoning.",
     "tags": [
       "DeepSeek",
       "Reasoning",
@@ -4034,11 +4034,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use DeepSeek R1 Reasoning Chain-of-Thought Prompt Builder when you need a deliverable for this brief: Engineer specialized prompts that harness advanced reasoning models for complex mathematical and logical problem solving. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when a maths, logic or analysis task needs explicit assumptions and verifiable checks.",
       "how_to_customize": "Replace the prompt fields (Complex Logic Problem) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an Advanced Reasoning AI Architect. Structure a reasoning prompt for how a small team can use a clear, repeatable process to solve a common problem that forces the model to articulate explicit step-by-step chain-of-thought hypothesis generation, self-verification checkpoints, and rigorous edge-case testing before delivering the final answer.",
-      "expected_output": "Expect a code implementation or technical design with validation steps for deepseek r1 reasoning chain-of-thought prompt builder. It should match this brief: engineer specialized prompts that harness advanced reasoning models for complex mathematical and logical problem solving and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For DeepSeek R1 Reasoning Chain-of-Thought Prompt Builder, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "example_input": "Create a prompt for checking a multi-step percentage calculation. Ask the model to show the formula, substitute the values, verify the result with an independent calculation and state any assumptions.",
+      "expected_output": "A task prompt that produces a concise, checkable explanation, explicit assumptions and a verified result without requiring hidden internal reasoning.",
+      "pro_tips": "Provide the full problem statement and known constraints. Ask for intermediate results that can be independently checked, and test boundary cases."
     }
   },
   {
