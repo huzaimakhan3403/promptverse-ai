@@ -22,19 +22,19 @@
     "id": 2,
     "title": "Viral Social Media Post Creator",
     "category": "Marketing",
-    "desc": "Draft platform-specific social posts with clear hooks, useful structure, and a call to action that fits the audience.",
-    "prompt": "Act as a viral content strategist. Write a 5-part social media post about [Topic]. Start with a powerful hook line to stop scrolling, use short scannable sentences, add 3 actionable tips, and finish with a strong call-to-action.",
+    "desc": "Draft platform-specific social posts with clear hooks, useful structure and a call to action that fits the audience.",
+    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise virality or specific reach.",
     "tags": [
       "LinkedIn",
       "Growth",
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Viral Social Media Post Creator when you need to write high-converting hooks and structured posts for LinkedIn & Twitter. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt to turn one useful idea into a short, platform-appropriate social post.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a viral content strategist. Write a 5-part social media post about practical ways small businesses can use AI responsibly. Start with a powerful hook line to stop scrolling, use short scannable sentences, add 3 actionable tips, and finish with a strong call-to-action.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for viral social media post creator. It should write high-converting hooks and structured posts for LinkedIn & Twitter and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral Social Media Post Creator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "example_input": "Draft a five-part LinkedIn post for early-career developers about reviewing AI-generated code. Include three practical checks and a thoughtful closing question.",
+      "expected_output": "A structured social post with a clear opening, useful points and a relevant call to action. Engagement and reach will depend on the audience and platform.",
+      "pro_tips": "Use a real audience question as the starting point, remove unsupported claims, and adapt the format to the platform rather than copying the same text everywhere."
     }
   },
   {
@@ -137,8 +137,8 @@
     "id": 102,
     "title": "High-Converting Viral Ad Copywriter",
     "category": "Marketing",
-    "desc": "Generate alternative ad hooks and copy frameworks such as AIDA and PAS for review and testing in a defined campaign.",
-    "prompt": "Act as a world-class Direct Response Copywriter. Write 5 high-converting ad hooks and a full-length ad copy using the PAS (Problem-Agitate-Solution) framework for the following product/service. Target Audience: [Insert audience]. Product details: [Insert details]",
+    "desc": "Generate alternative ad hooks and AIDA/PAS copy frameworks for review and testing in a defined campaign.",
+    "prompt": "Act as a direct-response copywriter. Create five distinct ad hooks and one draft using the PAS framework for [Product/Service]. Audience: [Audience]. Use only product facts, offers and customer evidence I provide. Mark any claim that needs proof, avoid fake scarcity or testimonials, and do not promise a conversion rate or sales result.",
     "tags": [
       "Marketing",
       "Copywriting",
@@ -146,11 +146,11 @@
       "Growth"
     ],
     "guide": {
-      "when_to_use": "Use High-Converting Viral Ad Copywriter when you need a deliverable for this brief: Generate high-CTR marketing hooks and ad copy frameworks (AIDA/PAS) for social media campaigns. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when preparing several honest ad-copy angles for a campaign with verified product information.",
       "how_to_customize": "Replace the prompt fields (Insert audience, Insert details) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a world-class Direct Response Copywriter. Write 5 high-converting ad hooks and a full-length ad copy using the PAS (Problem-Agitate-Solution) framework for the following product/service. Target Audience: owners of small service businesses with limited time. Product details: an appointment-booking platform for independent clinics with online scheduling and reminders",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-converting viral ad copywriter. It should match this brief: generate high-CTR marketing hooks and ad copy frameworks (AIDA/PAS) for social media campaigns and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-Converting Viral Ad Copywriter, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "example_input": "Create ad hooks for a bookkeeping service aimed at freelancers. The only verified facts are the services offered and the published price; do not invent customer results.",
+      "expected_output": "Several testable ad angles and a draft PAS advertisement grounded in the supplied facts, with unsupported claims flagged for review.",
+      "pro_tips": "Check every benefit against the actual offer, keep the call to action clear, and test variations using real campaign data."
     }
   },
   {
@@ -558,19 +558,19 @@
     "id": 124,
     "title": "Viral TikTok & Reels Hook Generator",
     "category": "Writing",
-    "desc": "Hook viewers in the first 3 seconds with pattern-interrupt short-form video hooks.",
-    "prompt": "Act as a short-form video growth expert. Generate 10 high-converting pattern-interrupt hooks for TikTok and Instagram Reels about [Topic/Niche]. Group them by psychology angle (e.g., Curiosity Gap, Controversial Opinion, Secret Reveal).",
+    "desc": "Generate opening-hook options for TikTok and Reels, grouped by creative angle and audience relevance.",
+    "prompt": "Act as a short-form video editor. Generate 10 opening hooks for TikTok and Instagram Reels about [Topic/Niche] for [Audience]. Group them by angle, such as curiosity, practical tip, misconception or personal lesson. Avoid deceptive claims, fake urgency and unsupported promises. Do not guarantee views or engagement.",
     "tags": [
       "TikTok",
       "Reels",
       "Writing"
     ],
     "guide": {
-      "when_to_use": "Use Viral TikTok & Reels Hook Generator when you need a deliverable for this brief: Hook viewers in the first 3 seconds with pattern-interrupt short-form video hooks. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when you have a useful video topic and need several distinct opening approaches.",
       "how_to_customize": "Replace the prompt fields (Topic/Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a short-form video growth expert. Generate 10 high-converting pattern-interrupt hooks for TikTok and Instagram Reels about how independent creators can explain a useful idea in a short video. Group them by psychology angle (e.g., Curiosity Gap, Controversial Opinion, Secret Reveal).",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for viral tiktok & reels hook generator. It should match this brief: hook viewers in the first 3 seconds with pattern-interrupt short-form video hooks and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral TikTok & Reels Hook Generator, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "example_input": "Generate hooks for a short video explaining how to organize research notes. Audience: university students. Keep each hook accurate and specific.",
+      "expected_output": "A set of varied opening lines grouped by creative angle, ready for editorial selection and testing.",
+      "pro_tips": "Choose a hook that accurately reflects the video, deliver on its promise quickly, and compare performance using your own analytics."
     }
   },
   {
@@ -634,38 +634,38 @@
     "id": 128,
     "title": "Landing Page Copywriting Master (AIDA)",
     "category": "Marketing",
-    "desc": "Draft landing-page copy using the AIDA framework, from the hero section through benefits, proof points, and FAQs.",
-    "prompt": "Act as a conversion rate optimization (CRO) copywriter. Write high-converting landing page copy for [Product/Service] using the AIDA (Attention, Interest, Desire, Action) framework. Include a punchy hero headline, subheadline, 3 core benefit blocks, and a CTA.",
+    "desc": "Draft landing-page copy using the AIDA framework, from the hero section through benefits, proof points and FAQs.",
+    "prompt": "Act as a conversion copywriter. Draft landing-page copy for [Product/Service] using the AIDA framework. Include a headline, subheadline, three benefit sections, evidence or proof points supplied by me, FAQs and a clear call to action. Do not invent testimonials, features, guarantees or performance results. Flag claims that need substantiation.",
     "tags": [
       "Landing Page",
       "CRO",
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Landing Page Copywriting Master (AIDA) when you need a deliverable for this brief: Create high-converting landing page copy from Hero section to FAQ. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when planning a landing page for a clearly defined product or service.",
       "how_to_customize": "Replace the prompt fields (Product/Service) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a conversion rate optimization (CRO) copywriter. Write high-converting landing page copy for an appointment-booking platform for independent clinics using the AIDA (Attention, Interest, Desire, Action) framework. Include a punchy hero headline, subheadline, 3 core benefit blocks, and a CTA.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for landing page copywriting master (aida). It should match this brief: create high-converting landing page copy from Hero section to FAQ and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Landing Page Copywriting Master (AIDA), test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "example_input": "Draft a landing page for an online appointment-booking service. Use only the supplied feature list and pricing; leave customer testimonials out because none are available.",
+      "expected_output": "A structured landing-page draft with a clear value proposition, grounded benefits, FAQs and a relevant call to action.",
+      "pro_tips": "Make the page specific to the visitor's problem, verify every product claim, and test copy changes against a measurable baseline."
     }
   },
   {
     "id": 129,
     "title": "Twitter / X Thread Virality Generator",
     "category": "Marketing",
-    "desc": "Turn complex ideas into engaging, thread-formatted tweets that drive engagement.",
-    "prompt": "Act as a top X (Twitter) creator. Write a 7-part thread explaining [Topic]. Tweet 1 must be a viral hook. Tweets 2-6 must deliver high-value insights with formatting and spacing. Tweet 7 must be a CTA to retweet and follow.",
+    "desc": "Turn a complex idea into a clear, scannable seven-part X thread with a useful takeaway.",
+    "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go viral.",
     "tags": [
       "Twitter",
       "Threads",
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Twitter / X Thread Virality Generator when you need a deliverable for this brief: Turn complex ideas into engaging, thread-formatted tweets that drive engagement. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when a topic can be explained through a sequence of short, connected points.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a top X (Twitter) creator. Write a 7-part thread explaining practical ways small businesses can use AI responsibly. Tweet 1 must be a viral hook. Tweets 2-6 must deliver high-value insights with formatting and spacing. Tweet 7 must be a CTA to retweet and follow.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for twitter / x thread virality generator. It should match this brief: turn complex ideas into engaging, thread-formatted tweets that drive engagement and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Twitter / X Thread Virality Generator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "example_input": "Create a seven-part thread explaining how to evaluate an AI-generated answer before relying on it. Include practical checks and source links supplied by me.",
+      "expected_output": "A connected thread with a clear opening, useful middle sections and a relevant closing. Reach and engagement are not guaranteed.",
+      "pro_tips": "Keep each post focused on one point, verify factual statements, and make the opening accurately represent what follows."
     }
   },
   {
@@ -1018,8 +1018,8 @@
     "id": 148,
     "title": "Supabase Row-Level Security (RLS) Policy Writer",
     "category": "Coding",
-    "desc": "Generate bulletproof PostgreSQL RLS policies to protect user data in Supabase apps.",
-    "prompt": "Act as a Database Security Engineer. Write PostgreSQL Row-Level Security (RLS) policies for a Supabase table named `[Table Name]` with columns `[List Columns]`. Ensure authenticated users can only read, insert, update, and delete their own records (`auth.uid() = user_id`), while blocking all unauthorized access.",
+    "desc": "Draft PostgreSQL Row-Level Security policies with ownership checks, explicit permissions and test cases for review.",
+    "prompt": "Act as a database security engineer. Draft PostgreSQL Row-Level Security policies for a Supabase table named [Table Name] with columns [List Columns]. State assumptions about roles and ownership, write policies for the required operations, explain how auth.uid() is used, and include positive and negative test cases. Do not describe the result as secure until it has been reviewed and tested in a staging environment.",
     "tags": [
       "Supabase",
       "PostgreSQL",
@@ -1027,11 +1027,11 @@
       "Database"
     ],
     "guide": {
-      "when_to_use": "Use Supabase Row-Level Security (RLS) Policy Writer when you need a deliverable for this brief: Generate bulletproof PostgreSQL RLS policies to protect user data in Supabase apps. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when designing or reviewing RLS rules for a Supabase table with a known schema and access model.",
       "how_to_customize": "Replace the prompt fields (Table Name, List Columns) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Database Security Engineer. Write PostgreSQL Row-Level Security (RLS) policies for a Supabase table named `customer_reviews` with columns `id, user_id, rating, comment, created_at`. Ensure authenticated users can only read, insert, update, and delete their own records (`auth.uid() = user_id`), while blocking all unauthorized access.",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for supabase row-level security (rls) policy writer. It should match this brief: generate bulletproof PostgreSQL RLS policies to protect user data in Supabase apps and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Supabase Row-Level Security (RLS) Policy Writer, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "example_input": "Draft read, insert, update and delete policies for a table where authenticated users may access only rows with their own user_id. Include tests for missing and mismatched user IDs.",
+      "expected_output": "A policy draft, explicit assumptions and test cases that a developer can review and run in a safe environment.",
+      "pro_tips": "Test every role and operation, check service-role behavior, and have another developer review policies before production."
     }
   },
   {
@@ -1406,19 +1406,19 @@
     "id": 168,
     "title": "Programmatic SEO Page Template Architect",
     "category": "Marketing",
-    "desc": "Plan reusable page templates for structured datasets, with guidance on unique value, search intent, and quality checks.",
-    "prompt": "Act as a Programmatic SEO specialist. Design a high-converting page template for '[Niche, e.g., Best AI Tools for {Profession}]'. Define dynamic variables, H1/H2 structure, unique data blocks to avoid thin-content penalties, and internal linking logic.",
+    "desc": "Plan reusable page templates for structured datasets, with checks for unique information, search intent and reader value.",
+    "prompt": "Act as a programmatic SEO editor. Design a reusable page template for [Niche]. Define the data fields, page structure, source requirements, internal links and quality checks. Explain what unique information each page must provide. Do not recommend publishing pages that only swap keywords or variables, and do not promise rankings.",
     "tags": [
       "Programmatic SEO",
       "SEO",
       "Growth"
     ],
     "guide": {
-      "when_to_use": "Use Programmatic SEO Page Template Architect when you need a deliverable for this brief: Design scalable pSEO landing page templates to rank for hundreds of long-tail keywords. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when a dataset could support genuinely distinct pages that answer different user needs.",
       "how_to_customize": "Replace the prompt fields (Niche, e.g., Best AI Tools for {Profession}) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Programmatic SEO specialist. Design a high-converting page template for 'independent e-commerce retailers'. Define dynamic variables, H1/H2 structure, unique data blocks to avoid thin-content penalties, and internal linking logic.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for programmatic seo page template architect. It should match this brief: design scalable pSEO landing page templates to rank for hundreds of long-tail keywords and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "Create a page only when the underlying data supports a distinct user need. Add unique, accurate information to each page, prevent near-duplicate or empty variants, and manually review representative URLs before publishing at scale."
+      "example_input": "Plan a directory template for local public libraries using verified opening hours, services, accessibility details and official source links. Identify which records are incomplete and should not be published.",
+      "expected_output": "A reusable template and a quality gate that prevents duplicate, unsupported or low-value pages.",
+      "pro_tips": "Publish only pages with useful unique information, verify source data and review whether a single comprehensive page would serve readers better."
     }
   },
   {
@@ -1621,8 +1621,8 @@
     "id": 179,
     "title": "AI Automation Agency (AAA) Service Offer Builder",
     "category": "Business",
-    "desc": "Package high-ticket AI workflow automation services for small and mid-sized businesses.",
-    "prompt": "Act as a B2B agency consultant. Create an irresistible productized AI automation offer for '[Target Industry, e.g., Real Estate Agencies / E-commerce Brands]'. Define the exact workflow automated, setup fee, monthly retainer price, ROI guarantee, and 3 discovery call questions.",
+    "desc": "Package AI workflow automation services with clear scope, delivery assumptions, pricing and measurable success criteria.",
+    "prompt": "Act as a B2B service strategist. Create a productized AI automation offer for [Target Industry]. Define the workflow, included and excluded work, implementation steps, support boundaries, pricing assumptions, risks and three discovery questions. Estimate potential return only when I provide baseline data and show the calculation. Do not promise an ROI or guaranteed savings.",
     "tags": [
       "AI Agency",
       "Automation",
@@ -1630,11 +1630,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use AI Automation Agency (AAA) Service Offer Builder when you need a deliverable for this brief: Package high-ticket AI workflow automation services for small and mid-sized businesses. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when shaping a realistic service offer around a specific workflow and customer problem.",
       "how_to_customize": "Replace the prompt fields (Target Industry, e.g., Real Estate Agencies / E-commerce Brands) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a B2B agency consultant. Create an irresistible productized AI automation offer for 'independent e-commerce retailers'. Define the exact workflow automated, setup fee, monthly retainer price, ROI guarantee, and 3 discovery call questions.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for ai automation agency (aaa) service offer builder. It should match this brief: package high-ticket AI workflow automation services for small and mid-sized businesses and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI Automation Agency (AAA) Service Offer Builder, use the actual customer history and published policy; acknowledge the concern clearly and never promise a refund, deadline, or action that is unconfirmed."
+      "example_input": "Create an offer for automating appointment reminders for small clinics. No baseline data is available, so list the information needed before estimating savings.",
+      "expected_output": "A clear service package with scope, assumptions, risks, pricing logic and evidence needed for any business case.",
+      "pro_tips": "Start with a measurable customer problem, validate the workflow with a real client and avoid promising results that have not been demonstrated."
     }
   },
   {
@@ -1775,19 +1775,19 @@
     "id": 187,
     "title": "Upwork & Fiverr High-Win Freelance Proposal",
     "category": "Career",
-    "desc": "Write personalized, non-templated freelance bids that hook clients in the first two lines.",
-    "prompt": "Act as a Top-Rated Plus freelancer. Write a concise, high-converting proposal for this job post: '[Paste Job Post]'. Start with a specific insight or mini-audit proving I read their brief, share 1 relevant past result, outline a 3-step execution plan, and end with a low-friction question.",
+    "desc": "Write a tailored freelance proposal using the actual job brief, relevant skills and verified work examples.",
+    "prompt": "Act as a freelance proposal editor. Write a concise proposal for this job post: [Paste Job Post]. Start with a specific observation about the brief, explain the relevant skills I actually have, outline a practical approach and end with one useful question. Use past results only when I provide accurate examples. Do not invent clients, credentials, ratings or outcomes.",
     "tags": [
       "Freelancing",
       "Upwork",
       "Proposals"
     ],
     "guide": {
-      "when_to_use": "Use Upwork & Fiverr High-Win Freelance Proposal when you need a deliverable for this brief: Write personalized, non-templated freelance bids that hook clients in the first two lines. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when responding to a specific freelance listing and you can describe your real skills and availability.",
       "how_to_customize": "Replace the prompt fields (Paste Job Post) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Top-Rated Plus freelancer. Write a concise, high-converting proposal for this job post: 'Coordinated weekly project updates, documented processes, and helped resolve delivery blockers.'. Start with a specific insight or mini-audit proving I read their brief, share 1 relevant past result, outline a 3-step execution plan, and end with a low-friction question.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for upwork & fiverr high-win freelance proposal. It should match this brief: write personalized, non-templated freelance bids that hook clients in the first two lines and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Upwork & Fiverr High-Win Freelance Proposal, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "example_input": "Write a proposal for a landing-page redesign. My relevant experience is HTML, CSS and responsive layouts; I have no published client case study, so do not invent one.",
+      "expected_output": "A focused proposal that responds to the actual brief and accurately represents the freelancer's experience.",
+      "pro_tips": "Remove generic claims, mention only skills you can demonstrate and tailor the first two sentences to the client's stated need."
     }
   },
   {
@@ -2006,19 +2006,19 @@
     "id": 199,
     "title": "Landing Page Hero Section High-Converting Copy",
     "category": "Marketing",
-    "desc": "Craft hook-driven hero section headlines, subheadlines, and CTA buttons that spike conversions.",
-    "prompt": "Act as a Senior Conversion Rate Optimization (CRO) Copywriter. Write 5 high-converting hero section variations for [Product/Service]. Each variation must include a punchy outcome-driven H1 headline, a clarifying subheadline, and a compelling button CTA.",
+    "desc": "Create alternative landing-page hero headlines, subheadlines and calls to action for testing.",
+    "prompt": "Act as a conversion copy editor. Write five hero-section variations for [Product/Service]. Each should include a clear H1, a clarifying subheadline and a specific button label. Ground every benefit in the product information I provide. Avoid exaggerated outcomes, unsupported numbers and guaranteed conversion improvements.",
     "tags": [
       "CRO",
       "Landing Page",
       "Copywriting"
     ],
     "guide": {
-      "when_to_use": "Use Landing Page Hero Section High-Converting Copy when you need a deliverable for this brief: Craft hook-driven hero section headlines, subheadlines, and CTA buttons that spike conversions. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when refining the first screen of a landing page for a defined audience and offer.",
       "how_to_customize": "Replace the prompt fields (Product/Service) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Senior Conversion Rate Optimization (CRO) Copywriter. Write 5 high-converting hero section variations for an appointment-booking platform for independent clinics. Each variation must include a punchy outcome-driven H1 headline, a clarifying subheadline, and a compelling button CTA.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for landing page hero section high-converting copy. It should match this brief: craft hook-driven hero section headlines, subheadlines, and CTA buttons that spike conversions and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Landing Page Hero Section High-Converting Copy, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "example_input": "Create five hero options for a project-management tool for small design teams. Use only its verified task, calendar and file-sharing features.",
+      "expected_output": "Five distinct, evidence-based hero-section options that can be reviewed and tested against a baseline.",
+      "pro_tips": "Make the offer understandable at a glance, avoid vague superlatives and measure the effect of changes rather than assuming they improve conversions."
     }
   },
   {
@@ -2680,8 +2680,8 @@
     "id": 233,
     "title": "Google Search Console Low-CTR Title & Meta Optimizer",
     "category": "Marketing",
-    "desc": "Rewrite underperforming SEO titles and meta descriptions to double organic click-through rates.",
-    "prompt": "Act as an SEO CTR Optimization Expert. My webpage ranks on Page 1 for '[Target Keyword]' with current Title: '[Current Title]' and Meta Description: '[Current Meta]', but has a low CTR. Generate 5 high-curiosity, benefit-driven Title tags (under 60 chars) and Meta Descriptions (under 155 chars) to boost clicks.",
+    "desc": "Generate alternative SEO titles and meta descriptions for testing, without promising a specific click-through-rate increase.",
+    "prompt": "Act as an SEO editor. Review the page topic, audience, current title and meta description: [Insert Details]. Generate five accurate title options and five concise meta descriptions that reflect the page's actual content. Do not claim that the page ranks on page one unless I provide evidence, and do not promise a CTR increase. Avoid clickbait and unsupported benefits.",
     "tags": [
       "SEO",
       "Google Search Console",
@@ -2689,11 +2689,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Google Search Console Low-CTR Title & Meta Optimizer when you need a deliverable for this brief: Rewrite underperforming SEO titles and meta descriptions to double organic click-through rates. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when improving search snippets for a page whose content and search intent are already clear.",
       "how_to_customize": "Replace the prompt fields (Target Keyword, Current Title, Current Meta) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an SEO CTR Optimization Expert. My webpage ranks on Page 1 for 'AI productivity tools for small businesses' with current Title: 'Simple Project Management for Small Teams' and Meta Description: 'Manage projects, tasks, and deadlines in one clear workspace built for small teams.', but has a low CTR. Generate 5 high-curiosity, benefit-driven Title tags (under 60 chars) and Meta Descriptions (under 155 chars) to boost clicks.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for google search console low-ctr title & meta optimizer. It should match this brief: rewrite underperforming SEO titles and meta descriptions to double organic click-through rates and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Google Search Console Low-CTR Title & Meta Optimizer, map each message to a real search intent and avoid repeating keywords unnaturally; check that the page delivers the promise made by its headline."
+      "example_input": "Create title and meta options for a guide about checking AI-generated citations. The page is informational and does not offer a paid product.",
+      "expected_output": "Several accurate snippet options that communicate the page's topic and reader benefit without overstating what the article contains.",
+      "pro_tips": "Keep titles descriptive, compare changes with Search Console data over time and avoid rewriting a page solely to insert more keywords."
     }
   },
   {
@@ -2799,8 +2799,8 @@
     "id": 239,
     "title": "Viral Waitlist & Pre-Launch Referral Landing Copy",
     "category": "Marketing",
-    "desc": "Build pre-launch hype and collect qualified emails before your product or feature goes live.",
-    "prompt": "Act as a Growth Product Manager. Write high-converting pre-launch waitlist page copy for '[Upcoming Product]'. Include a curiosity-driven H1 headline, 3 early-access perks, a referral reward hook ('Invite 3 friends to unlock X'), and a welcome confirmation email.",
+    "desc": "Plan pre-launch waitlist copy and referral messaging with clear, achievable offer terms.",
+    "prompt": "Act as a product marketing editor. Draft pre-launch waitlist page copy for [Upcoming Product]. Explain what is known, who the product is for, what early access means and how sign-up data will be used. If referral rewards are included, specify realistic eligibility, limits and fulfilment terms. Do not invent scarcity, launch dates, endorsements or guaranteed outcomes.",
     "tags": [
       "Waitlist",
       "Pre-Launch",
@@ -2808,11 +2808,11 @@
       "Landing Page"
     ],
     "guide": {
-      "when_to_use": "Use Viral Waitlist & Pre-Launch Referral Landing Copy when you need a deliverable for this brief: Build pre-launch hype and collect qualified emails before your product or feature goes live. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when preparing an early-access page for a product with a clear audience and confirmed launch plan.",
       "how_to_customize": "Replace the prompt fields (Upcoming Product) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Growth Product Manager. Write high-converting pre-launch waitlist page copy for 'an appointment-booking platform for independent clinics'. Include a curiosity-driven H1 headline, 3 early-access perks, a referral reward hook ('Invite 3 friends to unlock X'), and a welcome confirmation email.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for viral waitlist & pre-launch referral landing copy. It should match this brief: build pre-launch hype and collect qualified emails before your product or feature goes live and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral Waitlist & Pre-Launch Referral Landing Copy, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "example_input": "Draft a waitlist page for a note-taking app. The launch month is not confirmed and there is no referral reward, so state those limits clearly.",
+      "expected_output": "A transparent waitlist page with a clear value proposition, sign-up expectations and accurate offer details.",
+      "pro_tips": "Collect only necessary sign-up information, explain how it will be used and publish only dates or rewards that are confirmed."
     }
   },
   {
@@ -2897,18 +2897,18 @@
     "title": "YouTube Shorts / Reels Trend-Jacking Angle Finder",
     "category": "Marketing",
     "desc": "Explore timely topic angles for short-form videos and assess whether each trend is relevant to the channel's audience.",
-    "prompt": "Act as a Viral Content Strategist. Take this trending news/topic: '[Trending News/Tool]' and give me 5 creative ways to tie it back to my niche '[My Niche/Website]' for a 45-second Reel/Short, complete with opening hooks.",
+    "prompt": "Act as a short-form content editor. Using this trend or news item supplied by me: [Trending News/Tool], suggest five ways it could be explained to [Audience/Niche] in a 45-second video. Identify what needs current verification, avoid repeating unconfirmed claims and do not promise virality or reach.",
     "tags": [
       "Trend Jacking",
       "Short-Form Video",
       "Viral"
     ],
     "guide": {
-      "when_to_use": "Use YouTube Shorts / Reels Trend-Jacking Angle Finder when you need a deliverable for this brief: Connect breaking AI or industry news to your niche for fast viral short-form reach. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when you have identified a current news item and want to decide whether it is relevant to your audience.",
       "how_to_customize": "Replace the prompt fields (Trending News/Tool, My Niche/Website) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Viral Content Strategist. Take this trending news/topic: 'a new AI-powered scheduling feature' and give me 5 creative ways to tie it back to my niche 'independent e-commerce retailers' for a 45-second Reel/Short, complete with opening hooks.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube shorts / reels trend-jacking angle finder. It should match this brief: connect breaking AI or industry news to your niche for fast viral short-form reach and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For YouTube Shorts / Reels Trend-Jacking Angle Finder, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "example_input": "Suggest short-video angles based on a verified product announcement. Mark the feature details and release availability that need checking against the official announcement.",
+      "expected_output": "Five audience-relevant video angles, each with a clear hook and a list of facts to verify before publishing.",
+      "pro_tips": "Check the date and original announcement, avoid attaching unrelated trends to your niche and skip topics that do not genuinely help your audience."
     }
   },
   {
@@ -4005,8 +4005,8 @@
     "id": 300,
     "title": "Programmatic SEO (pSEO) Data-Driven Page Generator",
     "category": "Marketing",
-    "desc": "Plan data-backed page templates and variable datasets, with checks for originality, accuracy, and meaningful user value.",
-    "prompt": "Act as a Programmatic SEO Director. Design a high-converting pSEO template for '[Niche, e.g., Best AI Prompts for {Profession}]'. Define dynamic CSV variables, unique data-interpolation blocks to avoid thin-content flags, internal linking logic, and FAQ schema integration.",
+    "desc": "Plan data-backed page templates with quality gates for originality, accuracy and meaningful user value.",
+    "prompt": "Act as a programmatic SEO editor. Design a data-backed page template for [Niche]. Define the source dataset, variable fields, unique analysis or utility each page will provide, internal links and editorial checks. Explain when a record should be excluded because information is missing or repetitive. Do not generate large sets of near-identical pages or promise search rankings.",
     "tags": [
       "Programmatic SEO",
       "SEO",
@@ -4014,11 +4014,11 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Programmatic SEO (pSEO) Data-Driven Page Generator when you need a deliverable for this brief: Architect scalable landing page templates and variable datasets to rank for thousands of long-tail search queries. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when reliable structured data can support genuinely useful pages for different user needs.",
       "how_to_customize": "Replace the prompt fields (Niche, e.g., Best AI Prompts for {Profession}) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Programmatic SEO Director. Design a high-converting pSEO template for 'independent e-commerce retailers'. Define dynamic CSV variables, unique data-interpolation blocks to avoid thin-content flags, internal linking logic, and FAQ schema integration.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for programmatic seo (pseo) data-driven page generator. It should match this brief: architect scalable landing page templates and variable datasets to rank for thousands of long-tail search queries and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "Validate the source dataset, define rules for missing or outdated values, and generate pages only where each combination offers useful information. Review samples for duplication, factual errors, and thin content before indexing."
+      "example_input": "Plan pages comparing public transport options by route using official timetables and accessibility data. Exclude routes with incomplete or outdated records.",
+      "expected_output": "A page template, source-data requirements and a review process that prioritizes unique value over page volume.",
+      "pro_tips": "Test a small sample first, verify data provenance and do not publish a page unless it answers a distinct reader question."
     }
   },
   {
@@ -4144,8 +4144,8 @@
     "id": 307,
     "title": "Zod Schema Validation & TypeScript Type Inference Wizard",
     "category": "Coding",
-    "desc": "Create bulletproof runtime validation schemas and infer strict TypeScript types instantly.",
-    "prompt": "Act as a TypeScript Wizard. Write a comprehensive Zod validation schema for a complex user onboarding payload containing nested objects, optional fields, custom regex string matching, and refined cross-field validations. Show how to infer the static TypeScript type.",
+    "desc": "Create Zod runtime validation schemas and inferred TypeScript types, with tests for edge cases.",
+    "prompt": "Act as a TypeScript developer. Write a Zod validation schema for [Payload Shape] with nested objects, optional fields, custom string validation and cross-field rules. Infer the TypeScript type and include valid and invalid test cases. State assumptions and version requirements; do not describe the schema as production-safe until it has been tested in the target project.",
     "tags": [
       "TypeScript",
       "Zod",
@@ -4153,11 +4153,11 @@
       "Coding"
     ],
     "guide": {
-      "when_to_use": "Use Zod Schema Validation & TypeScript Type Inference Wizard when you need a deliverable for this brief: Create bulletproof runtime validation schemas and infer strict TypeScript types instantly. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when a TypeScript application needs runtime validation for a known input structure.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a TypeScript Wizard. Write a comprehensive Zod validation schema for a complex user onboarding payload containing nested objects, optional fields, custom regex string matching, and refined cross-field validations. Show how to infer the static TypeScript type.",
-      "expected_output": "Expect a code implementation or technical design with validation steps for zod schema validation & typescript type inference wizard. It should match this brief: create bulletproof runtime validation schemas and infer strict TypeScript types instantly and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Zod Schema Validation & TypeScript Type Inference Wizard, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "example_input": "Create a Zod schema for a user registration payload with email, password, optional display name and matching password confirmation. Include tests for missing and malformed values.",
+      "expected_output": "A Zod schema, inferred TypeScript type and representative tests for valid, invalid and boundary inputs.",
+      "pro_tips": "Match the installed Zod version, test all validation paths and keep server-side validation even when the client also checks inputs."
     }
   },
   {
@@ -4523,8 +4523,8 @@
     "id": 326,
     "title": "High-Ticket B2B Case Study Narrative Builder",
     "category": "Writing",
-    "desc": "Transform raw client metrics into a persuasive story-driven B2B case study that closes enterprise deals.",
-    "prompt": "Act as a B2B copywriter. Transform these raw project metrics and testimonials into a high-converting case study using the Problem-Solution-Transformation framework. Emphasize quantifiable ROI, speed to results, and risk reversal.",
+    "desc": "Turn supplied client metrics and approved testimonials into a clearly sourced B2B case-study draft.",
+    "prompt": "Act as a B2B case-study editor. Organize the client information I provide into Problem, Approach and Outcome sections. Use only verified metrics, approved quotations and facts supplied by the client. Mark missing evidence, explain the measurement period and do not invent ROI, testimonials or results. Confirm that the client has permissioned the material for publication.",
     "tags": [
       "Case Study",
       "B2B",
@@ -4532,11 +4532,11 @@
       "Copywriting"
     ],
     "guide": {
-      "when_to_use": "Use High-Ticket B2B Case Study Narrative Builder when you need a deliverable for this brief: Transform raw client metrics into a persuasive story-driven B2B case study that closes enterprise deals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when a client has approved a case study and provided reliable project details and outcome data.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a B2B copywriter. Transform these raw project metrics and testimonials into a high-converting case study using the Problem-Solution-Transformation framework. Emphasize quantifiable ROI, speed to results, and risk reversal.",
-      "expected_output": "Expect a structured written draft or research synthesis for high-ticket b2b case study narrative builder. It should match this brief: transform raw client metrics into a persuasive story-driven B2B case study that closes enterprise deals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-Ticket B2B Case Study Narrative Builder, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Draft a case study from a supplied project brief with an approved customer quote and measured delivery time. Flag any result without a source and do not add new metrics.",
+      "expected_output": "A persuasive but evidence-based case-study draft that distinguishes measured outcomes from context and interpretation.",
+      "pro_tips": "Keep source records for every metric, get approval for quotations and identify the baseline and time period behind each result."
     }
   },
   {
@@ -4583,8 +4583,8 @@
     "id": 329,
     "title": "Viral Twitter / X Thread Hook & Architecture Writer",
     "category": "Writing",
-    "desc": "Craft high-engagement X threads that break down deep insights into digestible, shareable nuggets.",
-    "prompt": "Act as an expert X (Twitter) creator. Write an 8-part viral thread about '[Topic]'. Tweet 1: High-curiosity pattern-interrupt hook. Tweets 2-7: Dense, scannable insights with bullet points and spacing. Tweet 8: Summary takeaway + CTA to follow and retweet.",
+    "desc": "Plan a structured X thread that explains a useful idea through concise, shareable points.",
+    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise virality or specific reach.",
     "tags": [
       "Twitter",
       "Threads",
@@ -4592,11 +4592,11 @@
       "Growth"
     ],
     "guide": {
-      "when_to_use": "Use Viral Twitter / X Thread Hook & Architecture Writer when you need a deliverable for this brief: Craft high-engagement X threads that break down deep insights into digestible, shareable nuggets. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt when an idea can be explained clearly through a short sequence of connected posts.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an expert X (Twitter) creator. Write an 8-part viral thread about 'practical ways small businesses can use AI responsibly'. Tweet 1: High-curiosity pattern-interrupt hook. Tweets 2-7: Dense, scannable insights with bullet points and spacing. Tweet 8: Summary takeaway + CTA to follow and retweet.",
-      "expected_output": "Expect a structured written draft or research synthesis for viral twitter / x thread hook & architecture writer. It should match this brief: craft high-engagement X threads that break down deep insights into digestible, shareable nuggets and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral Twitter / X Thread Hook & Architecture Writer, separate source facts from interpretation and preserve important qualifications; compare the summary with the original material before sharing it."
+      "example_input": "Draft an eight-part thread explaining a practical checklist for reviewing AI-generated code. Use concrete advice and flag technical details that need verification.",
+      "expected_output": "A concise thread with a clear structure, useful takeaways and a truthful opening.",
+      "pro_tips": "Use a hook that the thread actually delivers on, keep each post focused and verify claims before publishing."
     }
   },
   {
