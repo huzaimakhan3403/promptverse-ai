@@ -13,9 +13,9 @@ function esc(value = '') {
   return String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 }
 function dateOnly(value) {
-  if (!value) return new Date().toISOString().slice(0, 10);
+  if (!value) return '';
   const parsed = value instanceof Date ? value : new Date(value);
-  return Number.isNaN(parsed.getTime()) ? String(value).slice(0, 10) : parsed.toISOString().slice(0, 10);
+  return Number.isNaN(parsed.getTime()) ? '' : parsed.toISOString().slice(0, 10);
 }
 function slugify(value) {
   return String(value || '').toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -62,7 +62,11 @@ function article(p) {
   const toc = headings.length ? '<aside class="md:sticky md:top-6 md:self-start bg-slate-900 border border-slate-800 rounded-2xl p-5"><h2 class="font-bold mb-4">On this page</h2><ol class="space-y-3 list-decimal list-inside text-sm">' + headings.map(h => '<li><a class="text-indigo-300 hover:text-indigo-200" href="#' + esc(h.id) + '">' + esc(h.text) + '</a></li>').join('') + '</ol></aside>' : '';
   const image = p.featured_image || '/images/blog-system-prompts.svg';
   const date = dateOnly(p.date);
-  const schema = {'@context':'https://schema.org','@type':'Article','headline':p.title,'description':description,'image':image,'mainEntityOfPage':url,'datePublished':date,'dateModified':date,'articleSection':p.category || 'AI Guides','author':{'@type':'Organization','name':'PromptVerse AI'},'publisher':{'@type':'Organization','name':'PromptVerse AI'}};
+  const schema = {'@context':'https://schema.org','@type':'Article','headline':p.title,'description':description,'image':image,'mainEntityOfPage':url,'articleSection':p.category || 'AI Guides','author':{'@type':'Organization','name':'PromptVerse AI'},'publisher':{'@type':'Organization','name':'PromptVerse AI'}};
+  if (date) {
+    schema.datePublished = date;
+    schema.dateModified = date;
+  }
   return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<title>' + esc(title) + ' | PromptVerse AI</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
     '<meta property="og:type" content="article"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + esc(image) + '">' +
@@ -111,7 +115,11 @@ function main() {
     let xml = fs.readFileSync(sitemapPath,'utf8').replace(/<url>\s*<loc>[^<]*\/blog\/[^<]*<\/loc>[\s\S]*?<\/url>/g,'');
     for (const p of posts) {
       const url = BASE + '/blog/' + p.slug + '.html';
-      if (!xml.includes('<loc>'+url+'</loc>')) xml = xml.replace('</urlset>','  <url><loc>'+url+'</loc><lastmod>'+dateOnly(p.date)+'</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>\n</urlset>');
+      if (!xml.includes('<loc>'+url+'</loc>')) {
+        const lastmod = dateOnly(p.date);
+        const lastmodTag = lastmod ? '<lastmod>'+lastmod+'</lastmod>' : '';
+        xml = xml.replace('</urlset>','  <url><loc>'+url+'</loc>'+lastmodTag+'<changefreq>monthly</changefreq><priority>0.7</priority></url>\n</urlset>');
+      }
     }
     fs.writeFileSync(sitemapPath,xml);
   }
