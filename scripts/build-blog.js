@@ -45,6 +45,7 @@ function cards(posts) {
 function article(p) {
   const url = BASE + '/blog/' + p.slug + '.html';
   const title = p.seo_title || p.title;
+  const pageTitle = /\\s\\|\\sPromptVerse AI$/i.test(title) ? title : title + ' | PromptVerse AI';
   const description = p.seo_description || p.description || '';
   const content = md.render(p.body || '');
   const headings = [];
@@ -68,7 +69,7 @@ function article(p) {
     schema.dateModified = date;
   }
   return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<title>' + esc(title) + ' | PromptVerse AI</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
+    '<title>' + esc(pageTitle) + '</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
     '<meta property="og:type" content="article"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + esc(image) + '">' +
     '<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">' + JSON.stringify(schema) + '</scr' + 'ipt><script src="https://cdn.tailwindcss.com"></scr' + 'ipt><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">' +
     '<style>article.prose h2{font-size:1.6rem;font-weight:700;color:#fff;margin:2.2rem 0 1rem}article.prose h3{font-size:1.25rem;font-weight:700;color:#fff;margin:1.6rem 0 .8rem}article.prose p,article.prose li{color:#cbd5e1;line-height:2;margin:.8rem 0}article.prose a{color:#a5b4fc;text-decoration:underline}article.prose ul,article.prose ol{padding-left:1.5rem;list-style:disc}article.prose blockquote{border-left:3px solid #6366f1;padding-left:1rem;color:#cbd5e1}</style></head>' +
@@ -76,7 +77,7 @@ function article(p) {
     '<main class="max-w-6xl mx-auto px-5 py-12"><div class="max-w-4xl mx-auto"><a href="/#blog" class="text-indigo-300 text-sm">← All articles</a><div class="mt-8 mb-6"><span class="text-indigo-300 text-sm font-semibold">' + esc(p.category || 'AI Guides') + '</span><h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-3 mb-5">' + esc(p.title) + '</h1><p class="text-sm text-slate-500">' + esc(date) + ' · PromptVerse Editorial Team</p></div>' +
     '<img src="' + esc(image) + '" alt="' + esc(p.image_alt || p.title) + '" class="w-full aspect-[16/8] object-cover rounded-3xl border border-slate-800 mb-8" width="1200" height="675" decoding="async" onerror="this.onerror=null;this.src=\'' + FALLBACK_IMAGE + '\'">' +
     '<div class="grid md:grid-cols-[230px_1fr] gap-10">' + toc + '<article class="prose min-w-0">' + rendered + '<div class="border-t border-slate-800 mt-10 pt-7"><h2 class="font-bold text-xl mb-4">Explore PromptVerse AI</h2><div class="flex flex-wrap gap-3"><a href="/#prompts" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">AI Prompts</a><a href="/#ai-tools" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">Free Web Tools</a><a href="/#blog" class="px-4 py-2 rounded-xl bg-indigo-600 text-sm">More AI Guides</a></div></div></article></div></div></main>' +
-    '<footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500"><a href="/" class="text-indigo-300">PromptVerse AI</a> · Free AI prompts, tools and practical guides.</footer></body></html>';
+    '<footer class="border-t border-slate-800"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row flex-wrap items-center justify-between gap-4 text-sm text-slate-400"><a href="/" class="text-indigo-300 font-semibold">PromptVerse AI</a><nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-5 gap-y-3"><a href="/about.html" class="hover:text-white">About Us</a><a href="/editorial-policy.html" class="hover:text-white">Editorial Policy</a><a href="/privacy-policy.html" class="hover:text-white">Privacy Policy</a><a href="/terms-and-disclaimer.html" class="hover:text-white">Terms &amp; Disclaimer</a><a href="/#contact" class="hover:text-white">Contact</a></nav><span>Free AI prompts, tools and practical guides.</span></div></footer></body></html>';
 }
 function main() {
   const posts = readPosts();
