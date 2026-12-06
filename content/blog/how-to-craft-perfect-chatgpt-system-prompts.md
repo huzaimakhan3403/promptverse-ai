@@ -175,3 +175,10 @@ Keep a dated copy of prompts used in important workflows. When you change a rule
 An effective system prompt is not necessarily long. It is clear about the task, supplies relevant context, defines boundaries and describes what a good response should look like. Start with the reusable template, test it against realistic requests and improve only the parts that cause problems.
 
 For more ready-to-adapt examples, explore the PromptVerse AI prompt library and tailor each instruction to your own workflow.
+
+## Official references
+
+- [OpenAI: Prompting guide](https://developers.openai.com/api/docs/guides/prompting) — practical guidance on roles, instructions, examples and prompt refinement.
+- [OpenAI: Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt) — advice for making ChatGPT instructions clear and specific.
+
+The controls available for system-level instructions vary by product and integration. Check the documentation for the environment where you plan to use the prompt.
