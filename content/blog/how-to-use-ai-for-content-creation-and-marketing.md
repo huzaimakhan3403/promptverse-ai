@@ -139,3 +139,10 @@ Compare performance over a reasonable period and consider other explanations for
 ## Final thoughts
 
 Use AI to make a well-planned content process more efficient, not to replace the research and judgment that make a page worth reading. Start with the audience's question, provide verified source material, draft in manageable sections and review the final page for accuracy, originality, usefulness and accessibility. A smaller amount of genuinely helpful content is more valuable to readers than publishing more pages without a clear purpose.
+
+## Official references
+
+- [Google Search Central: Guidance on generative AI content](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content/) — explains why accuracy, originality, relevance and human review matter when publishing AI-assisted content.
+- [Google Search Central: Creating helpful, reliable, people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) — outlines Google's guidance for content made to help readers.
+
+These references explain general publishing principles; they do not guarantee search rankings or traffic.
