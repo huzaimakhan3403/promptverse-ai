@@ -1,132 +1,22 @@
 <!doctype html>
-<html lang="en" class="dark">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>How to Write Better AI Image Generation Prompts | PromptVerse AI</title>
-  <meta name="description" content="Learn how to write clearer AI image prompts using subject, composition, lighting, style and iteration, with practical examples and a reusable template.">
-  <link rel="canonical" href="https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html">
-  <meta name="robots" content="index,follow">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="How to Write Better AI Image Generation Prompts">
-  <meta property="og:description" content="A practical guide to subject, composition, lighting, style and iteration for stronger AI images.">
-  <meta property="og:url" content="https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html">
-  <meta property="og:image" content="https://promptverse-official.vercel.app/images/ai-image-prompt-guide.svg">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Write Better AI Image Generation Prompts">
-  <meta name="twitter:description" content="A practical guide to writing stronger AI image prompts.">
-  <meta name="twitter:image" content="https://promptverse-official.vercel.app/images/ai-image-prompt-guide.svg">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Article","headline":"How to Write Better AI Image Generation Prompts","description":"A practical guide to subject, composition, lighting, style and iteration for stronger AI images.","image":"https://promptverse-official.vercel.app/images/ai-image-prompt-guide.svg","mainEntityOfPage":"https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html","author":{"@type":"Organization","name":"PromptVerse AI"},"publisher":{"@type":"Organization","name":"PromptVerse AI"},"datePublished":"2026-11-11","dateModified":"2026-11-12","articleSection":"Image Generation"}
-  </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-</head>
-<body class="bg-slate-950 text-slate-100 min-h-screen">
-<header class="border-b border-slate-800">
-  <div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center">
-    <a href="/" class="font-bold text-xl"><span class="text-indigo-400">Prompt</span>Verse AI</a>
-    <nav class="flex gap-5 text-sm text-slate-300"><a href="/#prompts">Prompts</a><a href="/#ai-tools">Tools</a><a href="/#blog" class="text-indigo-300">Blog</a></nav>
-  </div>
-</header>
-<main class="max-w-6xl mx-auto px-5 py-12">
-  <div class="max-w-4xl mx-auto">
-    <a href="/#blog" class="text-indigo-300 text-sm"><i class="fa-solid fa-arrow-left mr-2"></i>All articles</a>
-    <div class="mt-8 mb-6">
-      <span class="text-indigo-300 text-sm font-semibold">Image Generation</span>
-      <h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-3 mb-5">How to Write Better AI Image Generation Prompts</h1>
-      <p class="text-sm text-slate-500">November 12, 2026 · PromptVerse Editorial Team · 10 min read</p>
-    </div>
-    <img src="/images/ai-image-prompt-guide.svg" alt="Illustration showing how subject, composition, lighting and style combine in an AI image prompt" width="1200" height="675" class="w-full aspect-video object-cover rounded-3xl border border-slate-800 mb-8" fetchpriority="high">
-    <p class="text-lg text-slate-300 leading-8 mb-10">A good AI image prompt does more than name an object. It gives the image generator enough visual direction to understand the subject, setting, composition, lighting and overall mood. This guide explains a repeatable method you can use with different image-generation tools.</p>
-    <div class="grid md:grid-cols-[230px_1fr] gap-10">
-      <aside class="md:sticky md:top-6 md:self-start bg-slate-900 border border-slate-800 rounded-2xl p-5">
-        <h2 class="font-bold mb-4">On this page</h2>
-        <ol class="space-y-3 list-decimal list-inside text-sm">
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#start">Start with a clear subject</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#details">Add useful visual details</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#composition">Describe composition</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#lighting">Choose lighting and mood</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#style">Specify a visual style</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#examples">Before-and-after examples</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#template">Reusable prompt template</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#mistakes">Common mistakes</a></li>
-          <li><a class="text-indigo-300 hover:text-indigo-200" href="#workflow">A simple testing workflow</a></li>
-        </ol>
-      </aside>
-      <article class="min-w-0">
-        <section id="start" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">1. Start with a clear subject</h2>
-          <p class="text-slate-300 leading-8 mb-4">Put the most important subject near the beginning of your prompt. Be specific about what it is, what it is doing and, when relevant, who or what should be visible. “A person” leaves many decisions open; “a ceramic artist shaping a clay bowl at a wooden workbench” gives the model a much clearer starting point.</p>
-          <p class="text-slate-300 leading-8">If the image needs one main subject, say so. If several objects matter, describe their relationship rather than listing them without context.</p>
-        </section>
-        <section id="details" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">2. Add useful visual details</h2>
-          <p class="text-slate-300 leading-8 mb-4">Choose details that change what the viewer will actually see: clothing, materials, colors, textures, location, weather or time of day. For a product image, mention the product finish and background. For a landscape, describe the terrain, season and atmosphere.</p>
-          <div class="bg-slate-900 border border-slate-800 rounded-xl p-5"><p class="text-sm text-indigo-300 font-semibold mb-2">Practical example</p><p class="text-slate-200 leading-7">Instead of “a coffee cup,” try “a handmade matte-white ceramic coffee cup on a walnut table, with a little steam rising beside an open notebook.”</p></div>
-        </section>
-        <section id="composition" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">3. Describe the composition</h2>
-          <p class="text-slate-300 leading-8 mb-4">Composition tells the generator how the scene should be arranged. Useful terms include close-up, wide shot, eye-level view, overhead view, centered subject, negative space and shallow depth of field. Pick the terms that support your intended result; adding every photography term can make the prompt less clear.</p>
-          <p class="text-slate-300 leading-8">For a website banner, for example, request a subject positioned on the right with clean negative space on the left for headline text. For a profile portrait, a close-up with the face in sharp focus may be more suitable.</p>
-        </section>
-        <section id="lighting" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">4. Choose lighting and mood</h2>
-          <p class="text-slate-300 leading-8 mb-4">Lighting strongly affects the feeling of an image. Soft window light can feel calm and natural; dramatic side lighting creates contrast; golden-hour sunlight feels warm; diffused studio lighting is often useful for clean product photography.</p>
-          <p class="text-slate-300 leading-8">Describe the light source and mood together when possible, such as “soft morning window light with gentle shadows” or “moody blue-hour lighting with subtle reflections.”</p>
-        </section>
-        <section id="style" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">5. Specify a visual style</h2>
-          <p class="text-slate-300 leading-8 mb-4">Choose a style that matches the purpose: editorial photography, minimalist product photography, watercolor illustration, 3D product render, architectural visualization or a clean vector graphic. You can also define a restrained color palette, such as warm neutrals or cool blues.</p>
-          <p class="text-slate-300 leading-8">Avoid stacking unrelated styles. “Photorealistic watercolor 3D vector oil painting” sends mixed signals. Select one primary direction and add only compatible supporting details.</p>
-        </section>
-        <section id="examples" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">6. Before-and-after prompt examples</h2>
-          <div class="space-y-4">
-            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5"><p class="text-sm text-slate-400 font-semibold mb-2">Basic prompt</p><p class="text-slate-200">A modern desk setup.</p><p class="text-sm text-indigo-300 font-semibold mt-4 mb-2">More descriptive prompt</p><p class="text-slate-200 leading-7">A minimalist home-office desk with a slim laptop, a small green plant and a warm desk lamp, photographed from a slightly elevated angle, soft daylight, neutral beige and walnut palette, clean editorial interior photography, generous empty space.</p></div>
-            <div class="bg-slate-900 border border-slate-800 rounded-xl p-5"><p class="text-sm text-slate-400 font-semibold mb-2">Basic prompt</p><p class="text-slate-200">A mountain landscape.</p><p class="text-sm text-indigo-300 font-semibold mt-4 mb-2">More descriptive prompt</p><p class="text-slate-200 leading-7">A wide alpine valley at sunrise, layered mountain peaks in the distance, a narrow river reflecting pale gold light, low morning mist, natural colors, wide landscape composition, realistic travel photography.</p></div>
-          </div>
-          <p class="text-slate-300 leading-8 mt-4">The improved versions work because they specify visible choices. They are starting points, not guarantees: different models may interpret the same words differently.</p>
-        </section>
-        <section id="template" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">7. Use this reusable prompt template</h2>
-          <p class="text-slate-300 leading-8 mb-4">Fill in the parts that matter for your image. Remove any field that does not apply.</p>
-          <pre class="whitespace-pre-wrap break-words bg-slate-900 border border-slate-800 rounded-xl p-5 text-sm text-indigo-100 leading-7">[Main subject] + [action or pose] + [setting/background] + [important visual details] + [composition/camera angle] + [lighting] + [visual style] + [mood/color palette] + [aspect ratio, if supported]</pre>
-          <p class="text-slate-300 leading-8 mt-4">Example: “A red bicycle leaning against a brick wall on a quiet city street, three-quarter side view, soft overcast daylight, muted cinematic colors, realistic lifestyle photography, vertical composition.”</p>
-        </section>
-        <section id="mistakes" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">8. Common mistakes to avoid</h2>
-          <ul class="list-disc pl-6 space-y-3 text-slate-300 leading-7">
-            <li><strong class="text-white">Being too vague:</strong> add concrete details that affect the image.</li>
-            <li><strong class="text-white">Adding conflicting instructions:</strong> keep style, lighting and mood consistent.</li>
-            <li><strong class="text-white">Overloading the prompt:</strong> prioritize the few details that matter most.</li>
-            <li><strong class="text-white">Ignoring the intended format:</strong> specify portrait, landscape or square framing when the tool supports it.</li>
-            <li><strong class="text-white">Expecting perfect text in images:</strong> image generators can struggle with exact lettering; add important typography later in a design editor.</li>
-          </ul>
-        </section>
-        <section id="workflow" class="mb-9">
-          <h2 class="text-2xl font-bold text-white mb-3">9. A simple testing workflow</h2>
-          <ol class="list-decimal pl-6 space-y-3 text-slate-300 leading-7">
-            <li>Write one clear prompt with a subject, setting and visual direction.</li>
-            <li>Generate a small first batch and identify what is working.</li>
-            <li>Change one part at a time, such as lighting or camera angle.</li>
-            <li>Keep useful versions so you can compare results.</li>
-            <li>Check the final image for unwanted objects, distorted details and incorrect composition.</li>
-          </ol>
-          <p class="text-slate-300 leading-8 mt-4">Changing one variable at a time makes it easier to understand which words influence the result. Keep in mind that generation tools are probabilistic, so repeating an identical prompt may still produce different images.</p>
-        </section>
-        <div class="bg-indigo-950/50 border border-indigo-900 rounded-2xl p-6 mt-10">
-          <h2 class="text-xl font-bold mb-3">Key takeaway</h2>
-          <p class="text-slate-300 leading-7">Strong image prompts combine a clear subject with purposeful details about composition, lighting and style. Start simple, review the output and refine one element at a time.</p>
-        </div>
-        <div class="border-t border-slate-800 mt-10 pt-7">
-          <h2 class="font-bold text-xl mb-4">Explore PromptVerse AI</h2>
-          <div class="flex flex-wrap gap-3"><a href="/#prompts" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">AI Prompts</a><a href="/#ai-tools" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">Free Web Tools</a><a href="/#blog" class="px-4 py-2 rounded-xl bg-indigo-600 text-sm">More AI Guides</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</main>
-<footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500"><a href="/" class="text-indigo-300">PromptVerse AI</a> · Free AI prompts, tools and practical guides.</footer>
-</body>
-</html>
+<html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Write Better AI Image Generation Prompts | PromptVerse AI</title><meta name="description" content="A practical guide to writing image prompts with clear subjects, composition, lighting, visual style and iteration, including before-and-after examples."><link rel="canonical" href="https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html"><meta name="robots" content="index,follow">
+<meta property="og:type" content="article"><meta property="og:title" content="How to Write Better AI Image Generation Prompts"><meta property="og:description" content="A practical guide to writing image prompts with clear subjects, composition, lighting, visual style and iteration, including before-and-after examples."><meta property="og:url" content="https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html"><meta name="twitter:card" content="summary_large_image">
+<script src="https://cdn.tailwindcss.com"></script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>body{font-family:Inter,ui-sans-serif,system-ui,sans-serif}.prompt{white-space:pre-wrap;overflow-wrap:anywhere;background:#0f172a;border:1px solid #334155;border-radius:1rem;padding:1rem;color:#e2e8f0;font-size:.9rem;line-height:1.8}.article-copy a{color:#a5b4fc;text-decoration:underline}.article-copy table{border-collapse:collapse;min-width:100%}.article-copy th{background:#1e293b;color:#f8fafc;font-weight:700}.article-copy td,.article-copy th{border:1px solid #475569;padding:.75rem;vertical-align:top}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to Write Better AI Image Generation Prompts","description":"A practical guide to writing image prompts with clear subjects, composition, lighting, visual style and iteration, including before-and-after examples.","mainEntityOfPage":"https://promptverse-official.vercel.app/blog/how-to-write-better-ai-image-generation-prompts.html","author":{"@type":"Organization","name":"PromptVerse Editorial Team"},"publisher":{"@type":"Organization","name":"PromptVerse AI","url":"https://promptverse-official.vercel.app/"},"datePublished":"2026-12-06","dateModified":"2026-12-06","articleSection":"Image Generation","inLanguage":"en"}</script></head>
+<body class="bg-slate-950 text-slate-100 min-h-screen"><header class="border-b border-slate-800"><div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center"><a href="/" class="font-bold text-xl"><span class="text-indigo-400">Prompt</span>Verse AI</a><nav class="flex gap-4 text-sm text-slate-300"><a href="/#prompts">Prompts</a><a href="/#ai-tools">Tools</a><a href="/#blog" class="text-indigo-300">Blog</a></nav></div></header>
+<main class="max-w-6xl mx-auto px-5 py-12"><div class="max-w-5xl mx-auto"><a href="/#blog" class="text-indigo-300 text-sm hover:text-indigo-200"><i class="fa-solid fa-arrow-left mr-2"></i>All guides</a>
+<div class="mt-8 mb-8"><span class="text-indigo-300 text-sm font-semibold">Image Generation</span><h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-3 mb-5">How to Write Better AI Image Generation Prompts</h1><p class="text-sm text-slate-500">Updated December 6, 2026 · PromptVerse Editorial Team</p><p class="text-lg text-slate-300 leading-8 mt-6">An effective image prompt describes the visual result you want, not just a string of style keywords. Start with the subject and scene, then add composition, lighting, materials, mood and any constraints that matter. Different image tools interpret prompts differently, so treat each result as a draft to evaluate and refine.</p></div>
+<div class="grid md:grid-cols-[250px_1fr] gap-10"><aside class="md:sticky md:top-6 md:self-start bg-slate-900 border border-slate-800 rounded-2xl p-5 h-fit"><h2 class="font-bold mb-4">On this page</h2><ol class="space-y-3 list-decimal list-inside text-sm"><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-1">Start with a clear subject</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-2">Add composition and camera position</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-3">Describe lighting, colour and mood</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-4">Choose a visual style that fits the purpose</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-5">Before-and-after example</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-6">Use a repeatable prompt formula</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-7">Iterate one variable at a time</a></li><li><a class="text-indigo-300 hover:text-indigo-200" href="#section-8">Common mistakes to avoid</a></li></ol></aside>
+<article class="article-copy min-w-0"><section id="section-1" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Start with a clear subject</h2><p class="text-slate-300 leading-8 mb-4">Name the main subject and describe the action or setting. “A bicycle” leaves many choices open; “a red commuter bicycle leaning against a brick wall outside a quiet café after rain” gives the model a more concrete scene.</p><div class="text-slate-300 leading-8 space-y-4"><p>Choose details that affect the image. Avoid adding a long list of unrelated adjectives. If the subject is a person, describe clothing, pose and framing respectfully and only include details relevant to the creative brief.</p></div></section><section id="section-2" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Add composition and camera position</h2><p class="text-slate-300 leading-8 mb-4">Tell the model what should be in the frame and how the viewer should see it. Useful details include close-up, wide shot, eye-level view, overhead view, centered subject, negative space, foreground and background.</p><div class="text-slate-300 leading-8 space-y-4"><p>For a website hero image, you may need a wide composition with empty space on one side for text. For a product image, you may need a clean background and a clear view of the product. Composition is often more useful than adding more style words.</p></div></section><section id="section-3" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Describe lighting, colour and mood</h2><p class="text-slate-300 leading-8 mb-4">Lighting changes the atmosphere and the way materials appear. You can request soft window light, overcast daylight, hard directional light, a rim light or a warm evening glow. Specify a restrained colour palette if consistency matters.</p><div class="text-slate-300 leading-8 space-y-4"><p>Keep the direction coherent. “Soft natural window light” and “harsh direct midday sun” describe different lighting conditions; combining them without explanation may produce an unpredictable result.</p></div></section><section id="section-4" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Choose a visual style that fits the purpose</h2><p class="text-slate-300 leading-8 mb-4">Describe whether the image should look like editorial photography, a clean product render, a hand-drawn illustration, a flat diagram or a cinematic scene. Add material and texture details only when they support the desired style.</p><div class="text-slate-300 leading-8 space-y-4"><p>For commercial work, check the image tool's current terms and the rights associated with any reference images, logos, characters or people you include. Do not assume that a generated image is automatically free of rights or trademark concerns.</p></div></section><section id="section-5" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Before-and-after example</h2><p class="text-slate-300 leading-8 mb-4">A vague prompt gives the model too much freedom. A more specific prompt narrows the scene and makes the result easier to evaluate.</p><div class="text-slate-300 leading-8 space-y-4"><div class="space-y-4"><div><p class="font-semibold text-rose-300 mb-2">Vague</p><pre class="prompt">A beautiful modern office.</pre></div><div><p class="font-semibold text-emerald-300 mb-2">More specific</p><pre class="prompt">Editorial architectural photograph of a compact modern design studio, oak desks, large north-facing windows, a few indoor plants, neutral materials, soft overcast daylight, eye-level wide-angle composition, realistic proportions, calm and functional atmosphere, no people, no visible logos.</pre></div></div><p>The improved prompt gives the model a subject, setting, materials, lighting, composition and constraints. It still leaves creative decisions open, so inspect the result and refine it.</p></div></section><section id="section-6" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Use a repeatable prompt formula</h2><p class="text-slate-300 leading-8 mb-4">This formula is a starting point. Remove any field that does not matter for your image.</p><div class="text-slate-300 leading-8 space-y-4"><pre class="prompt">[Main subject and action]
+[Setting and important background details]
+[Composition, framing and camera viewpoint]
+[Lighting, colour palette and mood]
+[Visual medium or style]
+[Materials, textures and important details]
+[Required aspect ratio or output constraints]
+[Avoid: unwanted objects, text, logos or visual errors]</pre></div></section><section id="section-7" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Iterate one variable at a time</h2><p class="text-slate-300 leading-8 mb-4">Generate an initial image, identify the most important mismatch and change one or two prompt details. If the composition is wrong, fix the framing before changing the colour palette. If the subject is unclear, simplify the background.</p><div class="text-slate-300 leading-8 space-y-4"><ol class="list-decimal pl-6 space-y-2"><li>Write the brief in plain language.</li><li>Generate a first result.</li><li>Compare it with the intended subject, composition and mood.</li><li>Write down the two largest differences.</li><li>Change the prompt and compare again.</li><li>Save the final prompt and settings so the workflow can be repeated.</li></ol></div></section><section id="section-8" class="mb-10 scroll-mt-8"><h2 class="text-2xl font-bold text-white mb-4">Common mistakes to avoid</h2><p class="text-slate-300 leading-8 mb-4">Avoid contradictory lighting, too many unrelated styles, unclear subject priority and excessive negative instructions. Do not assume that camera terminology or aspect-ratio syntax works identically in every tool. Check the documentation for the image generator you are using.</p><div class="text-slate-300 leading-8 space-y-4"><p>Text inside images, hands, fine product details and exact brand marks can still be inconsistent. Inspect generated images carefully before using them in advertising, product listings or editorial content. Make corrections where accuracy matters.</p></div></section><section class="border-t border-slate-800 pt-8 mt-10"><h2 class="text-xl font-bold mb-4">Sources and further reading</h2><p class="text-slate-400 text-sm mb-3">These primary resources provide additional product guidance and background. Always check the provider's current documentation for updated features and terms.</p><ul class="list-disc pl-6 space-y-2 text-sm"><li><a class="text-indigo-300 underline hover:text-indigo-200" href="https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics" target="_blank" rel="noopener noreferrer">Midjourney: Prompt basics</a></li><li><a class="text-indigo-300 underline hover:text-indigo-200" href="https://platform.openai.com/docs/guides/image-generation" target="_blank" rel="noopener noreferrer">OpenAI: Image generation guide</a></li></ul></section>
+<div class="bg-indigo-950/50 border border-indigo-900 rounded-2xl p-6 mt-10"><h2 class="text-xl font-bold mb-3">Editorial note</h2><p class="text-slate-300 leading-7">This guide is educational information, not a guarantee of results. Tools and product features may change. Review outputs, verify important claims and adapt the examples to your own situation.</p></div>
+<div class="border-t border-slate-800 mt-10 pt-7"><h2 class="font-bold text-xl mb-4">Explore PromptVerse AI</h2><div class="flex flex-wrap gap-3"><a href="/#prompts" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">AI Prompts</a><a href="/#ai-tools" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">Free Web Tools</a><a href="/#blog" class="px-4 py-2 rounded-xl bg-indigo-600 text-sm">More AI Guides</a></div></div></article></div></div></main>
+<footer class="border-t border-slate-800 py-8 text-center text-sm text-slate-500"><a href="/" class="text-indigo-300">PromptVerse AI</a> · Free AI prompts, tools and practical guides. <div class="mt-3 flex justify-center gap-4"><a href="/about.html">About</a><a href="/privacy-policy.html">Privacy</a><a href="/terms-and-disclaimer.html">Terms</a><a href="mailto:huzaimakhan3403@gmail.com">Contact</a></div></footer></body></html>
