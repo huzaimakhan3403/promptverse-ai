@@ -1,13 +1,13 @@
 ---
-title: How to Test and Improve an AI Prompt: A Practical Evaluation Method
-slug: how-to-test-and-improve-ai-prompts
-date: 2026-12-06
-category: Prompt Engineering
-description: A repeatable method for testing AI prompts with realistic inputs, a scoring rubric, failure analysis and revision logs—so you can judge results instead of relying on impressive-looking answers.
+title: "How to Test and Improve an AI Prompt: A Practical Evaluation Method"
+slug: "how-to-test-and-improve-ai-prompts"
+date: "2026-12-06"
+category: "Prompt Engineering"
+description: "A repeatable method for testing AI prompts with realistic inputs, a scoring rubric, failure analysis and revision logs—so you can judge results instead of relying on impressive-looking answers."
 draft: false
-seo_title: How to Test and Improve AI Prompts | PromptVerse AI
-seo_description: Learn a practical prompt-testing workflow: define success, build test cases, score outputs, diagnose failures and improve prompts without guesswork.
-image_alt: Practical prompt testing and evaluation workflow
+seo_title: "How to Test and Improve AI Prompts | PromptVerse AI"
+seo_description: "Learn a practical prompt-testing workflow: define success, build test cases, score outputs, diagnose failures and improve prompts without guesswork."
+image_alt: "Practical prompt testing and evaluation workflow"
 ---
 
 A prompt can sound precise and still produce an answer that is incomplete, inconsistent or difficult to use. The reliable way to improve it is to test the prompt against the task it is supposed to solve. This guide presents a repeatable evaluation method for everyday writing, research, planning and coding assistance.
