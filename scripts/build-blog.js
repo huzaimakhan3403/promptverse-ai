@@ -83,8 +83,18 @@ function main() {
   fs.rmSync(OUT, {recursive:true, force:true});
   fs.mkdirSync(OUT, {recursive:true});
   for (const name of fs.readdirSync(ROOT)) {
-    if (['.git','node_modules','dist','.vercel'].includes(name)) continue;
+    if (['.git','node_modules','dist','.vercel','public'].includes(name)) continue;
     fs.cpSync(path.join(ROOT,name), path.join(OUT,name), {recursive:true});
+  }
+
+  // Vercel serves files from the configured output directory itself.
+  // Copy the contents of /public to that root so URLs such as /uploads/image.avif
+  // resolve correctly instead of being nested under /public/uploads/.
+  const publicDir = path.join(ROOT, 'public');
+  if (fs.existsSync(publicDir)) {
+    for (const name of fs.readdirSync(publicDir)) {
+      fs.cpSync(path.join(publicDir, name), path.join(OUT, name), {recursive:true});
+    }
   }
   const indexPath = path.join(OUT,'index.html');
   if (posts.length && fs.existsSync(indexPath)) {
