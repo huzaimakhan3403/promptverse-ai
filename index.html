@@ -247,7 +247,7 @@
 
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto pt-6 border-t border-slate-200 dark:border-slate-800/60">
                     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 shadow-sm">
-                        <div id="prompt-count" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">286</div>
+                        <div id="prompt-count" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">256</div>
                         <div class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Available Prompts</div>
                     </div>
                     <div class="p-4 rounded-2xl bg-white dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800/80 shadow-sm">
@@ -278,22 +278,22 @@
                     <button id="cat-all" onclick="setCategory('all', this)" class="cat-btn active p-4 rounded-2xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-indigo-500/50 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-shapes text-xl text-indigo-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">All Prompts</span>
-                        <span id="count-all" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">286</span>
+                        <span id="count-all" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">256</span>
                     </button>
                     <button onclick="setCategory('Coding', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-code text-xl text-blue-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">Coding</span>
-                        <span id="count-coding" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">57</span>
+                        <span id="count-coding" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">52</span>
                     </button>
                     <button onclick="setCategory('Writing', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-pen-nib text-xl text-emerald-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">Writing</span>
-                        <span id="count-writing" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">50</span>
+                        <span id="count-writing" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">45</span>
                     </button>
                     <button onclick="setCategory('Marketing', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-chart-line text-xl text-amber-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">Marketing</span>
-                        <span id="count-marketing" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">53</span>
+                        <span id="count-marketing" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">45</span>
                     </button>
                     <button onclick="setCategory('Image Generation', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-palette text-xl text-pink-500"></i>
@@ -303,12 +303,12 @@
                     <button onclick="setCategory('Business', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-briefcase text-xl text-purple-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">Business</span>
-                        <span id="count-business" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">46</span>
+                        <span id="count-business" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">40</span>
                     </button>
                     <button onclick="setCategory('Career', this)" class="cat-btn p-4 rounded-2xl bg-white/60 dark:bg-slate-900/60 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 flex flex-col items-center justify-center gap-2 transition-all text-center min-h-[100px] shadow-sm">
                         <i class="fa-solid fa-user-tie text-xl text-cyan-500"></i>
                         <span class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">Career</span>
-                        <span id="count-career" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">36</span>
+                        <span id="count-career" class="text-[10px] px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 font-mono">32</span>
                     </button>
                 </div>
             </div>
@@ -4092,34 +4092,7 @@ Finish with exact file names, where each change belongs, and a practical test ch
                     <p class="text-slate-600 dark:text-slate-400 text-sm sm:text-base">Learn prompt engineering frameworks and strategies to unlock better AI outputs.</p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                    <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">Prompt Engineering</span>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">The R-C-T-F Framework for ChatGPT</h3>
-                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Define Role, Context, Task, and Format in every prompt to eliminate generic AI responses and get expert-level output.</p>
-                        </div>
-                        <a href="#prompts" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Try in Prompt Library <i class="fa-solid fa-arrow-right"></i></a>
-                    </article>
-
-                    <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-pink-500/10 text-pink-600 dark:text-pink-400 border border-pink-500/20">Image Generation</span>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">Midjourney Lighting & Camera Secrets</h3>
-                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Combine cinematic lighting keywords, focal lengths, and aspect ratios (--ar 16:9) to generate photorealistic visuals.</p>
-                        </div>
-                        <a href="#prompts" class="text-xs text-pink-600 dark:text-pink-400 hover:text-pink-500 font-semibold inline-flex items-center gap-1.5">Explore Image Prompts <i class="fa-solid fa-arrow-right"></i></a>
-                    </article>
-
-                    <article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm">
-                        <div>
-                            <span class="text-xs font-semibold px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">Workflow</span>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">Clean Text Before Feeding to LLMs</h3>
-                            <p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Removing extra whitespace and formatting messy drafts saves tokens and improves AI comprehension accuracy.</p>
-                        </div>
-                        <button onclick="openModal('spaceCleanerModal')" class="text-left text-xs text-emerald-600 dark:text-emerald-400 hover:text-emerald-500 font-semibold inline-flex items-center gap-1.5">Open Space Remover <i class="fa-solid fa-arrow-right"></i></button>
-                    </article>
-                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"><article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm"><div><span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">Prompt Engineering</span><h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">The 10 Best ChatGPT Prompts for Everyday Tasks</h3><p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Practical templates for planning, writing, learning and organising work, with examples you can adapt.</p></div><a href="/blog/10-best-chatgpt-prompts-for-everyday-tasks.html" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Read full guide <i class="fa-solid fa-arrow-right"></i></a></article><article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm"><div><span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">AI Tools</span><h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">ChatGPT vs Other AI Tools: What Should You Use?</h3><p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">A task-first framework for comparing assistants, specialised tools, privacy, cost and reliability.</p></div><a href="/blog/chatgpt-vs-other-ai-tools-what-should-you-use.html" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Read full guide <i class="fa-solid fa-arrow-right"></i></a></article><article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm"><div><span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">Prompt Engineering</span><h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">How to Craft Better ChatGPT System Prompts</h3><p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Build clearer instructions with priorities, boundaries, output formats and realistic test cases.</p></div><a href="/blog/how-to-craft-perfect-chatgpt-system-prompts.html" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Read full guide <i class="fa-solid fa-arrow-right"></i></a></article><article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm"><div><span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">Content & Marketing</span><h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">How to Use AI for Content Creation and Marketing</h3><p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">A responsible workflow for research, briefs, original value, fact-checking and measurement.</p></div><a href="/blog/how-to-use-ai-for-content-creation-and-marketing.html" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Read full guide <i class="fa-solid fa-arrow-right"></i></a></article><article class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-indigo-500/40 transition-all shadow-sm"><div><span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">Image Generation</span><h3 class="text-lg font-bold text-slate-900 dark:text-white mt-4 mb-2">How to Write Better AI Image Generation Prompts</h3><p class="text-slate-600 dark:text-slate-400 text-sm mb-4 leading-relaxed">Learn subject, composition, lighting and iteration with a reusable image-prompt formula.</p></div><a href="/blog/how-to-write-better-ai-image-generation-prompts.html" class="text-xs text-indigo-600 dark:text-indigo-400 hover:text-indigo-500 font-semibold inline-flex items-center gap-1.5">Read full guide <i class="fa-solid fa-arrow-right"></i></a></article></div>
             </div>
         </section>
 
