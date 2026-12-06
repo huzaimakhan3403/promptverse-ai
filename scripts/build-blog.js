@@ -45,7 +45,7 @@ function cards(posts) {
 function article(p) {
   const url = BASE + '/blog/' + p.slug + '.html';
   const title = p.seo_title || p.title;
-  const pageTitle = /\\s\\|\\sPromptVerse AI$/i.test(title) ? title : title + ' | PromptVerse AI';
+  const pageTitle = /\s\|\sPromptVerse AI$/i.test(title) ? title : title + ' | PromptVerse AI';
   const description = p.seo_description || p.description || '';
   const content = md.render(p.body || '');
   const headings = [];
