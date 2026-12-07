@@ -2,6 +2,7 @@
 title: Ultimate Tailwind & React Component Generator Prompt
 slug: ultimate-tailwind-react-component-generator-prompt
 date: 2026-11-12
+date_modified: "2026-12-07"
 category: Prompt Engineering
 description: A practical master prompt and workflow for planning, generating and reviewing responsive React components with Tailwind CSS.
 featured_image: /uploads/f5376034-3711-46b5-bc1a-c056e29a39b0.webp
@@ -186,3 +187,9 @@ AI can speed up the first draft of a React and Tailwind component, but the quali
 - [Tailwind CSS: Responsive design](https://tailwindcss.com/docs/responsive-design) — official documentation for responsive utility variants and mobile-first breakpoints.
 
 Check the documentation for the versions installed in your project before using generated code. A prompt cannot verify that dependencies, APIs or configuration match your local codebase.
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
+- [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
