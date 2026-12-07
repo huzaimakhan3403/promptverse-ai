@@ -2,10 +2,11 @@
 title: 10 Best ChatGPT Prompts for Everyday Tasks
 slug: 10-best-chatgpt-prompts-for-everyday-tasks
 date: 2026-11-11
+date_modified: "2026-12-07"
 category: ChatGPT Guides
 description: Ten adaptable ChatGPT prompts for planning, writing, learning, organizing work and everyday problem-solving, with examples and a practical review method.
 featured_image: /uploads/photo-1676573408178-a5f280c3a320.avif
-image_alt: 10 Best ChatGPT Prompts for Everyday Tasks
+image_alt: "Ten practical ChatGPT prompt templates for planning, email writing, learning and everyday projects"
 draft: false
 seo_title: 10 Useful ChatGPT Prompts for Everyday Tasks | PromptVerse AI
 seo_description: Try ten practical ChatGPT prompts for planning, email, learning, editing and projects, with customization tips and examples.
@@ -161,3 +162,9 @@ Save the templates that match tasks you repeat, then adapt them to the situation
 - [ChatGPT: Prompting guide](https://learn.chatgpt.com/docs/prompting) — examples for everyday tasks, adding context and describing the result you need.
 
 Provider features and settings can change. Check the current documentation for the product and plan you use.
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
