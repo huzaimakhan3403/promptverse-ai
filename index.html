@@ -162,6 +162,7 @@
                     <a href="#prompts" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Prompts</a>
                     <a href="#ai-tools" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Web Tools</a>
                     <a href="#blog" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Blog</a>
+                    <a href="#prompt-guidance" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">AI Guidance</a>
                     <a href="#faq" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">FAQ</a>
                 </nav>
 
@@ -199,6 +200,7 @@
                 <a href="#prompts" onclick="handleMobileLinkClick('#prompts')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-fire w-6 text-indigo-500"></i> Top AI Prompts</a>
                 <a href="#ai-tools" onclick="handleMobileLinkClick('#ai-tools')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-screwdriver-wrench w-6 text-indigo-500"></i> Browser Utilities</a>
                 <a href="#blog" onclick="handleMobileLinkClick('#blog')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-newspaper w-6 text-indigo-500"></i> AI Guides & Articles</a>
+                <a href="#prompt-guidance" onclick="handleMobileLinkClick('#prompt-guidance')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-lightbulb w-6 text-indigo-500"></i> AI Guidance</a>
                 <a href="#faq" onclick="handleMobileLinkClick('#faq')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-circle-question w-6 text-indigo-500"></i> FAQ</a>
                 
                 <div class="pt-4 border-t border-slate-200 dark:border-slate-800/80 flex flex-col gap-2">
@@ -4079,6 +4081,92 @@ Finish with exact file names, where each change belongs, and a practical test ch
                         </div>
                         <button onclick="openModal('promptBuilderModal')" class="w-full py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition-colors min-h-[44px] shadow-sm">Launch Tool <i class="fa-solid fa-arrow-right ml-1"></i></button>
                     </div>
+                </div>
+
+                <div class="mt-8 rounded-2xl border border-indigo-500/20 bg-white/80 dark:bg-slate-900/60 p-5 sm:p-6">
+                    <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-2">How these browser utilities process your text</h3>
+                    <p class="text-sm leading-7 text-slate-600 dark:text-slate-300 mb-5">The six utilities below run their text transformations in the page using JavaScript. Text you enter into these utility fields is processed in your browser by the current page code; the utilities do not upload that text to a PromptVerse processing server. This statement does not cover analytics, advertising, external AI links or messages you choose to submit through a form.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-sm">
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">Word &amp; Character Counter</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Counts whitespace-separated words and JavaScript string characters, then estimates reading time at 200 words per minute. It is a simple estimate, not a reading-speed measurement.</p></div>
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">Text Case Converter</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Changes text to uppercase, lowercase or a basic word-based title case. Check names, acronyms and languages with different capitalization rules afterward.</p></div>
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">Extra Space Remover</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Replaces consecutive whitespace with a single space and trims the beginning and end. It may remove meaningful line breaks and spacing, so use it on a copy when formatting matters.</p></div>
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">Text Repeater</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Repeats the supplied text on separate lines. The interface limits the repeat count to 1–100 to keep output manageable.</p></div>
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">AI Token &amp; Cost Estimator</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Uses a rough word-based multiplier to estimate tokens and applies the rate you enter. Tokenization and actual charges vary by model, language, input/output tokens and provider pricing; this is not a quote.</p></div>
+                        <div class="rounded-xl border border-slate-200 dark:border-slate-800 p-4"><h4 class="font-bold text-slate-900 dark:text-white mb-1">Prompt Variable Filler</h4><p class="text-slate-600 dark:text-slate-400 leading-6">Inserts your topic, audience and tone into a short prompt template. It does not validate the details or guarantee the quality of the AI response.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Homepage Editorial Guidance -->
+        <section id="prompt-guidance" class="py-16 sm:py-20 border-b border-slate-200 dark:border-slate-800/50 bg-slate-100/50 dark:bg-slate-950">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto text-center mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Practical guidance</span>
+                    <h2 class="text-2xl sm:text-4xl font-bold text-slate-900 dark:text-white mt-2 mb-4">Use AI prompts thoughtfully</h2>
+                    <p class="text-sm sm:text-base leading-7 text-slate-600 dark:text-slate-400">A prompt is an instruction, not a guarantee. Choose a useful starting point, add the information the task needs and review the response before relying on it.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-4"><i class="fa-solid fa-book-open"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">1. Use the prompt library</h3>
+                        <ol class="list-decimal pl-5 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                            <li>Search by task or select one of the six categories.</li>
+                            <li>Read the prompt and its usage notes before copying.</li>
+                            <li>Replace examples with your actual requirements, then test the prompt in the AI service you choose.</li>
+                            <li>Save useful prompts with the bookmark control or share a prompt when appropriate.</li>
+                        </ol>
+                        <p class="text-xs leading-5 text-slate-500 dark:text-slate-400 mt-4">The library provides starting templates. Different AI models may interpret the same instructions differently.</p>
+                    </article>
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-pink-500/10 text-pink-600 dark:text-pink-400 flex items-center justify-center mb-4"><i class="fa-solid fa-sliders"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">2. Customize prompts with context</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                            <li><strong class="text-slate-800 dark:text-slate-100">Placeholders:</strong> replace [Topic], [Audience], [Tone] and other bracketed fields with specific details.</li>
+                            <li><strong class="text-slate-800 dark:text-slate-100">Context:</strong> explain the situation, audience, purpose and relevant source material.</li>
+                            <li><strong class="text-slate-800 dark:text-slate-100">Constraints:</strong> state length, format, language, deadline, exclusions and non-negotiable requirements.</li>
+                            <li><strong class="text-slate-800 dark:text-slate-100">Output:</strong> describe the structure you need, such as a checklist, table, draft or step-by-step plan.</li>
+                        </ul>
+                        <p class="text-xs leading-5 text-slate-500 dark:text-slate-400 mt-4">Use accurate inputs. Ask the model to identify missing information rather than filling gaps with invented details.</p>
+                    </article>
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4"><i class="fa-solid fa-magnifying-glass-check"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">3. Evaluate and fact-check answers</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                            <li>Check names, dates, calculations, quotations and citations against original sources.</li>
+                            <li>Open cited sources yourself; a plausible-looking citation may be incorrect or unrelated.</li>
+                            <li>Test code in a safe environment and review security, edge cases and dependencies.</li>
+                            <li>For important decisions, compare independent evidence and seek qualified advice where needed.</li>
+                        </ul>
+                        <p class="text-xs leading-5 text-slate-500 dark:text-slate-400 mt-4">AI output can be inaccurate, incomplete, outdated or biased. A confident tone is not evidence.</p>
+                    </article>
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center mb-4"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">4. Protect data and use AI responsibly</h3>
+                        <ul class="list-disc pl-5 space-y-2 text-sm leading-6 text-slate-600 dark:text-slate-300">
+                            <li>Do not paste passwords, authentication codes, payment details or confidential customer records into public AI services.</li>
+                            <li>Remove personal or identifying details unless you have a valid reason and permission to share them.</li>
+                            <li>Review the provider's current privacy, retention and training controls before uploading files or sensitive material.</li>
+                            <li>Respect copyright, platform rules and the rights of people represented in your inputs or outputs.</li>
+                        </ul>
+                        <p class="text-xs leading-5 text-slate-500 dark:text-slate-400 mt-4">Browser utilities process text locally in the page; third-party AI platforms and submitted forms have separate data practices.</p>
+                    </article>
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-500/10 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-4"><i class="fa-solid fa-list-check"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">5. Iterate and keep human review</h3>
+                        <p class="text-sm leading-6 text-slate-600 dark:text-slate-300">Compare the response with your original goal. Note what is missing, clarify one instruction at a time and try a revised prompt. Before publishing or acting, edit the result, confirm factual claims and take responsibility for the final work.</p>
+                        <p class="text-xs leading-5 text-slate-500 dark:text-slate-400 mt-4">Prompting can improve task clarity, but it cannot guarantee accuracy, originality, reach, income or a particular business result.</p>
+                    </article>
+                    <article class="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6">
+                        <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center mb-4"><i class="fa-solid fa-pen-to-square"></i></div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-3">6. Who maintains PromptVerse?</h3>
+                        <p class="text-sm leading-6 text-slate-600 dark:text-slate-300 mb-4">PromptVerse is an independently maintained educational website. Its prompts, tools and guides are intended as practical starting points, not endorsements or official documentation for third-party AI products.</p>
+                        <p class="text-sm leading-6 text-slate-600 dark:text-slate-300">Our editorial approach aims for clear explanations, relevant examples, primary documentation where possible, transparent limitations and corrections when issues are identified.</p>
+                        <div class="flex flex-wrap gap-4 mt-4 text-sm font-semibold">
+                            <a href="/about.html" class="text-indigo-600 dark:text-indigo-400 hover:underline">About Us</a>
+                            <a href="/editorial-policy.html" class="text-indigo-600 dark:text-indigo-400 hover:underline">Editorial Policy</a>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
