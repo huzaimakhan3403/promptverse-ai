@@ -146,7 +146,7 @@ function archivePage(posts) {
       '<h2 class="text-xl font-bold text-white mt-3 mb-3"><a href="' + url + '" class="hover:text-indigo-300">' + esc(p.title) + '</a></h2>' +
       '<p class="text-sm text-slate-400 leading-7 flex-1">' + esc(p.description) + '</p>' +
       '<div class="mt-5 flex items-center justify-between gap-3"><time class="text-xs text-slate-500" datetime="' + modified + '">' + esc(dateLabel) + '</time><a href="' + url + '" class="text-sm font-semibold text-indigo-300">Read guide →</a></div></div></article>';
-  }).join('\\n');
+  }).join('\n');
   const schema = {'@context':'https://schema.org','@type':'CollectionPage','name':'PromptVerse AI Guides','description':'Practical guides to AI prompts, tools, content workflows, privacy and responsible AI use.','url':BASE + '/blog/','mainEntity':{'@type':'ItemList','itemListElement':posts.map((p,i)=>({'@type':'ListItem','position':i+1,'url':BASE + '/blog/' + p.slug + '.html','name':p.title}))}};
   return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
     '<meta name="google-adsense-account" content="ca-pub-4485609330386151"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4485609330386151" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-9KQMHVC90N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-9KQMHVC90N");</script>' + 
@@ -210,7 +210,7 @@ function main() {
         html = html.slice(0, contentStart) + cards(posts) + html.slice(closeStart);
         const gridCloseEnd = closeStart + 6;
         html = html.slice(0, gridCloseEnd) +
-          '\\n<div class="mt-8 text-center"><a href="/blog/" class="inline-flex items-center gap-2 rounded-xl border border-indigo-500/40 px-5 py-3 text-sm font-semibold text-indigo-300 hover:bg-indigo-500/10">Browse all articles <span aria-hidden="true">→</span></a></div>\\n' +
+          '\n<div class="mt-8 text-center"><a href="/blog/" class="inline-flex items-center gap-2 rounded-xl border border-indigo-500/40 px-5 py-3 text-sm font-semibold text-indigo-300 hover:bg-indigo-500/10">Browse all articles <span aria-hidden="true">→</span></a></div>\n' +
           html.slice(gridCloseEnd);
       }
     }
@@ -231,7 +231,7 @@ function main() {
     const latestModified = posts.map(p => dateOnly(p.date_modified || p.date)).filter(Boolean).sort().pop() || '';
     if (!xml.includes('<loc>'+archiveUrl+'</loc>')) {
       const lastmodTag = latestModified ? '<lastmod>'+latestModified+'</lastmod>' : '';
-      xml = xml.replace('</urlset>','  <url><loc>'+archiveUrl+'</loc>'+lastmodTag+'<changefreq>weekly</changefreq><priority>0.8</priority></url>\\n</urlset>');
+      xml = xml.replace('</urlset>','  <url><loc>'+archiveUrl+'</loc>'+lastmodTag+'<changefreq>weekly</changefreq><priority>0.8</priority></url>\n</urlset>');
     }
     for (const p of posts) {
       const url = BASE + '/blog/' + p.slug + '.html';
