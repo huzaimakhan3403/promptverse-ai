@@ -173,7 +173,16 @@ function main() {
   // Vercel serves files from the configured output directory itself.
   // Copy the contents of /public to that root so URLs such as /uploads/image.avif
   // resolve correctly instead of being nested under /public/uploads/.
-  const requiredPublicFiles = ['about.html','privacy-policy.html','terms-and-disclaimer.html','editorial-policy.html','robots.txt','sitemap.xml','ads.txt'];\n  for (const file of requiredPublicFiles) {\n    if (!fs.existsSync(path.join(OUT, file))) throw new Error('Required public file was not copied to dist: ' + file);\n  }\n  const adsTxt = fs.readFileSync(path.join(OUT, 'ads.txt'), 'utf8').trim();\n  if (adsTxt !== 'google.com, pub-4485609330386151, DIRECT, f08c47fec0942fa0') throw new Error('ads.txt does not contain the expected Google publisher record.');\n  const robotsTxt = fs.readFileSync(path.join(OUT, 'robots.txt'), 'utf8');\n  if (!robotsTxt.includes('Allow: /') || !robotsTxt.includes('https://promptverse-official.vercel.app/sitemap.xml')) throw new Error('robots.txt is missing the public sitemap reference.');\n\n  const publicDir = path.join(ROOT, 'public');
+  const requiredPublicFiles = ['about.html','privacy-policy.html','terms-and-disclaimer.html','editorial-policy.html','robots.txt','sitemap.xml','ads.txt'];
+  for (const file of requiredPublicFiles) {
+    if (!fs.existsSync(path.join(OUT, file))) throw new Error('Required public file was not copied to dist: ' + file);
+  }
+  const adsTxt = fs.readFileSync(path.join(OUT, 'ads.txt'), 'utf8').trim();
+  if (adsTxt !== 'google.com, pub-4485609330386151, DIRECT, f08c47fec0942fa0') throw new Error('ads.txt does not contain the expected Google publisher record.');
+  const robotsTxt = fs.readFileSync(path.join(OUT, 'robots.txt'), 'utf8');
+  if (!robotsTxt.includes('Allow: /') || !robotsTxt.includes('https://promptverse-official.vercel.app/sitemap.xml')) throw new Error('robots.txt is missing the public sitemap reference.');
+
+  const publicDir = path.join(ROOT, 'public');
   if (fs.existsSync(publicDir)) {
     for (const name of fs.readdirSync(publicDir)) {
       fs.cpSync(path.join(publicDir, name), path.join(OUT, name), {recursive:true});
