@@ -254,7 +254,7 @@
     "id": 108,
     "title": "YouTube Hook & Script Architect",
     "category": "Writing",
-    "desc": "Craft high-retention YouTube video intros and structured scripts that keep viewers watching.",
+    "desc": "Write clear YouTube video intros and structured scripts with audience-relevant pacing.",
     "prompt": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled '[Video Title]' aimed at [Target Audience]. Avoid clichés and include visual B-roll cues in brackets.",
     "tags": [
       "YouTube",
@@ -651,7 +651,7 @@
   },
   {
     "id": 129,
-    "title": "Twitter / X Thread Virality Generator",
+    "title": "Twitter / X Thread Structure & Hook Writer",
     "category": "Marketing",
     "desc": "Turn a complex idea into a clear, scannable seven-part X thread with a useful takeaway.",
     "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go engaging.",
@@ -1193,7 +1193,7 @@
   },
   {
     "id": 157,
-    "title": "AI-Detector Proof Humanizer & Voice Polisher",
+    "title": "Natural Tone & AI-Assisted Draft Editor",
     "category": "Writing",
     "desc": "Remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone.",
     "prompt": "Rewrite the following text to sound 100% human, conversational, and authoritative. Eliminate overused AI buzzwords (like 'delve', 'tapestry', 'testament', 'game-changer', 'in today's fast-paced world'), vary sentence lengths, and use active voice:\n\n[Paste AI Draft Here]",
@@ -1203,18 +1203,18 @@
       "Copywriting"
     ],
     "guide": {
-      "when_to_use": "Use AI-Detector Proof Humanizer & Voice Polisher when you need a deliverable for this brief: Remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Natural Tone & AI-Assisted Draft Editor when you need a deliverable for this brief: Remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Paste AI Draft Here) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Rewrite the following text to sound 100% human, conversational, and authoritative. Eliminate overused AI buzzwords (like 'delve', 'tapestry', 'testament', 'game-changer', 'in today's fast-paced world'), vary sentence lengths, and use active voice:\n\nOur team tested the new workflow with five customers. They completed setup more quickly, but the instructions need clearer examples.",
       "expected_output": "Expect a structured written draft or research synthesis for ai-detector proof humanizer & voice polisher. It should match this brief: remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI-Detector Proof Humanizer & Voice Polisher, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "pro_tips": "For Natural Tone & AI-Assisted Draft Editor, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
     }
   },
   {
     "id": 158,
-    "title": "High-Retention Documentary YouTube Script",
+    "title": "Documentary YouTube Script Planner",
     "category": "Writing",
-    "desc": "Write investigative, curiosity-loop storytelling scripts inspired by top documentary creators.",
+    "desc": "Write investigative documentary scripts with clear structure, evidence-aware storytelling and deliberate pacing.",
     "prompt": "Act as a documentary scriptwriter. Write a compelling 1,500-word script on '[Topic/Mystery/Case Study]'. Use open curiosity loops at the end of every section, weave in historical/data context, and include sound-design and B-roll cues throughout.",
     "tags": [
       "YouTube",
@@ -1222,11 +1222,11 @@
       "Documentary"
     ],
     "guide": {
-      "when_to_use": "Use High-Retention Documentary YouTube Script when you need a deliverable for this brief: Write investigative, curiosity-loop storytelling scripts inspired by top documentary creators. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Documentary YouTube Script Planner when you need a deliverable for this brief: Write investigative, curiosity-loop storytelling scripts inspired by top documentary creators. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Mystery/Case Study) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a documentary scriptwriter. Write a compelling 1,500-word script on 'how independent creators can explain a useful idea in a short video'. Use open curiosity loops at the end of every section, weave in historical/data context, and include sound-design and B-roll cues throughout.",
       "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-retention documentary youtube script. It should match this brief: write investigative, curiosity-loop storytelling scripts inspired by top documentary creators and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-Retention Documentary YouTube Script, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "For Documentary YouTube Script Planner, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -1385,9 +1385,9 @@
   },
   {
     "id": 167,
-    "title": "High-CTR YouTube Thumbnail & Title A/B Pairs",
+    "title": "YouTube Thumbnail & Title A/B Concept Generator",
     "category": "Marketing",
-    "desc": "Generate curiosity-gap titles paired with 3-word visual thumbnail concepts.",
+    "desc": "Generate curiosity-led title options paired with concise thumbnail concepts for audience testing.",
     "prompt": "Act as a YouTube packaging expert. Generate 8 high-CTR Title + Thumbnail pairings for a video about '[Video Topic]'. Keep titles under 55 characters and specify exact thumbnail visual layout + maximum 3 words of bold text on the image.",
     "tags": [
       "YouTube",
@@ -1395,11 +1395,11 @@
       "Thumbnails"
     ],
     "guide": {
-      "when_to_use": "Use High-CTR YouTube Thumbnail & Title A/B Pairs when you need a deliverable for this brief: Generate curiosity-gap titles paired with 3-word visual thumbnail concepts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube Thumbnail & Title A/B Concept Generator when you need a deliverable for this brief: Generate curiosity-gap titles paired with 3-word visual thumbnail concepts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Video Topic) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube packaging expert. Generate 8 high-CTR Title + Thumbnail pairings for a video about 'how independent creators can explain a useful idea in a short video'. Keep titles under 55 characters and specify exact thumbnail visual layout + maximum 3 words of bold text on the image.",
       "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-ctr youtube thumbnail & title a/b pairs. It should match this brief: generate curiosity-gap titles paired with 3-word visual thumbnail concepts and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For High-CTR YouTube Thumbnail & Title A/B Pairs, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
+      "pro_tips": "For YouTube Thumbnail & Title A/B Concept Generator, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
     }
   },
   {
@@ -1753,9 +1753,9 @@
   },
   {
     "id": 186,
-    "title": "AI-Proof Career Skill Gap & Upskilling Plan",
+    "title": "Career Skills & Upskilling Plan for an AI-Changed Workplace",
     "category": "Career",
-    "desc": "Identify the highest-leverage AI tools and skills to future-proof your specific profession.",
+    "desc": "Identify relevant AI tools and skills to help plan professional development as the field changes.",
     "prompt": "Act as a Future-of-Work career strategist. Analyze how AI is transforming the '[Your Job Title]' role. List the top 5 tasks being automated, the 5 high-value human + AI skills that command top salaries, and a 60-day practical learning plan with project ideas.",
     "tags": [
       "AI Skills",
@@ -1764,16 +1764,16 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use AI-Proof Career Skill Gap & Upskilling Plan when you need a deliverable for this brief: Identify the highest-leverage AI tools and skills to future-proof your specific profession. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Career Skills & Upskilling Plan for an AI-Changed Workplace when you need a deliverable for this brief: Identify the highest-leverage AI tools and skills to future-proof your specific profession. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Your Job Title) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Future-of-Work career strategist. Analyze how AI is transforming the 'Junior Product Manager' role. List the top 5 tasks being automated, the 5 high-value human + AI skills that command top salaries, and a 60-day practical learning plan with project ideas.",
       "expected_output": "Expect a career document, interview preparation, or role-specific action plan for ai-proof career skill gap & upskilling plan. It should match this brief: identify the highest-leverage AI tools and skills to future-proof your specific profession and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI-Proof Career Skill Gap & Upskilling Plan, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "For Career Skills & Upskilling Plan for an AI-Changed Workplace, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
     }
   },
   {
     "id": 187,
-    "title": "Upwork & Fiverr High-Win Freelance Proposal",
+    "title": "Freelance Proposal Writer for Upwork & Fiverr",
     "category": "Career",
     "desc": "Write a tailored freelance proposal using the actual job brief, relevant skills and verified work examples.",
     "prompt": "Act as a freelance proposal editor. Write a concise proposal for this job post: [Paste Job Post]. Start with a specific observation about the brief, explain the relevant skills I actually have, outline a practical approach and end with one useful question. Use past results only when I provide accurate examples. Do not invent clients, credentials, ratings or outcomes.",
@@ -3983,9 +3983,9 @@
   },
   {
     "id": 299,
-    "title": "High-RPM AdSense Layout & Core Web Vitals Protector",
+    "title": "AdSense Layout & Core Web Vitals Reviewer",
     "category": "Marketing",
-    "desc": "Deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties.",
+    "desc": "Review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts.",
     "prompt": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a '[Website Type, e.g., AI Prompt Library / Tech Blog]' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
     "tags": [
       "AdSense",
@@ -3994,7 +3994,7 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use High-RPM AdSense Layout & Core Web Vitals Protector when you need a deliverable for this brief: Deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use AdSense Layout & Core Web Vitals Reviewer when you need a deliverable for this brief: Deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Prompt Library / Tech Blog) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a 'AI prompt library and practical tech blog' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-rpm adsense layout & core web vitals protector. It should match this brief: deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
@@ -4444,7 +4444,7 @@
     "id": 322,
     "title": "YouTube Documentary Scriptwriting Framework",
     "category": "Writing",
-    "desc": "Draft high-retention investigative documentary scripts with powerful psychological hooks and pacing.",
+    "desc": "Draft investigative documentary scripts with clear structure, sourced claims and considered pacing.",
     "prompt": "Act as an investigative documentary filmmaker and retention specialist. Write an engaging 1,200-word script opening for a documentary on '[Topic]'. Incorporate a cold open hook, dramatic narrative tension beats every 90 seconds, and seamless curiosity loops.",
     "tags": [
       "YouTube",
@@ -4481,9 +4481,9 @@
   },
   {
     "id": 324,
-    "title": "Substack & Beehiiv High-Conversion Welcome Email Series",
+    "title": "Newsletter Welcome Email Series",
     "category": "Writing",
-    "desc": "Welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership.",
+    "desc": "Create a three-part automated welcome sequence that introduces the publication, sets expectations and gives subscribers useful next steps.",
     "prompt": "Act as a top newsletter creator. Design a 3-part welcome email sequence for my publication '[Publication Name]' covering '[Niche]'. Email 1: Instant value delivery + best-of links. Email 2: Personal origin story + core philosophy. Email 3: Community engagement prompt + social handles.",
     "tags": [
       "Newsletter",
@@ -4492,11 +4492,11 @@
       "Writing"
     ],
     "guide": {
-      "when_to_use": "Use Substack & Beehiiv High-Conversion Welcome Email Series when you need a deliverable for this brief: Welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Newsletter Welcome Email Series when you need a deliverable for this brief: Welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Publication Name, Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a top newsletter creator. Design a 3-part welcome email sequence for my publication 'The Practical AI Newsletter' covering 'independent e-commerce retailers'. Email 1: Instant value delivery + best-of links. Email 2: Personal origin story + core philosophy. Email 3: Community engagement prompt + social handles.",
       "expected_output": "Expect a ready-to-edit email or message draft for substack & beehiiv high-conversion welcome email series. It should match this brief: welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Substack & Beehiiv High-Conversion Welcome Email Series, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "pro_tips": "For Newsletter Welcome Email Series, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
     }
   },
   {
@@ -4521,7 +4521,7 @@
   },
   {
     "id": 326,
-    "title": "High-Ticket B2B Case Study Narrative Builder",
+    "title": "B2B Case Study Narrative Builder for Complex Sales",
     "category": "Writing",
     "desc": "Turn supplied client metrics and approved testimonials into a clearly sourced B2B case-study draft.",
     "prompt": "Act as a B2B case-study editor. Organize the client information I provide into Problem, Approach and Outcome sections. Use only verified metrics, approved quotations and facts supplied by the client. Mark missing evidence, explain the measurement period and do not invent ROI, testimonials or results. Confirm that the client has permissioned the material for publication.",
@@ -4661,7 +4661,7 @@
   },
   {
     "id": 333,
-    "title": "Google AdSense High-RPM Ad Layout & Policy Optimizer",
+    "title": "Google AdSense Layout & Policy Reviewer",
     "category": "Marketing",
     "desc": "Review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience.",
     "prompt": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
@@ -4672,7 +4672,7 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Google AdSense High-RPM Ad Layout & Policy Optimizer when you need a deliverable for this brief: Maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Google AdSense Layout & Policy Reviewer when you need a deliverable for this brief: Maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
       "expected_output": "Expect a structured policy, handbook, procedure, or scope document for google adsense high-rpm ad layout & policy optimizer. It should match this brief: maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
@@ -4741,9 +4741,9 @@
   },
   {
     "id": 337,
-    "title": "Pinterest SEO Traffic Machine Pin Optimizer",
+    "title": "Pinterest SEO Pin Title & Description Optimizer",
     "category": "Marketing",
-    "desc": "Generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest.",
+    "desc": "Generate relevant, keyword-informed pin titles and descriptions for Pinterest search.",
     "prompt": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about '[Topic/URL]' to capture high organic search volume.",
     "tags": [
       "Pinterest",
@@ -4752,11 +4752,11 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Pinterest SEO Traffic Machine Pin Optimizer when you need a deliverable for this brief: Generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Pinterest SEO Pin Title & Description Optimizer when you need a deliverable for this brief: Generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/URL) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about 'a practical guide to improving search visibility for a small business website' to capture high organic search volume.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo traffic machine pin optimizer. It should match this brief: generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Pinterest SEO Traffic Machine Pin Optimizer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "For Pinterest SEO Pin Title & Description Optimizer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
   {
@@ -4801,9 +4801,9 @@
   },
   {
     "id": 340,
-    "title": "YouTube Channel Packaging & High-CTR Title Generator",
+    "title": "YouTube Channel Packaging & Title Test Planner",
     "category": "Marketing",
-    "desc": "Combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate.",
+    "desc": "Develop title options and thumbnail concepts that can be tested for clarity and audience relevance.",
     "prompt": "Act as a YouTube Packaging Strategist. Generate 10 high-CTR Title and Thumbnail concepts for a video titled '[Video Idea]'. Ensure titles use curiosity loops under 55 characters and describe explicit thumbnail imagery with max 3 words of bold text.",
     "tags": [
       "YouTube",
@@ -4812,11 +4812,11 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use YouTube Channel Packaging & High-CTR Title Generator when you need a deliverable for this brief: Combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube Channel Packaging & Title Test Planner when you need a deliverable for this brief: Combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Video Idea) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube Packaging Strategist. Generate 10 high-CTR Title and Thumbnail concepts for a video titled 'how independent creators can explain a useful idea in a short video'. Ensure titles use curiosity loops under 55 characters and describe explicit thumbnail imagery with max 3 words of bold text.",
       "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube channel packaging & high-ctr title generator. It should match this brief: combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For YouTube Channel Packaging & High-CTR Title Generator, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
+      "pro_tips": "For YouTube Channel Packaging & Title Test Planner, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
     }
   },
   {
@@ -4841,9 +4841,9 @@
   },
   {
     "id": 342,
-    "title": "AI Automation Agency (AAA) Client Pitch Deck",
+    "title": "AI Automation Agency Workflow Pitch Deck",
     "category": "Business",
-    "desc": "Package high-ticket AI workflow automation services for traditional local and regional businesses.",
+    "desc": "Present a practical AI workflow automation service with scope, use cases, assumptions and implementation steps.",
     "prompt": "Act as an AI Agency Consultant. Structure a 6-slide client pitch deck for selling custom AI customer support agents and lead-qualification workflows to [Target Industry, e.g., Real Estate Agencies]. Highlight time saved, increased conversion, and flat monthly retainer pricing.",
     "tags": [
       "AI Agency",
@@ -4852,11 +4852,11 @@
       "Business"
     ],
     "guide": {
-      "when_to_use": "Use AI Automation Agency (AAA) Client Pitch Deck when you need a deliverable for this brief: Package high-ticket AI workflow automation services for traditional local and regional businesses. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use AI Automation Agency Workflow Pitch Deck when you need a deliverable for this brief: Package high-ticket AI workflow automation services for traditional local and regional businesses. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Target Industry, e.g., Real Estate Agencies) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an AI Agency Consultant. Structure a 6-slide client pitch deck for selling custom AI customer support agents and lead-qualification workflows to independent e-commerce retailers. Highlight time saved, increased conversion, and flat monthly retainer pricing.",
       "expected_output": "Expect a practical business document, workflow, or decision aid for ai automation agency (aaa) client pitch deck. It should match this brief: package high-ticket AI workflow automation services for traditional local and regional businesses and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI Automation Agency (AAA) Client Pitch Deck, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "For AI Automation Agency Workflow Pitch Deck, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
   {
