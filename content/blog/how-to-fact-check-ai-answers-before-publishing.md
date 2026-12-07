@@ -2,10 +2,11 @@
 title: "How to Fact-Check AI Answers Before You Publish Them"
 slug: "how-to-fact-check-ai-answers-before-publishing"
 date: "2026-12-06"
+date_modified: "2026-12-07"
 category: "AI Research"
 description: "A practical verification workflow for checking AI-generated facts, quotations, statistics, links and summaries before using them in articles, reports or business content."
 featured_image: "/images/blog-ai-fact-check.svg"
-image_alt: "Fact-checking an AI-generated answer against reliable sources"
+image_alt: "Fact-checking workflow comparing AI-generated claims with original sources and evidence"
 draft: false
 seo_title: "How to Fact-Check AI Answers Before Publishing | PromptVerse AI"
 seo_description: "Learn how to verify AI-generated claims, trace primary sources, check quotes and statistics, and document corrections before publishing."
@@ -178,3 +179,9 @@ Google's [guidance on helpful, reliable, people-first content](https://developer
 Fact-checking is a process of tracing claims back to evidence. Break the draft into individual statements, consult primary sources, verify numbers and quotations, distinguish fact from interpretation and remove anything you cannot support. AI can help organize the work, but the publisher remains responsible for what appears on the page.
 
 For a repeatable prompt workflow, read [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html). For Google's content-quality principles, consult its [official people-first content guidance](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Use AI with Private Documents Safely](/blog/how-to-use-ai-with-private-documents-safely.html)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
