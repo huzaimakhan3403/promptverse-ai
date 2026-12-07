@@ -2,10 +2,11 @@
 title: "How to Use AI with Private Documents: A Practical Privacy Checklist"
 slug: "how-to-use-ai-with-private-documents-safely"
 date: "2026-12-06"
+date_modified: "2026-12-07"
 category: "AI Safety"
 description: "A practical workflow for deciding what information to share with AI tools, redacting sensitive details, checking provider settings and reviewing outputs before use."
 featured_image: "/images/blog-ai-privacy.svg"
-image_alt: "Privacy checklist for using AI with work documents"
+image_alt: "Privacy checklist for classifying, redacting and reviewing documents before using AI tools"
 draft: false
 seo_title: "How to Use AI with Private Documents Safely | PromptVerse AI"
 seo_description: "Learn how to prepare, redact and review documents before using AI tools, with a step-by-step privacy checklist for personal and work information."
@@ -135,3 +136,9 @@ If any essential answer is unclear, use a fictional example or an approved inter
 AI can make document work faster, but safe use starts with information handling. Classify the material, minimize what you share, check the provider and your organization's rules, and verify the result before acting. When permission is uncertain, do not upload the document. Use a redacted or fictional example until the correct approval is in place.
 
 For more reliable prompting, see our guide on [testing and improving AI prompts](/blog/how-to-test-and-improve-ai-prompts.html) and the [OpenAI Data Controls documentation](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt).
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Fact-Check AI Answers Before Publishing](/blog/how-to-fact-check-ai-answers-before-publishing.html)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
