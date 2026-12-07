@@ -20,10 +20,10 @@
   },
   {
     "id": 2,
-    "title": "Viral Social Media Post Creator",
+    "title": "Social Media Post & Engagement Writer",
     "category": "Marketing",
     "desc": "Draft platform-specific social posts with clear hooks, useful structure and a call to action that fits the audience.",
-    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise virality or specific reach.",
+    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise reach and engagement or specific reach.",
     "tags": [
       "LinkedIn",
       "Growth",
@@ -135,7 +135,7 @@
   },
   {
     "id": 102,
-    "title": "High-Converting Viral Ad Copywriter",
+    "title": "Evidence-Based Ad Copywriter",
     "category": "Marketing",
     "desc": "Generate alternative ad hooks and AIDA/PAS copy frameworks for review and testing in a defined campaign.",
     "prompt": "Act as a direct-response copywriter. Create five distinct ad hooks and one draft using the PAS framework for [Product/Service]. Audience: [Audience]. Use only product facts, offers and customer evidence I provide. Mark any claim that needs proof, avoid fake scarcity or testimonials, and do not promise a conversion rate or sales result.",
@@ -158,7 +158,7 @@
     "title": "SEO Optimized Blog Post Outliner",
     "category": "Writing",
     "desc": "Create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching.",
-    "prompt": "Act as an expert SEO Content Strategist. Create a detailed, click-worthy blog post outline for the target keyword '[Insert Keyword]'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
+    "prompt": "Act as an expert SEO Content Strategist. Create a detailed, reader-focused blog post outline for the target keyword '[Insert Keyword]'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
     "tags": [
       "Writing",
       "SEO",
@@ -168,7 +168,7 @@
     "guide": {
       "when_to_use": "Use SEO Optimized Blog Post Outliner when you need a deliverable for this brief: Create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Insert Keyword) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an expert SEO Content Strategist. Create a detailed, click-worthy blog post outline for the target keyword 'AI productivity tools for small business owners'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
+      "example_input": "Act as an expert SEO Content Strategist. Create a detailed, reader-focused blog post outline for the target keyword 'AI productivity tools for small business owners'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
       "expected_output": "Expect a structured written draft or research synthesis for seo optimized blog post outliner. It should match this brief: create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For SEO Optimized Blog Post Outliner, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
     }
@@ -252,7 +252,7 @@
   },
   {
     "id": 108,
-    "title": "Viral YouTube Hook & Script Architect",
+    "title": "YouTube Hook & Script Architect",
     "category": "Writing",
     "desc": "Craft high-retention YouTube video intros and structured scripts that keep viewers watching.",
     "prompt": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled '[Video Title]' aimed at [Target Audience]. Avoid clichés and include visual B-roll cues in brackets.",
@@ -262,11 +262,11 @@
       "Content"
     ],
     "guide": {
-      "when_to_use": "Use Viral YouTube Hook & Script Architect when you need a deliverable for this brief: Craft high-retention YouTube video intros and structured scripts that keep viewers watching. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use engaging YouTube Hook & Script Architect when you need a deliverable for this brief: Craft high-retention YouTube video intros and structured scripts that keep viewers watching. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Video Title, Target Audience) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled 'How Small Teams Can Automate Repetitive Admin Work' aimed at owners of small service businesses. Avoid clichés and include visual B-roll cues in brackets.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for viral youtube hook & script architect. It should match this brief: craft high-retention YouTube video intros and structured scripts that keep viewers watching and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral YouTube Hook & Script Architect, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for engaging youtube hook & script architect. It should match this brief: craft high-retention YouTube video intros and structured scripts that keep viewers watching and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For engaging YouTube Hook & Script Architect, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -309,7 +309,7 @@
   },
   {
     "id": 111,
-    "title": "High-Converting Cold Email Sequence",
+    "title": "Persuasive Cold Email Sequence Writer",
     "category": "Marketing",
     "desc": "Draft a three-email B2B outreach sequence with relevant, respectful follow-ups.",
     "prompt": "Write a 3-email B2B outreach sequence for [Product/Service], targeting [Job Title] at [Company Type]. Keep the first email under 100 words, make the value proposition specific, and use a polite follow-up after 3 days and a final close-the-loop message after 7 days. Use case studies, customer results or metrics only when I provide verifiable details; otherwise use a useful observation without inventing proof.",
@@ -556,7 +556,7 @@
   },
   {
     "id": 124,
-    "title": "Viral TikTok & Reels Hook Generator",
+    "title": "TikTok & Reels Hook Generator",
     "category": "Writing",
     "desc": "Generate opening-hook options for TikTok and Reels, grouped by creative angle and audience relevance.",
     "prompt": "Act as a short-form video editor. Generate 10 opening hooks for TikTok and Instagram Reels about [Topic/Niche] for [Audience]. Group them by angle, such as curiosity, practical tip, misconception or personal lesson. Avoid deceptive claims, fake urgency and unsupported promises. Do not guarantee views or engagement.",
@@ -654,7 +654,7 @@
     "title": "Twitter / X Thread Virality Generator",
     "category": "Marketing",
     "desc": "Turn a complex idea into a clear, scannable seven-part X thread with a useful takeaway.",
-    "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go viral.",
+    "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go engaging.",
     "tags": [
       "Twitter",
       "Threads",
@@ -1137,7 +1137,7 @@
     "title": "Faceless YouTube Shorts & Reels Automation Script",
     "category": "Writing",
     "desc": "Create a 60-second vertical video script with narration and scene-by-scene visual prompts.",
-    "prompt": "Act as a short-form video producer. Write a 60-second script about '[Topic]' for [Audience]. Use a clear opening, one main idea, a logical progression and a concise ending. Format it as a two-column table: voiceover narration (about 120–140 words maximum) and a visual prompt for each scene. Aim for clear pacing and viewer value; do not promise a particular retention rate or virality.",
+    "prompt": "Act as a short-form video producer. Write a 60-second script about '[Topic]' for [Audience]. Use a clear opening, one main idea, a logical progression and a concise ending. Format it as a two-column table: voiceover narration (about 120–140 words maximum) and a visual prompt for each scene. Aim for clear pacing and viewer value; do not promise a particular retention rate or reach and engagement.",
     "tags": [
       "Faceless Video",
       "YouTube Shorts",
@@ -1299,16 +1299,16 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Product Hunt Launch Day Copy & First Comment when you need a deliverable for this brief: Craft a viral Product Hunt tagline, gallery captions, and maker's first comment. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Product Hunt Launch Day Copy & First Comment when you need a deliverable for this brief: Craft a engaging Product Hunt tagline, gallery captions, and maker's first comment. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product Name, What It Does) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a top Product Hunt launch strategist. Prepare complete launch copy for my product 'an appointment-booking platform for independent clinics', which does 'summarizes the active webpage and extracts key action items'. Provide: 1) A 60-character tagline, 2) Short description (260 chars), 3) 5 screenshot headline captions, and 4) An authentic Maker's First Comment that sparks upvotes and feedback.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for product hunt launch day copy & first comment. It should match this brief: craft a viral Product Hunt tagline, gallery captions, and maker's first comment and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for product hunt launch day copy & first comment. It should match this brief: craft a engaging Product Hunt tagline, gallery captions, and maker's first comment and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Product Hunt Launch Day Copy & First Comment, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
   {
     "id": 163,
-    "title": "Viral Free Mini-Tool Lead Magnet Ideator",
+    "title": "Free Mini-Tool Lead Magnet Ideator",
     "category": "Marketing",
     "desc": "Develop practical ideas for free calculators or generators, including their audience, core function, and potential search intent.",
     "prompt": "Act as a Product-Led Growth (PLG) marketer. Suggest 5 free browser-based mini-tools or calculators I can build on my website in the '[Niche]' space to attract organic search traffic and convert visitors into users of my main offer '[Main Offer]'.",
@@ -1318,10 +1318,10 @@
       "Lead Magnet"
     ],
     "guide": {
-      "when_to_use": "Use Viral Free Mini-Tool Lead Magnet Ideator when you need a deliverable for this brief: Generate free interactive calculator/generator ideas that drive massive organic SEO traffic. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use engaging Free Mini-Tool Lead Magnet Ideator when you need a deliverable for this brief: Generate free interactive calculator/generator ideas that drive massive organic SEO traffic. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Niche, Main Offer) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Product-Led Growth (PLG) marketer. Suggest 5 free browser-based mini-tools or calculators I can build on my website in the 'independent e-commerce retailers' space to attract organic search traffic and convert visitors into users of my main offer 'an appointment-booking platform for independent clinics'.",
-      "expected_output": "Expect a transparent calculation or financial model with stated assumptions for viral free mini-tool lead magnet ideator. It should match this brief: generate free interactive calculator/generator ideas that drive massive organic SEO traffic and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a transparent calculation or financial model with stated assumptions for engaging free mini-tool lead magnet ideator. It should match this brief: generate free interactive calculator/generator ideas that drive massive organic SEO traffic and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Keep the tool focused on one task and make the result genuinely useful without requiring an email address. Test it with people in the intended audience, check mobile usability, and explain any assumptions behind its calculations."
     }
   },
@@ -1559,7 +1559,7 @@
   },
   {
     "id": 176,
-    "title": "YouTube Viral High-Contrast Thumbnail Background",
+    "title": "YouTube High-Contrast Thumbnail Background Designer",
     "category": "Image Generation",
     "desc": "Generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails.",
     "prompt": "Dramatic high-contrast studio background for a tech YouTube thumbnail, futuristic dark server room with glowing neon cyan and orange rim lights, shallow depth of field bokeh, clean negative space on the right side for text overlay, 8k octane render --ar 16:9 --v 6.0",
@@ -1569,11 +1569,11 @@
       "Creator"
     ],
     "guide": {
-      "when_to_use": "Use YouTube Viral High-Contrast Thumbnail Background when you need a deliverable for this brief: Generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube engaging High-Contrast Thumbnail Background when you need a deliverable for this brief: Generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Specify the subject's appearance, setting, framing, lighting, palette, visual medium, and aspect ratio. State what should remain unchanged and what to avoid. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Dramatic high-contrast studio background for a tech YouTube thumbnail, futuristic dark server room with glowing neon cyan and orange rim lights, shallow depth of field bokeh, clean negative space on the right side for text overlay, 8k octane render --ar 16:9 --v 6.0",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube viral high-contrast thumbnail background. It should match this brief: generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For YouTube Viral High-Contrast Thumbnail Background, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube engaging high-contrast thumbnail background. It should match this brief: generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For YouTube engaging High-Contrast Thumbnail Background, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
     }
   },
   {
@@ -1744,10 +1744,10 @@
       "Sales"
     ],
     "guide": {
-      "when_to_use": "Use Digital Product Gumroad / LemonSqueezy Sales Page when you need a deliverable for this brief: Write high-converting product descriptions for templates, prompt packs, and Notion systems. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Digital Product Gumroad / LemonSqueezy Sales Page when you need a deliverable for this brief: Write conversion-focused product descriptions for templates, prompt packs, and Notion systems. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Digital Product Name) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Write a persuasive product description page for Gumroad/LemonSqueezy selling 'an appointment-booking platform for independent clinics'. Include a benefit-driven headline, 'Who is this for?' checklist, bulleted 'What's Inside' breakdown, 3 objection-handling FAQs, and an urgent CTA.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for digital product gumroad / lemonsqueezy sales page. It should match this brief: write high-converting product descriptions for templates, prompt packs, and Notion systems and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a practical business document, workflow, or decision aid for digital product gumroad / lemonsqueezy sales page. It should match this brief: write conversion-focused product descriptions for templates, prompt packs, and Notion systems and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Digital Product Gumroad / LemonSqueezy Sales Page, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
@@ -1985,7 +1985,7 @@
   },
   {
     "id": 198,
-    "title": "Viral GitHub README Portfolio Showcase",
+    "title": "GitHub README Portfolio Showcase Writer",
     "category": "Career",
     "desc": "Design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges.",
     "prompt": "Act as a Senior Developer Advocate. Write a stunning, highly engaging GitHub profile `README.md` markdown file for [Your Name], a [Your Role, e.g., Full-Stack AI Builder]. Include dynamic GitHub stats cards, tech stack badge grids, featured project highlights, and a professional 'Contact / Hire Me' callout.",
@@ -1995,11 +1995,11 @@
       "Career"
     ],
     "guide": {
-      "when_to_use": "Use Viral GitHub README Portfolio Showcase when you need a deliverable for this brief: Design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use engaging GitHub README Portfolio Showcase when you need a deliverable for this brief: Design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Your Name, Your Role, e.g., Full-Stack AI Builder) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Senior Developer Advocate. Write a stunning, highly engaging GitHub profile `README.md` markdown file for Alex Morgan, a Junior Product Manager. Include dynamic GitHub stats cards, tech stack badge grids, featured project highlights, and a professional 'Contact / Hire Me' callout.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for viral github readme portfolio showcase. It should match this brief: design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral GitHub README Portfolio Showcase, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for engaging github readme portfolio showcase. It should match this brief: design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For engaging GitHub README Portfolio Showcase, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
     }
   },
   {
@@ -2381,7 +2381,7 @@
   },
   {
     "id": 218,
-    "title": "Google Discover & Viral Click-Worthy Article Angle Generator",
+    "title": "Google Discover Article Angle Generator",
     "category": "Writing",
     "desc": "Craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds.",
     "prompt": "Act as a Digital Media Editor specializing in Google Discover traffic. For the niche '[Topic/Niche]', generate 10 high-curiosity, non-clickbait headlines that trigger emotional interest or timely relevance. For the top 3 headlines, outline a fast-paced 800-word article structure.",
@@ -2392,11 +2392,11 @@
       "Traffic"
     ],
     "guide": {
-      "when_to_use": "Use Google Discover & Viral Click-Worthy Article Angle Generator when you need a deliverable for this brief: Craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Google Discover & engaging reader-focused Article Angle Generator when you need a deliverable for this brief: Craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Digital Media Editor specializing in Google Discover traffic. For the niche 'how a small team can use a clear, repeatable process to solve a common problem', generate 10 high-curiosity, non-clickbait headlines that trigger emotional interest or timely relevance. For the top 3 headlines, outline a fast-paced 800-word article structure.",
-      "expected_output": "Expect a structured written draft or research synthesis for google discover & viral click-worthy article angle generator. It should match this brief: craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Google Discover & Viral Click-Worthy Article Angle Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "expected_output": "Expect a structured written draft or research synthesis for google discover & engaging reader-focused article angle generator. It should match this brief: craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Google Discover & engaging reader-focused Article Angle Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
     }
   },
   {
@@ -2441,7 +2441,7 @@
   },
   {
     "id": 221,
-    "title": "Substack & Medium Viral Essay Opener (5 Hooks)",
+    "title": "Substack & Medium Essay Opener (5 Hooks)",
     "category": "Writing",
     "desc": "Write gripping opening paragraphs using personal story, contrarian truth, or surprising data.",
     "prompt": "Act as a bestselling essayist. Write 5 distinct opening paragraphs (100 words each) for an essay about '[Topic]'. Use these 5 angles: 1) Vulnerable personal moment, 2) Counter-intuitive industry truth, 3) Surprising statistic, 4) Vivid scene-setting, and 5) Direct reader challenge.",
@@ -2452,11 +2452,11 @@
       "Hooks"
     ],
     "guide": {
-      "when_to_use": "Use Substack & Medium Viral Essay Opener (5 Hooks) when you need a deliverable for this brief: Write gripping opening paragraphs using personal story, contrarian truth, or surprising data. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Substack & Medium engaging Essay Opener (5 Hooks) when you need a deliverable for this brief: Write gripping opening paragraphs using personal story, contrarian truth, or surprising data. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a bestselling essayist. Write 5 distinct opening paragraphs (100 words each) for an essay about 'practical ways small businesses can use AI responsibly'. Use these 5 angles: 1) Vulnerable personal moment, 2) Counter-intuitive industry truth, 3) Surprising statistic, 4) Vivid scene-setting, and 5) Direct reader challenge.",
-      "expected_output": "Expect a structured written draft or research synthesis for substack & medium viral essay opener (5 hooks). It should match this brief: write gripping opening paragraphs using personal story, contrarian truth, or surprising data and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Substack & Medium Viral Essay Opener (5 Hooks), define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "expected_output": "Expect a structured written draft or research synthesis for substack & medium engaging essay opener (5 hooks). It should match this brief: write gripping opening paragraphs using personal story, contrarian truth, or surprising data and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Substack & Medium engaging Essay Opener (5 Hooks), define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -2472,10 +2472,10 @@
       "Blogging"
     ],
     "guide": {
-      "when_to_use": "Use Product Comparison & 'Best X vs Y' SEO Review Writer when you need a deliverable for this brief: Write unbiased, high-converting comparison articles with pros/cons tables and buyer recommendations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Product Comparison & 'Best X vs Y' SEO Review Writer when you need a deliverable for this brief: Write unbiased, conversion-focused comparison articles with pros/cons tables and buyer recommendations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product A, Product B, Target User) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Tech Product Reviewer. Write a comprehensive, objective comparison guide between 'an appointment-booking platform for independent clinics' and 'an appointment-booking platform for independent clinics' for owners of small service businesses with limited time. Include a quick verdict summary box, a Markdown feature comparison table, pros/cons for each, and 'Who should buy which?' recommendations.",
-      "expected_output": "Expect a structured written draft or research synthesis for product comparison & 'best x vs y' seo review writer. It should match this brief: write unbiased, high-converting comparison articles with pros/cons tables and buyer recommendations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured written draft or research synthesis for product comparison & 'best x vs y' seo review writer. It should match this brief: write unbiased, conversion-focused comparison articles with pros/cons tables and buyer recommendations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Product Comparison & 'Best X vs Y' SEO Review Writer, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
     }
   },
@@ -2658,7 +2658,7 @@
   },
   {
     "id": 232,
-    "title": "Viral WhatsApp & Telegram Channel Broadcast Writer",
+    "title": "WhatsApp & Telegram Channel Broadcast Writer",
     "category": "Writing",
     "desc": "Craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities.",
     "prompt": "Act as a Community Manager. Write 3 punchy, high-engagement broadcast messages (under 90 words each) for a WhatsApp/Telegram channel about '[Topic/Offer]'. Use bold formatting, clean spacing, bullet points, and a clear link click CTA.",
@@ -2669,11 +2669,11 @@
       "Copywriting"
     ],
     "guide": {
-      "when_to_use": "Use Viral WhatsApp & Telegram Channel Broadcast Writer when you need a deliverable for this brief: Craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use engaging WhatsApp & Telegram Channel Broadcast Writer when you need a deliverable for this brief: Craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Offer) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Community Manager. Write 3 punchy, high-engagement broadcast messages (under 90 words each) for a WhatsApp/Telegram channel about 'how a small team can use a clear, repeatable process to solve a common problem'. Use bold formatting, clean spacing, bullet points, and a clear link click CTA.",
-      "expected_output": "Expect a structured written draft or research synthesis for viral whatsapp & telegram channel broadcast writer. It should match this brief: craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral WhatsApp & Telegram Channel Broadcast Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "expected_output": "Expect a structured written draft or research synthesis for engaging whatsapp & telegram channel broadcast writer. It should match this brief: craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For engaging WhatsApp & Telegram Channel Broadcast Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
     }
   },
   {
@@ -2797,7 +2797,7 @@
   },
   {
     "id": 239,
-    "title": "Viral Waitlist & Pre-Launch Referral Landing Copy",
+    "title": "Waitlist & Pre-Launch Referral Landing Copy",
     "category": "Marketing",
     "desc": "Plan pre-launch waitlist copy and referral messaging with clear, achievable offer terms.",
     "prompt": "Act as a product marketing editor. Draft pre-launch waitlist page copy for [Upcoming Product]. Explain what is known, who the product is for, what early access means and how sign-up data will be used. If referral rewards are included, specify realistic eligibility, limits and fulfilment terms. Do not invent scarcity, launch dates, endorsements or guaranteed outcomes.",
@@ -2897,7 +2897,7 @@
     "title": "YouTube Shorts / Reels Trend-Jacking Angle Finder",
     "category": "Marketing",
     "desc": "Explore timely topic angles for short-form videos and assess whether each trend is relevant to the channel's audience.",
-    "prompt": "Act as a short-form content editor. Using this trend or news item supplied by me: [Trending News/Tool], suggest five ways it could be explained to [Audience/Niche] in a 45-second video. Identify what needs current verification, avoid repeating unconfirmed claims and do not promise virality or reach.",
+    "prompt": "Act as a short-form content editor. Using this trend or news item supplied by me: [Trending News/Tool], suggest five ways it could be explained to [Audience/Niche] in a 45-second video. Identify what needs current verification, avoid repeating unconfirmed claims and do not promise reach and engagement or reach.",
     "tags": [
       "Trend Jacking",
       "Short-Form Video",
@@ -2962,10 +2962,10 @@
       "Social Selling"
     ],
     "guide": {
-      "when_to_use": "Use LinkedIn Comment-to-DM Lead Magnet Funnel when you need a deliverable for this brief: Write viral LinkedIn 'Comment [WORD] and I'll send you...' posts that explode reach and leads. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use LinkedIn Comment-to-DM Lead Magnet Funnel when you need a deliverable for this brief: Write engaging LinkedIn 'Comment [WORD] and I'll send you...' posts that improve relevance and invite discussion and leads. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Free Resource/Tool Name, KEYWORD) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a LinkedIn Growth Hacker. Write a high-engagement post offering my free resource 'Small Business Website Audit Checklist'. Include a results-backed hook, a 4-bullet preview of what's inside, and a clear 'Comment AI productivity tools for small business owners below and I'll DM it to you' CTA.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for linkedin comment-to-dm lead magnet funnel. It should match this brief: write viral LinkedIn 'Comment [WORD] and I'll send you...' posts that explode reach and leads and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for linkedin comment-to-dm lead magnet funnel. It should match this brief: write engaging LinkedIn 'Comment [WORD] and I'll send you...' posts that improve relevance and invite discussion and leads and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For LinkedIn Comment-to-DM Lead Magnet Funnel, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
@@ -4442,7 +4442,7 @@
   },
   {
     "id": 322,
-    "title": "Viral YouTube Documentary Scriptwriting Framework",
+    "title": "YouTube Documentary Scriptwriting Framework",
     "category": "Writing",
     "desc": "Draft high-retention investigative documentary scripts with powerful psychological hooks and pacing.",
     "prompt": "Act as an investigative documentary filmmaker and retention specialist. Write an engaging 1,200-word script opening for a documentary on '[Topic]'. Incorporate a cold open hook, dramatic narrative tension beats every 90 seconds, and seamless curiosity loops.",
@@ -4453,11 +4453,11 @@
       "Storytelling"
     ],
     "guide": {
-      "when_to_use": "Use Viral YouTube Documentary Scriptwriting Framework when you need a deliverable for this brief: Draft high-retention investigative documentary scripts with powerful psychological hooks and pacing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use engaging YouTube Documentary Scriptwriting Framework when you need a deliverable for this brief: Draft high-retention investigative documentary scripts with powerful psychological hooks and pacing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an investigative documentary filmmaker and retention specialist. Write an engaging 1,200-word script opening for a documentary on 'practical ways small businesses can use AI responsibly'. Incorporate a cold open hook, dramatic narrative tension beats every 90 seconds, and seamless curiosity loops.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for viral youtube documentary scriptwriting framework. It should match this brief: draft high-retention investigative documentary scripts with powerful psychological hooks and pacing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Viral YouTube Documentary Scriptwriting Framework, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for engaging youtube documentary scriptwriting framework. It should match this brief: draft high-retention investigative documentary scripts with powerful psychological hooks and pacing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For engaging YouTube Documentary Scriptwriting Framework, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -4581,10 +4581,10 @@
   },
   {
     "id": 329,
-    "title": "Viral Twitter / X Thread Hook & Architecture Writer",
+    "title": "Twitter / X Thread Hook & Architecture Writer",
     "category": "Writing",
     "desc": "Plan a structured X thread that explains a useful idea through concise, shareable points.",
-    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise virality or specific reach.",
+    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise reach and engagement or specific reach.",
     "tags": [
       "Twitter",
       "Threads",
@@ -4652,10 +4652,10 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Meta & TikTok UGC Ad Creative Brief Generator when you need a deliverable for this brief: Write high-converting User-Generated Content briefs that creators can shoot immediately. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Meta & TikTok UGC Ad Creative Brief Generator when you need a deliverable for this brief: Write conversion-focused User-Generated Content briefs that creators can shoot immediately. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product, Audience) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Paid Media Growth Marketer. Create a detailed UGC ad creative brief for 'an appointment-booking platform for independent clinics' targeting 'owners of small service businesses with limited time'. Include hook angles (Problem/Solution, Unboxing, Reaction), body talking points, visual overlays, and call-to-action guidelines.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for meta & tiktok ugc ad creative brief generator. It should match this brief: write high-converting User-Generated Content briefs that creators can shoot immediately and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for meta & tiktok ugc ad creative brief generator. It should match this brief: write conversion-focused User-Generated Content briefs that creators can shoot immediately and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Meta & TikTok UGC Ad Creative Brief Generator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
