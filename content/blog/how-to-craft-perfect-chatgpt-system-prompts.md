@@ -2,10 +2,11 @@
 title: "How to Craft Effective ChatGPT System Prompts"
 slug: "how-to-craft-perfect-chatgpt-system-prompts"
 date: "2026-11-11"
+date_modified: "2026-12-07"
 category: "Prompt Engineering"
 description: "Learn a practical framework for clear system prompts using roles, context, rules, examples and output formats."
 featured_image: "/images/blog-system-prompts.svg"
-image_alt: "How to Craft Perfect ChatGPT System Prompts"
+image_alt: "Structured system prompt framework showing role, task, context, constraints and output format"
 draft: false
 seo_title: "How to Craft Effective ChatGPT System Prompts | PromptVerse AI"
 seo_description: "Build clearer ChatGPT system prompts with a reusable framework, worked examples, boundaries and a practical testing checklist."
@@ -182,3 +183,9 @@ For more ready-to-adapt examples, explore the PromptVerse AI prompt library and 
 - [OpenAI: Prompt engineering best practices for ChatGPT](https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt) — advice for making ChatGPT instructions clear and specific.
 
 The controls available for system-level instructions vary by product and integration. Check the documentation for the environment where you plan to use the prompt.
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
+- [10 Best ChatGPT Prompts for Everyday Tasks](/blog/10-best-chatgpt-prompts-for-everyday-tasks.html)
