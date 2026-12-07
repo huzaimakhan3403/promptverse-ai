@@ -243,6 +243,37 @@ function main() {
     }
     fs.writeFileSync(sitemapPath,xml);
   }
+  const finalSitemap = fs.readFileSync(sitemapPath, 'utf8');
+  if (/\\\\n/.test(finalSitemap)) throw new Error('Generated sitemap contains a literal \\n sequence.');
+  const sitemapUrls = [...finalSitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(match => match[1]);
+  const expectedUrls = [
+    BASE + '/',
+    BASE + '/blog/',
+    ...posts.map(post => BASE + '/blog/' + post.slug + '.html'),
+    BASE + '/about.html',
+    BASE + '/privacy-policy.html',
+    BASE + '/terms-and-disclaimer.html',
+    BASE + '/editorial-policy.html'
+  ];
+  if (sitemapUrls.length !== 15 || new Set(sitemapUrls).size !== sitemapUrls.length) {
+    throw new Error('Sitemap must contain exactly 15 unique public URLs; found ' + sitemapUrls.length + '.');
+  }
+  const missingUrls = expectedUrls.filter(url => !sitemapUrls.includes(url));
+  const unexpectedUrls = sitemapUrls.filter(url => !expectedUrls.includes(url));
+  if (missingUrls.length || unexpectedUrls.length) {
+    throw new Error('Sitemap URL mismatch. Missing: ' + missingUrls.join(', ') + '. Unexpected: ' + unexpectedUrls.join(', '));
+  }
+  for (const url of expectedUrls) {
+    const pathname = new URL(url).pathname;
+    const outputPath = pathname === '/' ? path.join(OUT, 'index.html')
+      : pathname === '/blog/' ? path.join(OUT, 'blog', 'index.html')
+      : path.join(OUT, pathname.replace(/^\\//, ''));
+    if (!fs.existsSync(outputPath)) throw new Error('Sitemap URL has no matching build output: ' + url);
+  }
+  if (fs.readFileSync(path.join(OUT, 'ads.txt'), 'utf8').trim() !== 'google.com, pub-4485609330386151, DIRECT, f08c47fec0942fa0') {
+    throw new Error('Final build output has an invalid ads.txt publisher record.');
+  }
   console.log('PromptVerse build complete. Published CMS articles:',posts.length);
+  console.log('Verified sitemap URLs and build outputs:', sitemapUrls.length);
 }
 main();
