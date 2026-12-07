@@ -20,9 +20,9 @@
   },
   {
     "id": 2,
-    "title": "Social Media Post & Engagement Writer",
+    "title": "Engaging Social Media Post Creator",
     "category": "Marketing",
-    "desc": "Draft platform-specific social posts with clear hooks, useful structure and a call to action that fits the audience.",
+    "desc": "Draft platform-specific social posts with structured hooks, useful points and a call to action suited to the audience.",
     "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise reach and engagement or specific reach.",
     "tags": [
       "LinkedIn",
@@ -60,7 +60,7 @@
     "id": 4,
     "title": "SEO Article & Outline Generator",
     "category": "Writing",
-    "desc": "Create a search-focused article outline and draft that answers the reader's query with useful sections and supporting detail.",
+    "desc": "Create an article outline and draft structured for readability and search clarity, with useful sections and supporting detail.",
     "prompt": "Act as an SEO content editor. Draft an article about [Topic] for [Target Reader]. Start by identifying the likely search intent, then create a useful outline with an H1, logical H2/H3 sections, a concise meta description, practical examples and an FAQ. Use only facts and sources supplied or clearly identified for verification. Do not promise search rankings or invent statistics, citations or expertise.",
     "tags": [
       "SEO",
@@ -135,9 +135,9 @@
   },
   {
     "id": 102,
-    "title": "Evidence-Based Ad Copywriter",
+    "title": "Structured Ad Copywriter (AIDA & PAS)",
     "category": "Marketing",
-    "desc": "Generate alternative ad hooks and AIDA/PAS copy frameworks for review and testing in a defined campaign.",
+    "desc": "Create clear, persuasive ad hooks and AIDA/PAS copy frameworks for review and testing in a defined campaign.",
     "prompt": "Act as a direct-response copywriter. Create five distinct ad hooks and one draft using the PAS framework for [Product/Service]. Audience: [Audience]. Use only product facts, offers and customer evidence I provide. Mark any claim that needs proof, avoid fake scarcity or testimonials, and do not promise a conversion rate or sales result.",
     "tags": [
       "Marketing",
@@ -254,7 +254,7 @@
     "id": 108,
     "title": "YouTube Hook & Script Architect",
     "category": "Writing",
-    "desc": "Write clear YouTube video intros and structured scripts with audience-relevant pacing.",
+    "desc": "Write clear YouTube video openings and structured scripts with audience-relevant pacing and visual cues.",
     "prompt": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled '[Video Title]' aimed at [Target Audience]. Avoid clichés and include visual B-roll cues in brackets.",
     "tags": [
       "YouTube",
@@ -262,10 +262,10 @@
       "Content"
     ],
     "guide": {
-      "when_to_use": "Use engaging YouTube Hook & Script Architect when you need a deliverable for this brief: Craft high-retention YouTube video intros and structured scripts that keep viewers watching. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use this prompt to plan a YouTube video opening and structured script with clear pacing, useful visuals and an audience-relevant progression.",
       "how_to_customize": "Replace the prompt fields (Video Title, Target Audience) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled 'How Small Teams Can Automate Repetitive Admin Work' aimed at owners of small service businesses. Avoid clichés and include visual B-roll cues in brackets.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for engaging youtube hook & script architect. It should match this brief: craft high-retention YouTube video intros and structured scripts that keep viewers watching and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "A video script outline with a clear opening, organized sections, visual cues and a concise ending suited to the intended audience.",
       "pro_tips": "For engaging YouTube Hook & Script Architect, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
@@ -309,7 +309,7 @@
   },
   {
     "id": 111,
-    "title": "Persuasive Cold Email Sequence Writer",
+    "title": "B2B Cold Email Sequence Builder",
     "category": "Marketing",
     "desc": "Draft a three-email B2B outreach sequence with relevant, respectful follow-ups.",
     "prompt": "Write a 3-email B2B outreach sequence for [Product/Service], targeting [Job Title] at [Company Type]. Keep the first email under 100 words, make the value proposition specific, and use a polite follow-up after 3 days and a final close-the-loop message after 7 days. Use case studies, customer results or metrics only when I provide verifiable details; otherwise use a useful observation without inventing proof.",
