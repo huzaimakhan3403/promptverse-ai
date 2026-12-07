@@ -32,6 +32,7 @@ function readPosts() {
     .sort((a,b) => String(b.date || '').localeCompare(String(a.date || '')));
 
   const seen = new Set();
+  const publishedSlugs = new Set(posts.map(post => post.slug));
   for (const post of posts) {
     if (seen.has(post.slug)) throw new Error('Duplicate published blog slug: ' + post.slug);
     seen.add(post.slug);
@@ -40,11 +41,29 @@ function readPosts() {
         throw new Error('Published blog article "' + post.slug + '" is missing required metadata: ' + field);
       }
     }
-    if (!/^\\d{4}-\\d{2}-\\d{2}$/.test(dateOnly(post.date))) {
-      throw new Error('Published blog article "' + post.slug + '" has an invalid publication date.');
+    const publishedDate = dateOnly(post.date);
+    const modifiedDate = dateOnly(post.date_modified || post.date);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(publishedDate) || !/^\d{4}-\d{2}-\d{2}$/.test(modifiedDate) || modifiedDate < publishedDate) {
+      throw new Error('Published blog article "' + post.slug + '" has invalid publication or modification dates.');
     }
-    if (!(post.body.match(/^##\\s+/gm) || []).length) {
+    if (post.seo_description.length < 50 || post.seo_description.length > 170) {
+      throw new Error('Published blog article "' + post.slug + '" needs a unique SEO description between 50 and 170 characters.');
+    }
+    if (post.image_alt.trim().toLowerCase() === String(post.title).trim().toLowerCase()) {
+      throw new Error('Published blog article "' + post.slug + '" needs descriptive image alt text, not a repeated title.');
+    }
+    if (!(post.body.match(/^##\s+/gm) || []).length) {
       throw new Error('Published blog article "' + post.slug + '" needs at least one H2 section.');
+    }
+    const imagePath = String(post.featured_image).replace(/^\/+/, '');
+    const imageExists = [path.join(ROOT, imagePath), path.join(ROOT, 'public', imagePath)].some(candidate => fs.existsSync(candidate));
+    if (!imageExists) throw new Error('Featured image not found for blog article "' + post.slug + '": ' + post.featured_image);
+    const localLinks = [...post.body.matchAll(/\]\(\/blog\/([^/#?]+)(?:[#?][^)]*)?\)/g)];
+    for (const match of localLinks) {
+      const targetSlug = match[1].replace(/\.html$/i, '');
+      if (!publishedSlugs.has(targetSlug)) {
+        throw new Error('Broken internal blog link in "' + post.slug + '": ' + match[1]);
+      }
     }
   }
   return posts;
