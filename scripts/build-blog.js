@@ -149,10 +149,10 @@ function archivePage(posts) {
   }).join('\\n');
   const schema = {'@context':'https://schema.org','@type':'CollectionPage','name':'PromptVerse AI Guides','description':'Practical guides to AI prompts, tools, content workflows, privacy and responsible AI use.','url':BASE + '/blog/','mainEntity':{'@type':'ItemList','itemListElement':posts.map((p,i)=>({'@type':'ListItem','position':i+1,'url':BASE + '/blog/' + p.slug + '.html','name':p.title}))}};
   return '<!doctype html><html lang="en" class="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
-    '<title>AI Guides & Tutorials | PromptVerse AI</title><meta name="description" content="Browse practical PromptVerse guides on ChatGPT prompts, AI tools, image generation, content marketing, privacy and fact-checking.">' +
+    '<meta name="google-adsense-account" content="ca-pub-4485609330386151"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4485609330386151" crossorigin="anonymous"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-9KQMHVC90N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-9KQMHVC90N");</script>' +\n    '<title>AI Guides & Tutorials | PromptVerse AI</title><meta name="description" content="Browse practical PromptVerse guides on ChatGPT prompts, AI tools, image generation, content marketing, privacy and fact-checking.">' +
     '<link rel="canonical" href="' + BASE + '/blog/"><meta name="robots" content="index,follow">' +
     '<meta property="og:type" content="website"><meta property="og:site_name" content="PromptVerse AI"><meta property="og:title" content="AI Guides & Tutorials | PromptVerse AI"><meta property="og:description" content="Practical guides for using AI prompts and tools thoughtfully."><meta property="og:url" content="' + BASE + '/blog/">' +
-    '<meta name="twitter:card" content="summary"><script type="application/ld+json">' + JSON.stringify(schema) + '</scr' + 'ipt><script src="https://cdn.tailwindcss.com"></scr' + 'ipt>' +
+    '<meta name="twitter:card" content="summary"><meta name="twitter:title" content="AI Guides & Tutorials | PromptVerse AI"><meta name="twitter:description" content="Practical guides for using AI prompts and tools thoughtfully."><script type="application/ld+json">' + JSON.stringify(schema) + '</scr' + 'ipt><script src="https://cdn.tailwindcss.com"></scr' + 'ipt>' +
     '<style>body{font-family:Inter,ui-sans-serif,system-ui,sans-serif}</style></head><body class="bg-slate-950 text-slate-100 min-h-screen">' +
     '<header class="border-b border-slate-800"><div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center"><a href="/" class="font-bold text-xl"><span class="text-indigo-400">Prompt</span>Verse AI</a><nav class="flex gap-5 text-sm text-slate-300"><a href="/#prompts">Prompts</a><a href="/#ai-tools">Tools</a><a href="/#blog" class="text-indigo-300">Home</a></nav></div></header>' +
     '<main class="max-w-6xl mx-auto px-5 py-12"><div class="max-w-3xl mb-10"><p class="text-xs font-semibold uppercase tracking-widest text-indigo-300">PromptVerse Library</p><h1 class="text-4xl md:text-5xl font-extrabold mt-3 mb-4">AI Guides & Tutorials</h1><p class="text-slate-300 leading-8">Practical, carefully structured guides for writing prompts, evaluating AI tools, creating content and checking AI-assisted work. Each article includes examples, limitations and links for further reading.</p><p class="text-sm text-slate-500 mt-4">' + posts.length + ' published guides</p></div>' +
@@ -172,7 +172,7 @@ function main() {
   // Vercel serves files from the configured output directory itself.
   // Copy the contents of /public to that root so URLs such as /uploads/image.avif
   // resolve correctly instead of being nested under /public/uploads/.
-  const publicDir = path.join(ROOT, 'public');
+  const requiredPublicFiles = ['about.html','privacy-policy.html','terms-and-disclaimer.html','editorial-policy.html','robots.txt','sitemap.xml','ads.txt'];\n  for (const file of requiredPublicFiles) {\n    if (!fs.existsSync(path.join(OUT, file))) throw new Error('Required public file was not copied to dist: ' + file);\n  }\n  const adsTxt = fs.readFileSync(path.join(OUT, 'ads.txt'), 'utf8').trim();\n  if (adsTxt !== 'google.com, pub-4485609330386151, DIRECT, f08c47fec0942fa0') throw new Error('ads.txt does not contain the expected Google publisher record.');\n  const robotsTxt = fs.readFileSync(path.join(OUT, 'robots.txt'), 'utf8');\n  if (!robotsTxt.includes('Allow: /') || !robotsTxt.includes('https://promptverse-official.vercel.app/sitemap.xml')) throw new Error('robots.txt is missing the public sitemap reference.');\n\n  const publicDir = path.join(ROOT, 'public');
   if (fs.existsSync(publicDir)) {
     for (const name of fs.readdirSync(publicDir)) {
       fs.cpSync(path.join(publicDir, name), path.join(OUT, name), {recursive:true});
@@ -226,7 +226,7 @@ function main() {
     for (const p of posts) {
       const url = BASE + '/blog/' + p.slug + '.html';
       if (!xml.includes('<loc>'+url+'</loc>')) {
-        const lastmod = dateOnly(p.date);
+        const lastmod = dateOnly(p.date_modified || p.date);
         const lastmodTag = lastmod ? '<lastmod>'+lastmod+'</lastmod>' : '';
         xml = xml.replace('</urlset>','  <url><loc>'+url+'</loc>'+lastmodTag+'<changefreq>monthly</changefreq><priority>0.7</priority></url>\n</urlset>');
       }
