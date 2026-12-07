@@ -58,7 +58,7 @@ function readPosts() {
     const imagePath = String(post.featured_image).replace(/^\/+/, '');
     const imageExists = [path.join(ROOT, imagePath), path.join(ROOT, 'public', imagePath)].some(candidate => fs.existsSync(candidate));
     if (!imageExists) throw new Error('Featured image not found for blog article "' + post.slug + '": ' + post.featured_image);
-    const localLinks = [...post.body.matchAll(/\]\(\/blog\/([^/#?]+)(?:[#?][^)]*)?\)/g)];
+    const localLinks = [...post.body.matchAll(/\]\(\/blog\/([^/)#?]+)(?:[#?][^)]*)?\)/g)];
     for (const match of localLinks) {
       const targetSlug = match[1].replace(/\.html$/i, '');
       if (!publishedSlugs.has(targetSlug)) {
