@@ -4,6 +4,7 @@ slug: "how-to-test-and-improve-ai-prompts"
 date: "2026-12-06"
 date_modified: "2026-12-07"
 category: "Prompt Engineering"
+featured_image: "/images/blog-system-prompts.svg"
 description: "A repeatable method for testing AI prompts with realistic inputs, a scoring rubric, failure analysis and revision logs—so you can judge results instead of relying on impressive-looking answers."
 draft: false
 seo_title: "How to Test and Improve AI Prompts"
