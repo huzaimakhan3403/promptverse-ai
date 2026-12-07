@@ -244,8 +244,8 @@ function main() {
     fs.writeFileSync(sitemapPath,xml);
   }
   const finalSitemap = fs.readFileSync(sitemapPath, 'utf8');
-  if (/\\\\n/.test(finalSitemap)) throw new Error('Generated sitemap contains a literal \\n sequence.');
-  const sitemapUrls = [...finalSitemap.matchAll(/<loc>([^<]+)<\\/loc>/g)].map(match => match[1]);
+  if (/\\n/.test(finalSitemap)) throw new Error('Generated sitemap contains a literal \n sequence.');
+  const sitemapUrls = [...finalSitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => match[1]);
   const expectedUrls = [
     BASE + '/',
     BASE + '/blog/',
@@ -267,7 +267,7 @@ function main() {
     const pathname = new URL(url).pathname;
     const outputPath = pathname === '/' ? path.join(OUT, 'index.html')
       : pathname === '/blog/' ? path.join(OUT, 'blog', 'index.html')
-      : path.join(OUT, pathname.replace(/^\\//, ''));
+      : path.join(OUT, pathname.replace(/^\//, ''));
     if (!fs.existsSync(outputPath)) throw new Error('Sitemap URL has no matching build output: ' + url);
   }
   if (fs.readFileSync(path.join(OUT, 'ads.txt'), 'utf8').trim() !== 'google.com, pub-4485609330386151, DIRECT, f08c47fec0942fa0') {
