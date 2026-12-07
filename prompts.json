@@ -155,9 +155,9 @@
   },
   {
     "id": 103,
-    "title": "SEO Optimized Blog Post Outliner",
+    "title": "SEO Blog Post Outliner",
     "category": "Writing",
-    "desc": "Create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching.",
+    "desc": "Create clear, keyword-informed article outlines with H2/H3 headings and search-intent considerations.",
     "prompt": "Act as an expert SEO Content Strategist. Create a detailed, reader-focused blog post outline for the target keyword '[Insert Keyword]'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
     "tags": [
       "Writing",
@@ -2738,9 +2738,9 @@
   },
   {
     "id": 236,
-    "title": "Pinterest SEO Pin Title, Description & Board Strategist",
+    "title": "Pinterest SEO Pin Title, Description & Board Planner",
     "category": "Marketing",
-    "desc": "Drive evergreen blog and tool traffic from Pinterest using keyword-optimized pin copy.",
+    "desc": "Draft relevant Pinterest pin titles, descriptions and board ideas for blog and tool pages.",
     "prompt": "Act as a Pinterest Traffic Strategist. Generate 6 SEO-optimized Pinterest Pin titles, keyword-rich descriptions (under 500 chars), and text-overlay hooks for my webpage/article about '[Topic/URL]' to drive consistent outbound clicks.",
     "tags": [
       "Pinterest",
@@ -2817,9 +2817,9 @@
   },
   {
     "id": 240,
-    "title": "Internal Linking & Silo Architecture SEO Optimizer",
+    "title": "Internal Linking & Site Architecture Planner",
     "category": "Marketing",
-    "desc": "Plan strategic internal links across your blog posts and tools to boost page authority and indexing.",
+    "desc": "Plan useful internal links across blog posts and tools, with descriptive anchor text and clear site structure.",
     "prompt": "Act as an On-Page SEO Architect. Given these URLs/topics on my website: [List Your Pages/Articles], create an internal linking map specifying which pages should link to each other and suggest natural, keyword-rich anchor text variations.",
     "tags": [
       "Internal Linking",
@@ -2913,9 +2913,9 @@
   },
   {
     "id": 245,
-    "title": "Local Business Google Business Profile (GBP) SEO Booster",
+    "title": "Local Business Google Business Profile (GBP) Copywriter",
     "category": "Marketing",
-    "desc": "Optimize local service descriptions, Q&As, and weekly Google posts to rank in the Local Map Pack.",
+    "desc": "Draft accurate business descriptions, Q&As and post ideas for a Google Business Profile; do not promise map rankings.",
     "prompt": "Act as a Local SEO Consultant. Write an optimized Google Business Profile description (under 750 chars), 5 seeded Q&A pairs with local keywords, and 3 promotional Google Posts for a '[Business Type]' located in '[City/Region]'.",
     "tags": [
       "Local SEO",
@@ -3723,9 +3723,9 @@
   },
   {
     "id": 286,
-    "title": "Fiverr & Freelance Gig Title, SEO Tags & Package Optimizer",
+    "title": "Fiverr & Freelance Gig Title, SEO Tags & Package Planner",
     "category": "Career",
-    "desc": "Refine freelance gig titles, tags, package descriptions, and FAQs for clarity and relevance to the service offered.",
+    "desc": "Refine freelance gig titles, tags, package descriptions and FAQs for clarity and relevance to the service offered.",
     "prompt": "Act as a Top-Rated Fiverr Marketplace Strategist. Optimize my freelance gig offering '[Service, e.g., AI Website Integration / SEO Blog Writing]'. Provide an SEO-friendly gig title, 5 high-volume search tags, Basic/Standard/Premium tier breakdowns, and persuasive description copy.",
     "tags": [
       "Fiverr",
@@ -4741,9 +4741,9 @@
   },
   {
     "id": 337,
-    "title": "Pinterest SEO Pin Title & Description Optimizer",
+    "title": "Pinterest SEO Pin Title & Description Writer",
     "category": "Marketing",
-    "desc": "Generate relevant, keyword-informed pin titles and descriptions for Pinterest search.",
+    "desc": "Write relevant, keyword-informed pin titles and descriptions for Pinterest search.",
     "prompt": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about '[Topic/URL]' to capture high organic search volume.",
     "tags": [
       "Pinterest",
