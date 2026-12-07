@@ -2,10 +2,11 @@
 title: "How to Write Better AI Image Generation Prompts"
 slug: "how-to-write-better-ai-image-generation-prompts"
 date: "2026-11-11"
+date_modified: "2026-12-07"
 category: "Image Generation"
 description: "A practical guide to subjects, composition, lighting, style and iteration for stronger AI images."
 featured_image: "/images/ai-image-prompt-guide.svg"
-image_alt: "How to Write Better AI Image Generation Prompts"
+image_alt: "AI image prompt planning guide covering subject, composition, lighting and visual style"
 draft: false
 seo_title: "How to Write Better AI Image Generation Prompts | PromptVerse AI"
 seo_description: "Learn a repeatable method for writing AI image prompts with examples for portraits, products and landscapes, plus composition and lighting tips."
@@ -162,3 +163,9 @@ Explore the PromptVerse AI prompt library for more starting points, and adapt ev
 - [Midjourney: Getting Started Guide](https://docs.midjourney.com/hc/en-us/articles/33329261836941-Getting-Started-Guide) — current product workflow and links to image creation features.
 
 Prompt syntax and available controls differ between image-generation tools and may change over time. Check the documentation for the tool and model you use.
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
+- [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
