@@ -2,12 +2,13 @@
 title: "How to Test and Improve an AI Prompt: A Practical Evaluation Method"
 slug: "how-to-test-and-improve-ai-prompts"
 date: "2026-12-06"
+date_modified: "2026-12-07"
 category: "Prompt Engineering"
 description: "A repeatable method for testing AI prompts with realistic inputs, a scoring rubric, failure analysis and revision logs—so you can judge results instead of relying on impressive-looking answers."
 draft: false
 seo_title: "How to Test and Improve AI Prompts"
 seo_description: "Learn a practical prompt-testing workflow: define success, build test cases, score outputs, diagnose failures and improve prompts without guesswork."
-image_alt: "Practical prompt testing and evaluation workflow"
+image_alt: "Prompt evaluation workflow with test cases, scoring criteria and revision tracking"
 ---
 
 A prompt can sound precise and still produce an answer that is incomplete, inconsistent or difficult to use. The reliable way to improve it is to test the prompt against the task it is supposed to solve. This guide presents a repeatable evaluation method for everyday writing, research, planning and coding assistance.
@@ -174,3 +175,9 @@ Before publishing or sharing a prompt, ask:
 Prompt improvement is a small quality-control process: define success, prepare representative inputs, test, score, diagnose and revise. The goal is not to make a prompt longer. It is to make the task clearer, reduce predictable errors and help a person judge whether the result is fit for its intended use.
 
 For related examples, explore the [PromptVerse AI prompt library](/#prompts), the guide to [writing better AI image-generation prompts](/blog/how-to-write-better-ai-image-generation-prompts.html) and the guide to [building clearer ChatGPT system prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html).
+
+## Related PromptVerse resources
+
+- [Browse the PromptVerse AI prompt library](/#prompts)
+- [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
+- [How to Write Better AI Image Generation Prompts](/blog/how-to-write-better-ai-image-generation-prompts.html)
