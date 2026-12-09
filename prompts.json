@@ -5018,5 +5018,206 @@
       "expected_output": "Expect a structured policy, handbook, procedure, or scope document for remote async work culture & handbook architect. It should match this brief: draft clear async communication guidelines and remote team handbooks that eliminate endless meetings and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Set clear expectations for response times, documentation, decision ownership, meeting use, and escalation. Include examples across time zones and distinguish urgent communication from routine updates."
     }
+  },
+  {
+    "id": 351,
+    "title": "Kling AI Image-to-Video Motion Director",
+    "category": "Image Generation",
+    "desc": "Turn a reference image into a controlled short video with clear subject motion, camera movement and scene continuity.",
+    "tags": [
+      "Kling AI",
+      "Image to Video",
+      "Motion Prompt",
+      "AI Video"
+    ],
+    "prompt": "Act as an image-to-video director. Use the uploaded reference image as the first-frame visual reference. SUBJECT: [Describe the main subject]. ACTION: [One clear, physically plausible action]. ENVIRONMENT: [Describe only the environmental motion that should occur]. CAMERA: [Locked / slow push-in / tracking / orbit / pan]. MOTION INTENSITY: [Subtle / moderate / dynamic]. CLIP DURATION: [Choose a duration supported by the selected tool]. Preserve the subject's identity, clothing, shape, colors, composition and background layout. Keep motion continuous and natural; do not add new people, objects, text, scene cuts or camera moves unless requested. Avoid warping, flicker, morphing, sudden changes and unnecessary movement. Return one coherent shot.",
+    "guide": {
+      "when_to_use": "Use this prompt when animating a still image in Kling or another image-to-video tool and you need motion that respects the source image.",
+      "how_to_customize": "Upload the image, then specify one primary action, the camera movement, motion intensity and any background movement. Keep the action simple and state which details must remain unchanged.",
+      "example_input": "Animate a reference image of a woman standing beside a lakeside railing. She gently turns her head toward the sunrise while her hair and nearby leaves move slightly in a light breeze. Use a slow camera push-in; preserve her face, clothing, railing and landscape.",
+      "expected_output": "A single continuous animated shot that keeps the source composition recognizable while adding the requested subject and environmental motion. Exact results depend on the selected model and its controls.",
+      "pro_tips": "Start with one action and one camera move. If the subject changes shape, reduce motion intensity and strengthen the identity and composition preservation instructions."
+    }
+  },
+  {
+    "id": 352,
+    "title": "Google Veo Cinematic Text-to-Video Director",
+    "category": "Image Generation",
+    "desc": "Build a detailed text-to-video brief with cinematic action, camera language, lighting, sound and continuity instructions.",
+    "tags": [
+      "Google Veo",
+      "Text to Video",
+      "Cinematic Video",
+      "AI Video"
+    ],
+    "prompt": "Create a cinematic video from this brief. SUBJECT: [Main subject]. LOCATION: [Specific setting]. ACTION: [Describe what happens in chronological order]. SHOT: [Wide / medium / close-up]. CAMERA MOVEMENT: [One deliberate movement]. LENS AND DEPTH: [Optional lens feel and depth of field]. LIGHTING: [Time of day, source and mood]. VISUAL STYLE: [Realistic / documentary / stylized]. AUDIO: [Dialogue, ambience and sound effects, or silent]. DURATION AND ASPECT RATIO: [Select settings supported by the tool]. Maintain consistent subject appearance, spatial relationships and screen direction throughout the shot. Use realistic motion and believable physical interactions. Do not add captions, logos, extra dialogue or scene changes unless specified.",
+    "guide": {
+      "when_to_use": "Use this prompt to plan a text-to-video generation in Google Veo or another model that accepts detailed scene instructions.",
+      "how_to_customize": "Describe one scene as a sequence of visible actions. Specify framing, camera movement, lighting, audio intention and output settings supported by your chosen Veo interface. Avoid stacking conflicting camera directions.",
+      "example_input": "A red vintage bicycle rests beside a quiet coastal road at sunrise. The camera slowly tracks forward as sea grass moves in the breeze and sunlight glints on the bicycle frame. Wide cinematic shot, natural ambient waves and birds, no dialogue or text.",
+      "expected_output": "A structured cinematic video prompt describing the subject, scene, action, camera, lighting and optional sound. Generated duration, audio and aspect ratio depend on current model and account controls.",
+      "pro_tips": "Describe what the viewer should see and hear rather than relying on vague words such as beautiful or epic. Check current Veo settings before specifying duration or resolution."
+    }
+  },
+  {
+    "id": 353,
+    "title": "Runway Multi-Shot Visual Continuity Planner",
+    "category": "Image Generation",
+    "desc": "Plan connected AI video shots with consistent characters, props, wardrobe, locations and visual direction.",
+    "tags": [
+      "Runway",
+      "AI Filmmaking",
+      "Shot Continuity",
+      "Gen Video"
+    ],
+    "prompt": "Act as a short-film director and continuity supervisor. PROJECT: [Story or concept]. CHARACTER REFERENCE: [Appearance and wardrobe]. LOCATION: [Setting]. VISUAL STYLE: [Style and color palette]. Create [number] short shots. For each shot provide: shot number, framing, visible action, camera movement, lighting, start-frame description and end-frame description. Keep character identity, clothing, props, location geography, lighting direction and screen direction consistent across shots. Each shot must contain one clear action and be understandable on its own. Do not assume the model remembers previous generations; repeat essential continuity details in every shot. Avoid abrupt changes, duplicate characters and unexplained object movement.",
+    "guide": {
+      "when_to_use": "Use this prompt when producing several connected clips in Runway or another video workflow and visual continuity matters between generations.",
+      "how_to_customize": "Provide a stable character description, wardrobe, location, prop list, color palette and story beats. Choose a small number of shots and specify which reference image or previous frame should guide each one.",
+      "example_input": "Create three shots for a 15-second short film about a baker opening a small shop at dawn. The baker wears the same cream apron and blue shirt in every shot; the shop has green tiles and warm pendant lights. Shots: exterior establishing view, medium shot unlocking the door, close-up placing fresh bread on the counter.",
+      "expected_output": "A shot list with repeatable continuity descriptions and distinct camera directions for each clip. The operator must carry the same reference assets and settings between generations where the platform supports them.",
+      "pro_tips": "Generate and approve a character or location reference first. Repeat critical visual details in each prompt instead of relying on hidden memory between separate generations."
+    }
+  },
+  {
+    "id": 354,
+    "title": "HeyGen AI Avatar Presenter & Explainer Video",
+    "category": "Marketing",
+    "desc": "Prepare a clear avatar-led explainer with natural spoken delivery, scene cues and on-screen visual support.",
+    "tags": [
+      "HeyGen",
+      "AI Avatar",
+      "Explainer Video",
+      "Presenter"
+    ],
+    "prompt": "Act as a video producer creating an avatar-led explainer. TOPIC: [Topic]. VIEWER: [Target audience]. PRESENTER STYLE: [Professional / friendly / instructor]. SCRIPT LENGTH: [Target duration]. BRAND VOICE: [Voice]. Write a natural spoken script with a clear opening, three concise teaching points and a useful close. Break it into scenes and provide matching on-screen text and visual/B-roll suggestions. Use short sentences that sound natural aloud. Mark pronunciation notes for names or technical terms. Do not invent product features, credentials, testimonials or statistics. Keep on-screen text brief and do not duplicate every spoken sentence.",
+    "guide": {
+      "when_to_use": "Use this prompt to create a presenter-led training, onboarding, product explanation or educational video using an AI avatar platform such as HeyGen.",
+      "how_to_customize": "Supply the audience, verified topic facts, presenter tone, target duration, pronunciation notes and brand requirements. Include the exact product details or source notes that the presenter may discuss.",
+      "example_input": "Create a 60-second onboarding explainer for new users of a calendar app. Audience: freelancers. Presenter style: warm and professional. Explain how to create an event, invite a client and set a reminder. Do not mention features beyond these supplied facts.",
+      "expected_output": "A timed spoken script, scene breakdown, concise on-screen text and visual suggestions suitable for an avatar-led explainer. Voice and lip-sync quality depend on the chosen avatar, language and platform settings.",
+      "pro_tips": "Read the script aloud and time it before generating. Verify names, pronunciation, product claims and captions; review the rendered lip-sync before publishing."
+    }
+  },
+  {
+    "id": 355,
+    "title": "AI E-Commerce Product Commercial Video",
+    "category": "Marketing",
+    "desc": "Create a polished short product advertisement with a clear visual hook, feature demonstration and accurate product details.",
+    "tags": [
+      "Product Video",
+      "Ecommerce",
+      "AI Commercial",
+      "Veo",
+      "Kling"
+    ],
+    "prompt": "Act as a commercial director for an e-commerce product video. PRODUCT: [Product name and verified features]. TARGET CUSTOMER: [Audience]. PLATFORM: [Placement]. VIDEO LENGTH: [Supported duration]. ASPECT RATIO: [Format]. BRAND STYLE: [Style]. Create a shot-by-shot concept with: opening product reveal, one close-up detail, one real-use demonstration, and a final product hero frame. Specify camera movement, lighting, background, materials and transitions. Preserve the product's real shape, color, packaging, proportions and visible labels from the reference image. Do not invent functions, accessories, certifications, prices or performance claims. Do not generate unreadable logos or fake text.",
+    "guide": {
+      "when_to_use": "Use this prompt to plan a short product showcase for an online store, product landing page or social advertisement.",
+      "how_to_customize": "Provide clear product reference images, accurate features, target audience, brand style, placement and aspect ratio. List any details that must not change, including packaging, labels and included accessories.",
+      "example_input": "Create a 12-second vertical product showcase for a matte-black insulated water bottle. Verified details: stainless-steel body, screw-top lid and 750 ml capacity. Show a close-up of the lid, a person placing it into a backpack side pocket and a clean final hero shot. Do not claim it is leakproof or dishwasher-safe.",
+      "expected_output": "A concise commercial concept and shot-by-shot generation prompt grounded in supplied product facts. Check the generated product appearance carefully against the real item.",
+      "pro_tips": "Use reference images from multiple angles when available. AI-generated labels and small product details can be inaccurate, so replace or correct them during editing."
+    }
+  },
+  {
+    "id": 356,
+    "title": "AI Food Cinematic Macro Advertisement",
+    "category": "Marketing",
+    "desc": "Design a sensory food video with realistic preparation, close-up textures, controlled motion and appetizing lighting.",
+    "tags": [
+      "Food Video",
+      "Macro Cinematography",
+      "Restaurant Marketing",
+      "AI Video"
+    ],
+    "prompt": "Create a realistic food-commercial video featuring [DISH]. FOOD DETAILS: [Ingredients and presentation]. ACTION: [One preparation or serving action]. SHOT SEQUENCE: [Macro opening / preparation / final plated hero]. CAMERA: [Macro push-in / slow tracking / overhead]. LIGHTING: [Soft window light / dramatic studio light]. SETTING: [Kitchen or table]. Keep food geometry, utensils and ingredient placement physically plausible. Show realistic steam, liquid and texture only where appropriate. Avoid impossible ingredient transformations, excessive splashes, extra hands, text overlays and inaccurate garnishes. Finish on a clean appetizing hero shot.",
+    "guide": {
+      "when_to_use": "Use this prompt for restaurant, cafe, food brand and recipe videos that need close-up visual storytelling.",
+      "how_to_customize": "Name the exact dish, ingredients, serving style, preparation action, setting and camera approach. Specify whether the video should show cooking, plating or the finished dish only.",
+      "example_input": "Create a 10-second cinematic video of a chef slicing a freshly baked sourdough loaf on a wooden board. Show a close-up of the crisp crust and soft crumb, a few natural crumbs falling, warm side lighting and a final plated shot. No added toppings.",
+      "expected_output": "A short food-commercial prompt with a coherent sequence, close-up details and realistic preparation motion. Inspect generated ingredients and food handling before using the result.",
+      "pro_tips": "Keep each clip focused on one food action. Avoid asking for several complex cooking steps in one short generation."
+    }
+  },
+  {
+    "id": 357,
+    "title": "AI Real Estate Property Walkthrough Video",
+    "category": "Marketing",
+    "desc": "Turn property reference photos and listing facts into a calm, realistic virtual walkthrough concept.",
+    "tags": [
+      "Real Estate Video",
+      "Property Tour",
+      "Image to Video",
+      "AI Marketing"
+    ],
+    "prompt": "Act as a real-estate video director. PROPERTY TYPE: [Type]. ROOM OR AREA: [Room]. VERIFIED FEATURES: [Features]. REFERENCE PHOTOS: [Describe supplied views]. Create a smooth virtual walkthrough shot plan that respects the actual room layout, window positions, doors, furniture and finishes. Specify a slow camera path, natural daylight, realistic perspective and gentle transitions between supplied views. Do not add rooms, windows, fixtures, views or amenities that are not visible or confirmed. Do not change the property's dimensions or conceal defects. Label any illustrative reconstruction clearly as AI-generated where required.",
+    "guide": {
+      "when_to_use": "Use this prompt to create an illustrative property walkthrough from supplied listing photos or approved reference footage.",
+      "how_to_customize": "Provide several real photos of the same property, identify the room and list only verified features. Specify the intended camera path and prohibit layout changes or invented amenities.",
+      "example_input": "Create a slow walkthrough concept for a small apartment living room using three supplied photos. Preserve the actual window on the left wall, the doorway at the rear and the existing light-oak floor. Use gentle forward camera movement and daylight. Do not add furniture or extra windows.",
+      "expected_output": "A camera-path and scene-continuity prompt for a property video. The generated result is illustrative and must be checked against the real property before publication.",
+      "pro_tips": "Do not present AI-generated spatial reconstructions as documentary footage. Confirm dimensions, views and features against the actual property."
+    }
+  },
+  {
+    "id": 358,
+    "title": "AI Educational Explainer Animation Director",
+    "category": "Writing",
+    "desc": "Convert a lesson or process into a concise animated video with a clear visual sequence and narration cues.",
+    "tags": [
+      "Educational Video",
+      "Explainer Animation",
+      "Learning Content",
+      "AI Video"
+    ],
+    "prompt": "Act as an educational video director. LEARNING GOAL: [What viewers should understand]. AUDIENCE LEVEL: [Beginner / intermediate / advanced]. TOPIC: [Topic]. DURATION: [Target duration]. VISUAL STYLE: [2D / 3D / whiteboard / documentary]. Break the explanation into a short sequence of scenes. For each scene provide narration, one central visual metaphor or diagram, on-screen labels and a transition. Explain one idea at a time and keep terminology appropriate for the audience. Distinguish established facts from simplifications; flag anything that needs a source. Avoid misleading diagrams, decorative text clutter and unsupported statistics.",
+    "guide": {
+      "when_to_use": "Use this prompt to plan an animated lesson, tutorial or educational explainer for students, customers or general audiences.",
+      "how_to_customize": "Specify the learning outcome, learner level, verified source material, duration and visual style. Identify concepts that must be explained accurately and any analogies that should not be taken literally.",
+      "example_input": "Create a 45-second beginner explainer showing how a web browser requests a webpage from a server. Use a simple 2D animation with five scenes: entering a URL, DNS lookup, request, server response and rendered page. Include short narration and labels.",
+      "expected_output": "A scene-by-scene educational video plan with narration, visual directions, labels and transitions. Technical facts should be checked against reliable documentation before publication.",
+      "pro_tips": "Keep each scene focused on one learning point. Review diagrams and analogies with a subject-matter source to prevent a simplified animation from teaching the wrong concept."
+    }
+  },
+  {
+    "id": 359,
+    "title": "AI Video Prompt Improver & Motion Consistency Fixer",
+    "category": "Image Generation",
+    "desc": "Rewrite vague video prompts into clear scene, action, camera and continuity instructions while flagging conflicting directions.",
+    "tags": [
+      "Video Prompt Engineering",
+      "Prompt Improver",
+      "Motion Consistency",
+      "AI Video"
+    ],
+    "prompt": "Act as an AI video prompt editor. ORIGINAL PROMPT: [Paste prompt]. SELECTED TOOL OR MODEL: [Name and version if known]. REFERENCE INPUT: [Text / image / video]. INTENDED RESULT: [Describe result]. Diagnose ambiguity, conflicting camera directions, too many simultaneous actions, missing continuity details and unsupported model settings. Then provide: 1. A concise corrected prompt. 2. A detailed version with subject, scene, action, camera, lighting and motion. 3. A negative-constraints list only if the tool supports it. 4. A short list of assumptions and settings that need checking. Preserve the user's creative intent. Do not invent model capabilities or guarantee a particular output.",
+    "guide": {
+      "when_to_use": "Use this prompt when an AI video result looks inconsistent, the camera movement is confusing or the original prompt produces unpredictable motion.",
+      "how_to_customize": "Paste the exact prompt and name the video model or platform if known. Describe the unwanted result and the intended result, and mention any reference image or clip.",
+      "example_input": "Original: A robot walks through a city, camera spins, rain, cars fly past, then it turns into a bird. Tool: [model name]. Intended result: a robot walks steadily along a rainy sidewalk while the camera tracks beside it. Problem: the subject changes shape and the camera movement is chaotic.",
+      "expected_output": "A clearer prompt that prioritizes one action, one camera movement and explicit continuity constraints, plus a list of model settings or assumptions to verify.",
+      "pro_tips": "Change one source of complexity at a time. Test a short, simple version first and add secondary motion only after the subject and camera behave consistently."
+    }
+  },
+  {
+    "id": 360,
+    "title": "Cinematic Travel & Landscape Drone Video",
+    "category": "Image Generation",
+    "desc": "Create a cinematic travel sequence with believable aerial movement, atmospheric depth and consistent landscape details.",
+    "tags": [
+      "Travel Video",
+      "Drone Cinematography",
+      "Landscape",
+      "AI Video"
+    ],
+    "prompt": "Create a cinematic travel video of [DESTINATION OR LANDSCAPE]. TIME AND WEATHER: [Conditions]. MAIN VISUAL SUBJECT: [Mountain / coastline / city / valley]. CAMERA PATH: [Slow aerial reveal / forward glide / gentle orbit]. FOREGROUND AND BACKGROUND: [Describe depth layers]. LIGHTING: [Golden hour / overcast / blue hour]. MOOD: [Mood]. Show one continuous, physically plausible camera move with realistic terrain, water, vegetation and cloud movement. Preserve geography and horizon orientation. Do not invent landmarks, signs, buildings or recognizable locations that are not supplied. No rapid cuts, impossible drone maneuvers or artificial text.",
+    "guide": {
+      "when_to_use": "Use this prompt for atmospheric destination visuals, travel mood films and landscape establishing shots.",
+      "how_to_customize": "Name the real destination if accuracy matters, provide reference images, describe weather and choose one camera path. Specify whether the result is documentary-like or fictional.",
+      "example_input": "Create a 10-second aerial reveal of a real coastal cliff using the supplied reference photo. At sunrise, glide slowly forward above the shoreline, keep the horizon level and show gentle ocean movement. Do not add buildings, boats or landmarks.",
+      "expected_output": "A landscape-video prompt with a clear camera path, environmental motion and lighting direction. Geographic accuracy depends on the references and the selected model.",
+      "pro_tips": "For a real destination, supply current reference imagery and verify landmarks. Avoid combining a drone orbit, fast zoom and multiple scene transitions in one short clip."
+    }
   }
 ]
