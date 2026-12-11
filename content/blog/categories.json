@@ -1,0 +1,86 @@
+[
+  {
+    "category": "Coding",
+    "slug": "coding",
+    "title": "AI Coding Prompts for Developers | PromptVerse",
+    "description": "Explore practical AI coding prompts for debugging, development, code improvement and technical tasks. Find useful prompts on PromptVerse.",
+    "h1": "AI Coding Prompts for Developers",
+    "intro": "Writing, reviewing and improving code can involve a lot of repetitive work. PromptVerse brings together AI coding prompts designed to help developers explain technical problems, work through programming tasks and get more useful responses from AI assistants. Whether you are exploring an unfamiliar piece of code, troubleshooting an error or planning a development task, a clear prompt can help you communicate what you need. Browse the coding collection, choose a prompt that matches your task and adapt its instructions to your programming language, project requirements and experience level. Include relevant code, error messages and expected behaviour when customizing a prompt. The goal is to make your instructions more specific and your AI-assisted coding sessions more productive. You can also explore other PromptVerse categories for writing, marketing, business and career-related tasks.",
+    "faqs": [
+      {"q": "What are AI coding prompts?", "a": "AI coding prompts are instructions you give an AI assistant to help with programming-related tasks, such as explaining code, debugging or planning development work."},
+      {"q": "Can I customize a coding prompt?", "a": "Yes. Adapt its instructions to your programming language, code, project requirements and the result you want."},
+      {"q": "Who can use these coding prompts?", "a": "Developers, students and people learning programming can use prompts as starting points for AI-assisted coding tasks."}
+    ],
+    "related": ["writing", "business"]
+  },
+  {
+    "category": "Writing",
+    "slug": "writing",
+    "title": "AI Writing Prompts for Better Content | PromptVerse",
+    "description": "Find AI writing prompts for articles, emails, scripts and everyday content. Adapt practical prompts for your writing tasks with PromptVerse.",
+    "h1": "AI Writing Prompts for Everyday Content",
+    "intro": "Good writing starts with a clear purpose, an understanding of the audience and the right instructions. The PromptVerse writing collection provides AI prompts that can help you plan, draft and improve different types of written content. Use a prompt as a starting point when working on an article, preparing an email, developing a script or organizing your ideas. You can adjust the tone, length, format and audience details to make the instructions more relevant to your project. Rather than accepting every AI-generated response as finished work, review the result, check important information and edit it to match your own voice. These prompts are useful for people who create content, communicate professionally or simply want help getting started with a writing task. Explore the collection and choose instructions that fit the work you need to complete.",
+    "faqs": [
+      {"q": "What can I use AI writing prompts for?", "a": "You can use them as starting instructions for articles, emails, scripts and other writing tasks."},
+      {"q": "Can I change the tone of an AI writing prompt?", "a": "Yes. Add your preferred tone, audience, length and format when customizing the instructions."},
+      {"q": "Should I publish AI-generated writing without reviewing it?", "a": "No. Review and edit the output, verify factual claims and make sure it meets your requirements before publishing."}
+    ],
+    "related": ["marketing", "career"]
+  },
+  {
+    "category": "Marketing",
+    "slug": "marketing",
+    "title": "AI Marketing Prompts for Content & Strategy | PromptVerse",
+    "description": "Explore AI marketing prompts for SEO, YouTube, Instagram and content planning. Customize instructions for your marketing projects with PromptVerse.",
+    "h1": "AI Marketing Prompts for Content and Strategy",
+    "intro": "Marketing involves understanding an audience, communicating a clear message and choosing the right content for each channel. The PromptVerse marketing collection offers AI prompts to help you organize ideas and work on different marketing tasks. Use them as starting points for SEO planning, social media content, video ideas and other promotional activities. Before using a prompt, consider who you want to reach, what you want your audience to understand and which platform or format you are preparing content for. Add relevant details about your product, service, brand voice and campaign goals to make the instructions more useful. AI-generated suggestions still need human judgment: check claims, review the wording and make sure the final content represents your business accurately. Browse the available prompts and adapt them to the specific marketing work you are planning.",
+    "faqs": [
+      {"q": "What marketing tasks can AI prompts help with?", "a": "They can help you organize ideas and prepare starting drafts for SEO, social media, video content and marketing planning."},
+      {"q": "Do these prompts guarantee better marketing results?", "a": "No. Results depend on your instructions, audience, offer, content quality and execution."},
+      {"q": "What information should I add to a marketing prompt?", "a": "Include your target audience, product or service, platform, campaign goal and preferred brand voice."}
+    ],
+    "related": ["writing", "business"]
+  },
+  {
+    "category": "Image Generation",
+    "slug": "image-generation",
+    "title": "AI Image Generation Prompts | PromptVerse",
+    "description": "Explore AI image prompts for product photography, cyberpunk environments and interior design. Customize creative descriptions with PromptVerse.",
+    "h1": "AI Image Generation Prompts for Creative Projects",
+    "intro": "Creating a useful AI image prompt means describing more than just the subject. Details about the setting, composition, lighting, atmosphere and visual style can help communicate the image you have in mind. The PromptVerse image generation collection includes prompts for different creative directions, including Photorealistic Studio Product Photography, Cinematic Cyberpunk Neon Environment, and Cozy Interior Design & Architecture. Browse these examples to find a starting point for a visual project, then adapt the descriptions to your subject and preferred look. You can change details such as the environment, materials, camera perspective, colours and mood to explore different results. The prompts are starting points rather than guarantees of a particular image. Review the instructions and adjust them to suit the image-generation tool you use and the creative outcome you want.",
+    "faqs": [
+      {"q": "What types of image prompts are available?", "a": "The collection includes prompts for photorealistic studio product photography, cinematic cyberpunk environments and cozy interior design and architecture."},
+      {"q": "Can I customize an image generation prompt?", "a": "Yes. Change the subject, setting, lighting, composition, colours and visual style to match your idea."},
+      {"q": "Will the same prompt work in every image generator?", "a": "Not necessarily. Different image-generation tools may interpret instructions differently, so you may need to adapt the wording for your chosen tool."}
+    ],
+    "related": ["writing", "business"]
+  },
+  {
+    "category": "Business",
+    "slug": "business",
+    "title": "AI Business Prompts for Planning | PromptVerse",
+    "description": "Find AI business prompts for planning, organizing work and exploring business ideas. Adapt practical instructions for your projects with PromptVerse.",
+    "h1": "AI Business Prompts for Planning and Productivity",
+    "intro": "Running a business or developing a new idea often means balancing research, planning, communication and everyday decisions. The PromptVerse business collection provides AI prompts that can help you structure your thinking and get started on different business tasks. Use a prompt to organize an idea, prepare an initial draft or explore a problem from a clearer perspective. The quality of the response depends on the context you provide, so include relevant details about your business, audience, goals and limitations. Treat AI-generated suggestions as working material rather than verified business advice. Check important facts, consider the circumstances of your project and use your own judgment before making decisions. Whether you are exploring an idea or organizing an existing project, browse the collection to find a prompt that fits the task and customize it to your needs.",
+    "faqs": [
+      {"q": "What can I use AI business prompts for?", "a": "You can use them to structure ideas, prepare drafts and explore different business-related tasks."},
+      {"q": "Are AI-generated business suggestions always accurate?", "a": "No. Check important facts and evaluate suggestions against your actual business circumstances before acting on them."},
+      {"q": "How do I get more relevant business prompt results?", "a": "Provide context about your business, target audience, objectives, budget or other relevant limitations."}
+    ],
+    "related": ["marketing", "career"]
+  },
+  {
+    "category": "Career",
+    "slug": "career",
+    "title": "AI Career Prompts for Resumes & Interviews | PromptVerse",
+    "description": "Explore AI career prompts for resumes, interview preparation and professional development. Customize practical instructions with PromptVerse.",
+    "h1": "AI Career Prompts for Professional Development",
+    "intro": "Preparing for a job opportunity takes more than submitting an application. You may need to explain your experience, tailor your resume, prepare for interviews and communicate your skills clearly. The PromptVerse career collection offers AI prompts to help you work through these activities and organize your preparation. Start with a prompt that matches your current goal, then add relevant information about your experience, skills, target role and the requirements of the opportunity. For interview practice, provide the role and topics you want to prepare for. For resume-related tasks, make sure the information accurately reflects your real experience and achievements. AI can help you develop and refine your materials, but it cannot replace your judgment or guarantee a job offer. Browse the career prompts and adapt their instructions to your professional goals.",
+    "faqs": [
+      {"q": "Can AI prompts help me prepare a resume?", "a": "Yes. They can help you organize and refine resume content using your real experience and the requirements of a target role."},
+      {"q": "Can I use AI prompts to practise interviews?", "a": "Yes. Provide the job role and the topics you want to practise so the AI can help you prepare."},
+      {"q": "Can AI prompts guarantee that I will get a job?", "a": "No. They can support preparation, but hiring decisions depend on many factors beyond a prompt or AI-generated response."}
+    ],
+    "related": ["writing", "business"]
+  }
+]
