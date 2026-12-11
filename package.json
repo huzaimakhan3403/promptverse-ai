@@ -1,1 +1,12 @@
+{
+  "name": "promptverse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
     "build": "node scripts/build-blog.js && node scripts/build-categories.js"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^14.1.0"
+  }
+}
