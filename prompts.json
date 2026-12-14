@@ -23,7 +23,7 @@
     "title": "Engaging Social Media Post Creator",
     "category": "Marketing",
     "desc": "Draft platform-specific social posts with structured hooks, useful points and a call to action suited to the audience.",
-    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise reach and engagement or specific reach.",
+    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. do not promise virality or specific reach.",
     "tags": [
       "LinkedIn",
       "Growth",
@@ -654,7 +654,7 @@
     "title": "Twitter / X Thread Structure & Hook Writer",
     "category": "Marketing",
     "desc": "Turn a complex idea into a clear, scannable seven-part X thread with a useful takeaway.",
-    "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go engaging.",
+    "prompt": "Act as an X (Twitter) editor. Write a seven-part thread explaining [Topic] for [Audience]. Start with an accurate hook, use posts 2–6 for distinct insights or examples, and finish with a concise takeaway and relevant call to action. Avoid unsupported claims and do not promise that the thread will go viral.",
     "tags": [
       "Twitter",
       "Threads",
@@ -1137,7 +1137,7 @@
     "title": "Faceless YouTube Shorts & Reels Automation Script",
     "category": "Writing",
     "desc": "Create a 60-second vertical video script with narration and scene-by-scene visual prompts.",
-    "prompt": "Act as a short-form video producer. Write a 60-second script about '[Topic]' for [Audience]. Use a clear opening, one main idea, a logical progression and a concise ending. Format it as a two-column table: voiceover narration (about 120–140 words maximum) and a visual prompt for each scene. Aim for clear pacing and viewer value; do not promise a particular retention rate or reach and engagement.",
+    "prompt": "Act as a short-form video producer. Write a 60-second script about '[Topic]' for [Audience]. Use a clear opening, one main idea, a logical progression and a concise ending. Format it as a two-column table: voiceover narration (about 120–140 words maximum) and a visual prompt for each scene. Aim for clear pacing and viewer value; do not promise a particular retention rate or virality.",
     "tags": [
       "Faceless Video",
       "YouTube Shorts",
@@ -1349,7 +1349,7 @@
     "id": 165,
     "title": "Reddit Organic Growth & Value-First Post Planner",
     "category": "Marketing",
-    "desc": "Write helpful, non-promotional Reddit posts that build authority and drive traffic without getting banned.",
+    "desc": "Write helpful, non-promotional Reddit posts that build authority and respect each community’s rules.",
     "prompt": "Act as a Reddit community growth strategist. Write a high-value, authentic post for r/[Subreddit] sharing lessons learned about '[Topic]' that naturally mentions '[My Tool/Resource]' as part of the workflow without sounding like spam. Include 3 engaging title options.",
     "tags": [
       "Reddit",
@@ -1357,10 +1357,10 @@
       "Community"
     ],
     "guide": {
-      "when_to_use": "Use Reddit Organic Growth & Value-First Post Planner when you need a deliverable for this brief: Write helpful, non-promotional Reddit posts that build authority and drive traffic without getting banned. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Reddit Organic Growth & Value-First Post Planner when you need a deliverable for this brief: Write helpful, non-promotional Reddit posts that build authority and respect each community’s rules. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Subreddit, Topic, My Tool/Resource) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Reddit community growth strategist. Write a high-value, authentic post for r/r/smallbusiness sharing lessons learned about 'practical ways small businesses can use AI responsibly' that naturally mentions 'a free website accessibility checklist' as part of the workflow without sounding like spam. Include 3 engaging title options.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & value-first post planner. It should match this brief: write helpful, non-promotional Reddit posts that build authority and drive traffic without getting banned and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & value-first post planner. It should match this brief: write helpful, non-promotional Reddit posts that build authority and respect each community’s rules and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Reddit Organic Growth & Value-First Post Planner, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
     }
   },
@@ -2897,7 +2897,7 @@
     "title": "YouTube Shorts / Reels Trend-Jacking Angle Finder",
     "category": "Marketing",
     "desc": "Explore timely topic angles for short-form videos and assess whether each trend is relevant to the channel's audience.",
-    "prompt": "Act as a short-form content editor. Using this trend or news item supplied by me: [Trending News/Tool], suggest five ways it could be explained to [Audience/Niche] in a 45-second video. Identify what needs current verification, avoid repeating unconfirmed claims and do not promise reach and engagement or reach.",
+    "prompt": "Act as a short-form content editor. Using this trend or news item supplied by me: [Trending News/Tool], suggest five ways it could be explained to [Audience/Niche] in a 45-second video. Identify what needs current verification, avoid repeating unconfirmed claims and do not promise virality or reach.",
     "tags": [
       "Trend Jacking",
       "Short-Form Video",
@@ -4584,7 +4584,7 @@
     "title": "Twitter / X Thread Hook & Architecture Writer",
     "category": "Writing",
     "desc": "Plan a structured X thread that explains a useful idea through concise, shareable points.",
-    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise reach and engagement or specific reach.",
+    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise virality or specific reach.",
     "tags": [
       "Twitter",
       "Threads",
