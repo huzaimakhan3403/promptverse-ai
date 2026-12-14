@@ -23,7 +23,7 @@
     "title": "Engaging Social Media Post Creator",
     "category": "Marketing",
     "desc": "Draft platform-specific social posts with structured hooks, useful points and a call to action suited to the audience.",
-    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. do not promise virality or specific reach.",
+    "prompt": "Act as a social media editor. Draft a 5-part post about [Topic] for [Platform] and [Audience]. Open with a relevant hook, share three useful points and finish with a natural call to action. Keep claims accurate and avoid misleading engagement bait. Do not promise virality or specific reach.",
     "tags": [
       "LinkedIn",
       "Growth",
@@ -70,9 +70,9 @@
     "guide": {
       "when_to_use": "Use this prompt when planning an article around a clearly defined reader question and search intent.",
       "how_to_customize": "Replace the prompt fields (Insert Keyword/Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Draft an article for first-time small-business owners explaining how to create a simple website content plan. Include an outline, practical examples, an FAQ and a short list of claims that need sources.",
-      "expected_output": "A structured article brief or draft with clear headings, practical explanations, a meta description and questions to verify. Search performance is not guaranteed.",
-      "pro_tips": "Review the search intent, compare the outline with reliable sources, and make sure each section adds information the reader cannot get from a generic introduction."
+      "example_input": "Topic: keeping a small home library organised\nTarget reader: someone with about 200 books and two shelves\nVerified facts: I sort by subject, then author; I keep a loan list in a notebook\nLength: about 900 words",
+      "expected_output": "A search-intent note, an outline with H2/H3 headings, a meta description, the draft and a short FAQ.",
+      "pro_tips": "Give your own method and experience as source material. Without it the article will sound generic."
     }
   },
   {
@@ -168,9 +168,9 @@
     "guide": {
       "when_to_use": "Use SEO Blog Post Outliner when you need a deliverable for this brief: Create clear, keyword-informed article outlines with H2/H3 headings and search-intent considerations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Insert Keyword) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an expert SEO Content Strategist. Create a detailed, reader-focused blog post outline for the target keyword 'AI productivity tools for small business owners'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
-      "expected_output": "Expect a structured written draft or research synthesis for seo blog post outliner. It should match this brief: create clear, keyword-informed article outlines with H2/H3 headings and search-intent considerations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For SEO Blog Post Outliner, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
+      "example_input": "Target keyword: how to repot a snake plant\nReader: first-time plant owner\nMy experience: I have repotted three; the usual mistake was choosing a pot that was too large",
+      "expected_output": "An outline covering when to repot, what you need, the steps and common mistakes, with suggested section lengths.",
+      "pro_tips": "Compare the outline with the pages already ranking for your keyword and add what you know that they leave out."
     }
   },
   {
@@ -264,9 +264,9 @@
     "guide": {
       "when_to_use": "Use this prompt to plan a YouTube video opening and structured script with clear pacing, useful visuals and an audience-relevant progression.",
       "how_to_customize": "Replace the prompt fields (Video Title, Target Audience) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a YouTube retention strategist. Write a high-energy, curiosity-driven 45-second hook and a structured 5-minute script outline for a video titled 'How Small Teams Can Automate Repetitive Admin Work' aimed at owners of small service businesses. Avoid clichés and include visual B-roll cues in brackets.",
-      "expected_output": "A video script outline with a clear opening, organized sections, visual cues and a concise ending suited to the intended audience.",
-      "pro_tips": "For engaging YouTube Hook & Script Architect, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Video title: I planned a week of dinners in 20 minutes\nAudience: university students who cook for themselves\nMy footage: fridge check, shopping list, five finished meals",
+      "expected_output": "A 45-second opening and a timed five-minute outline with B-roll cues matched to your footage.",
+      "pro_tips": "Read the hook aloud. Cut any promise the video does not deliver."
     }
   },
   {
@@ -283,9 +283,9 @@
     "guide": {
       "when_to_use": "Use Complex Topic Simplifier (Feynman Technique) when you need a deliverable for this brief: Break down difficult technical or academic concepts into crystal-clear explanations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Complex Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Explain how vector databases support semantic search using the Feynman Technique. First, explain it in simple language a 12-year-old could understand using a real-world analogy. Second, highlight the 3 most common misconceptions. Finally, provide a concise summary for an industry professional.",
-      "expected_output": "Expect a structured written draft or research synthesis for complex topic simplifier (feynman technique). It should match this brief: break down difficult technical or academic concepts into crystal-clear explanations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Complex Topic Simplifier (Feynman Technique), separate source facts from interpretation and preserve important qualifications; compare the summary with the original material before sharing it."
+      "example_input": "Complex topic: how compound interest works\nReader: a 12-year-old first, then a new bank employee",
+      "expected_output": "A plain explanation with an analogy, three misconceptions and a short professional summary.",
+      "pro_tips": "Check the worked numbers yourself, and ask where the analogy stops being accurate."
     }
   },
   {
@@ -302,9 +302,9 @@
     "guide": {
       "when_to_use": "Use Executive Article & Newsletter Polisher when you need a deliverable for this brief: Transform rough notes into a punchy, authoritative Substack or LinkedIn newsletter. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Paste Rough Draft) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a senior editor. Rewrite the following rough draft into an engaging, punchy newsletter edition. Use short paragraphs, bold key takeaways, strong transitions, and end with a thought-provoking question to spark reader replies:\n\nOur team tested the new workflow with five customers. Setup was faster, but the instructions need clearer examples.",
-      "expected_output": "Expect a structured written draft or research synthesis for executive article & newsletter polisher. It should match this brief: transform rough notes into a punchy, authoritative Substack or LinkedIn newsletter and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Executive Article & Newsletter Polisher, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "example_input": "Draft: We moved our club meetings to Saturdays. Attendance went from about 8 to 15 over two months. Some members now miss out because of weekend work. Should we alternate days?",
+      "expected_output": "A short newsletter issue with a clear headline, the change, the trade-off and a question for members.",
+      "pro_tips": "Check that the figures and the level of certainty match your draft after editing."
     }
   },
   {
@@ -587,9 +587,9 @@
     "guide": {
       "when_to_use": "Use Professional Email & Apology Reframer when you need a deliverable for this brief: Rewrite awkward or sensitive workplace emails into calm, professional, and clear messages. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Paste Draft Here) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an executive communication coach. Rewrite the following draft into a professional, empathetic, and clear business email. Remove emotional language while firmly conveying the main point:\n\nOur team tested the new workflow with five customers. They completed setup more quickly, but the instructions need clearer examples.",
-      "expected_output": "Expect a ready-to-edit email or message draft for professional email & apology reframer. It should match this brief: rewrite awkward or sensitive workplace emails into calm, professional, and clear messages and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Professional Email & Apology Reframer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "example_input": "Draft: This is the third time I am asking for the report. I cannot finish my part and it is really frustrating. Send it today.",
+      "expected_output": "A calm email that states what is needed, why it matters and by when, without blame.",
+      "pro_tips": "Name a specific time, and confirm the deadline is real before sending."
     }
   },
   {
@@ -606,9 +606,9 @@
     "guide": {
       "when_to_use": "Use Podcast Guest Interview Question Sheet when you need a deliverable for this brief: Prepare engaging, thought-provoking interview questions for podcast guests. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Guest's Niche/Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an expert podcast producer. Create 12 engaging interview questions for a guest who is an expert in preparing for a junior product analyst role. Include an icebreaker, 8 deep-dive questions, 2 rapid-fire questions, and a closing promotion question.",
-      "expected_output": "Expect a structured written draft or research synthesis for podcast guest interview question sheet. It should match this brief: prepare engaging, thought-provoking interview questions for podcast guests and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Podcast Guest Interview Question Sheet, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "example_input": "Guest's topic: running a neighbourhood bakery\nAudience: people thinking about a food business\nBackground: the guest started from a home kitchen (example guest, replace with yours)",
+      "expected_output": "Twelve questions: one icebreaker, eight in depth, two quick ones and a closing question.",
+      "pro_tips": "Remove questions the guest has answered many times and add follow-ups about specific decisions."
     }
   },
   {
@@ -2414,9 +2414,9 @@
     "guide": {
       "when_to_use": "Use Cornell-Style Study Notes & Active Recall Flashcards when you need a deliverable for this brief: Turn messy lecture transcripts, PDFs, or textbook chapters into structured study notes and quiz cards. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Paste Notes/Text) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an Academic Learning Coach. Convert the following raw notes/text into structured Cornell-style study notes. Include: 1) Left-column recall questions, 2) Right-column concise bullet summaries, 3) A 5-sentence bottom summary, and 4) 10 Q&A active-recall flashcards:\n\nOur team tested the new workflow with five customers. They completed setup more quickly, but the instructions need clearer examples.",
-      "expected_output": "Expect a structured written draft or research synthesis for cornell-style study notes & active recall flashcards. It should match this brief: turn messy lecture transcripts, PDFs, or textbook chapters into structured study notes and quiz cards and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Cornell-Style Study Notes & Active Recall Flashcards, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Notes: Photosynthesis happens in chloroplasts. Light reactions make ATP and NADPH and release oxygen. The Calvin cycle uses ATP and NADPH to fix carbon dioxide into sugar.",
+      "expected_output": "Recall questions beside short bullet answers, a five-sentence summary and ten flashcards.",
+      "pro_tips": "Check every card against your textbook. Cover the answer column when you revise."
     }
   },
   {
@@ -2534,9 +2534,9 @@
     "guide": {
       "when_to_use": "Use Fiction Scene & Dialogue Tension Builder when you need a deliverable for this brief: Overcome writer's block with vivid sensory descriptions and subtext-rich character dialogue. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Character A, Character B, Conflict, Setting) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Creative Writing Mentor. Write a compelling 500-word scene where a skilled craftsperson working in a bright, carefully composed studio and a skilled craftsperson working in a bright, carefully composed studio confront each other about Two teammates disagree about the release deadline and testing scope in a bright, uncluttered modern studio. Focus on 'show, don't tell', sensory details, distinct character voices, and underlying subtext.",
-      "expected_output": "Expect a structured written draft or research synthesis for fiction scene & dialogue tension builder. It should match this brief: overcome writer's block with vivid sensory descriptions and subtext-rich character dialogue and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Fiction Scene & Dialogue Tension Builder, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "example_input": "Character A: Sana, who wants to sell the family shop\nCharacter B: Bilal, her brother, who wants to keep it\nConflict: an offer expires on Friday\nSetting: the shop after closing, during a power cut",
+      "expected_output": "A scene of about 500 words where the disagreement shows through action and subtext.",
+      "pro_tips": "Ask for one revision that removes any line where a character states their feelings outright."
     }
   },
   {
@@ -2651,9 +2651,9 @@
     "guide": {
       "when_to_use": "Use SOP & Help-Center Knowledge Base Article Writer when you need a deliverable for this brief: Write clear, step-by-step customer support help docs that reduce support tickets. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Complete Task/Fix Issue, Product/App) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Technical Documentation Writer. Write a friendly, crystal-clear Help Center article explaining how a user can 'A project deadline moved forward while two key requirements remain unclear' in 'an appointment-booking platform for independent clinics'. Use numbered steps, bold UI button names, a 'Troubleshooting' callout, and a quick FAQ.",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for sop & help-center knowledge base article writer. It should match this brief: write clear, step-by-step customer support help docs that reduce support tickets and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For SOP & Help-Center Knowledge Base Article Writer, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "example_input": "Task: reset a forgotten password\nProduct: a fictional app called Notely\nSteps: Sign in > Forgot password > enter email > open the link within 30 minutes",
+      "expected_output": "A help article with numbered steps, button names in bold, troubleshooting and a short FAQ.",
+      "pro_tips": "Follow the steps yourself in the real product and correct any button name that differs."
     }
   },
   {
