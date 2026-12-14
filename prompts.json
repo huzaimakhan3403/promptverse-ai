@@ -79,7 +79,7 @@
     "id": 5,
     "title": "B2B Sales Outreach Email",
     "category": "Business",
-    "desc": "Short, personalized 4-sentence email designed for high response rates.",
+    "desc": "Short, personalized 4-sentence outreach email with a clear, low-pressure ask.",
     "prompt": "Write a concise cold outreach email offering [Your Service/Product] to a [Prospect's Title] in [Prospect's Industry]. Make it personal, highlight one major pain-point solution, and end with a low-friction meeting request.",
     "tags": [
       "Cold Email",
@@ -87,10 +87,10 @@
       "Business"
     ],
     "guide": {
-      "when_to_use": "Use B2B Sales Outreach Email when you need a deliverable for this brief: Short, personalized 4-sentence email designed for high response rates. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use B2B Sales Outreach Email when you need a deliverable for this brief: Short, personalized 4-sentence outreach email with a clear, low-pressure ask. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Your Service/Product, Prospect's Title, Prospect's Industry) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Write a concise cold outreach email offering an appointment-booking platform for independent clinics to a Operations Director in independent healthcare clinics. Make it personal, highlight one major pain-point solution, and end with a low-friction meeting request.",
-      "expected_output": "Expect a ready-to-edit email or message draft for b2b sales outreach email. It should match this brief: short, personalized 4-sentence email designed for high response rates and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a ready-to-edit email or message draft for b2b sales outreach email. It should match this brief: short, personalized 4-sentence outreach email with a clear, low-pressure ask and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For B2B Sales Outreach Email, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
@@ -166,11 +166,11 @@
       "Content"
     ],
     "guide": {
-      "when_to_use": "Use SEO Optimized Blog Post Outliner when you need a deliverable for this brief: Create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use SEO Blog Post Outliner when you need a deliverable for this brief: Create clear, keyword-informed article outlines with H2/H3 headings and search-intent considerations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Insert Keyword) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an expert SEO Content Strategist. Create a detailed, reader-focused blog post outline for the target keyword 'AI productivity tools for small business owners'. Include suggested H2 and H3 headings, search intent breakdown, estimated word count per section, and internal linking ideas.",
-      "expected_output": "Expect a structured written draft or research synthesis for seo optimized blog post outliner. It should match this brief: create comprehensive, keyword-rich article outlines with H2/H3 headings and intent matching and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For SEO Optimized Blog Post Outliner, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
+      "expected_output": "Expect a structured written draft or research synthesis for seo blog post outliner. It should match this brief: create clear, keyword-informed article outlines with H2/H3 headings and search-intent considerations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For SEO Blog Post Outliner, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
     }
   },
   {
@@ -319,7 +319,7 @@
       "Outreach"
     ],
     "guide": {
-      "when_to_use": "Use this prompt when you have a clearly defined B2B offer and want a short, respectful outreach sequence.",
+      "when_to_use": "Use B2B Cold Email Sequence Builder when you have a clearly defined B2B offer and want a short, respectful outreach sequence.",
       "how_to_customize": "Replace the prompt fields (Job Title, Company Type, Product/Service) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Write a three-email sequence for a scheduling platform aimed at clinic operations managers. I have no customer case studies yet, so do not invent metrics or testimonials.",
       "expected_output": "Three concise emails with a clear purpose, one relevant offer and a low-pressure next step. Any evidence-based claim should come from information supplied by the user.",
@@ -566,7 +566,7 @@
       "Writing"
     ],
     "guide": {
-      "when_to_use": "Use this prompt when you have a useful video topic and need several distinct opening approaches.",
+      "when_to_use": "Use TikTok & Reels Hook Generator when you have a useful video topic and need several distinct opening approaches.",
       "how_to_customize": "Replace the prompt fields (Topic/Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Generate hooks for a short video explaining how to organize research notes. Audience: university students. Keep each hook accurate and specific.",
       "expected_output": "A set of varied opening lines grouped by creative angle, ready for editorial selection and testing.",
@@ -1206,7 +1206,7 @@
       "when_to_use": "Use Natural Tone & AI-Assisted Draft Editor when you need a deliverable for this brief: Remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Paste AI Draft Here) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Rewrite the following text to sound 100% human, conversational, and authoritative. Eliminate overused AI buzzwords (like 'delve', 'tapestry', 'testament', 'game-changer', 'in today's fast-paced world'), vary sentence lengths, and use active voice:\n\nOur team tested the new workflow with five customers. They completed setup more quickly, but the instructions need clearer examples.",
-      "expected_output": "Expect a structured written draft or research synthesis for ai-detector proof humanizer & voice polisher. It should match this brief: remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured written draft or research synthesis for natural tone & ai-assisted draft editor. It should match this brief: remove robotic AI clichés and inject natural rhythm, varied sentence length, and authentic tone and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Natural Tone & AI-Assisted Draft Editor, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
     }
   },
@@ -1222,10 +1222,10 @@
       "Documentary"
     ],
     "guide": {
-      "when_to_use": "Use Documentary YouTube Script Planner when you need a deliverable for this brief: Write investigative, curiosity-loop storytelling scripts inspired by top documentary creators. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Documentary YouTube Script Planner when you need a deliverable for this brief: Write investigative documentary scripts with clear structure, evidence-aware storytelling and deliberate pacing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Mystery/Case Study) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a documentary scriptwriter. Write a compelling 1,500-word script on 'how independent creators can explain a useful idea in a short video'. Use open curiosity loops at the end of every section, weave in historical/data context, and include sound-design and B-roll cues throughout.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-retention documentary youtube script. It should match this brief: write investigative, curiosity-loop storytelling scripts inspired by top documentary creators and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-retention documentary youtube script. It should match this brief: write investigative documentary scripts with clear structure, evidence-aware storytelling and deliberate pacing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Documentary YouTube Script Planner, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
@@ -1299,10 +1299,10 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Product Hunt Launch Day Copy & First Comment when you need a deliverable for this brief: Craft a engaging Product Hunt tagline, gallery captions, and maker's first comment. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Product Hunt Launch Day Copy & First Comment when you need a deliverable for this brief: Prepare a Product Hunt tagline, gallery captions, and a maker comment that clearly explain the product and its intended audience. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product Name, What It Does) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a top Product Hunt launch strategist. Prepare complete launch copy for my product 'an appointment-booking platform for independent clinics', which does 'summarizes the active webpage and extracts key action items'. Provide: 1) A 60-character tagline, 2) Short description (260 chars), 3) 5 screenshot headline captions, and 4) An authentic Maker's First Comment that sparks upvotes and feedback.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for product hunt launch day copy & first comment. It should match this brief: craft a engaging Product Hunt tagline, gallery captions, and maker's first comment and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for product hunt launch day copy & first comment. It should match this brief: prepare a Product Hunt tagline, gallery captions, and a maker comment that clearly explain the product and its intended audience and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Product Hunt Launch Day Copy & First Comment, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
@@ -1318,10 +1318,10 @@
       "Lead Magnet"
     ],
     "guide": {
-      "when_to_use": "Use engaging Free Mini-Tool Lead Magnet Ideator when you need a deliverable for this brief: Generate free interactive calculator/generator ideas that drive massive organic SEO traffic. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Free Mini-Tool Lead Magnet Ideator when you need a deliverable for this brief: Develop practical ideas for free calculators or generators, including their audience, core function, and potential search intent. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Niche, Main Offer) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Product-Led Growth (PLG) marketer. Suggest 5 free browser-based mini-tools or calculators I can build on my website in the 'independent e-commerce retailers' space to attract organic search traffic and convert visitors into users of my main offer 'an appointment-booking platform for independent clinics'.",
-      "expected_output": "Expect a transparent calculation or financial model with stated assumptions for engaging free mini-tool lead magnet ideator. It should match this brief: generate free interactive calculator/generator ideas that drive massive organic SEO traffic and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a transparent calculation or financial model with stated assumptions for free mini-tool lead magnet ideator. It should match this brief: develop practical ideas for free calculators or generators, including their audience, core function, and potential search intent and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Keep the tool focused on one task and make the result genuinely useful without requiring an email address. Test it with people in the intended audience, check mobile usability, and explain any assumptions behind its calculations."
     }
   },
@@ -1395,10 +1395,10 @@
       "Thumbnails"
     ],
     "guide": {
-      "when_to_use": "Use YouTube Thumbnail & Title A/B Concept Generator when you need a deliverable for this brief: Generate curiosity-gap titles paired with 3-word visual thumbnail concepts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube Thumbnail & Title A/B Concept Generator when you need a deliverable for this brief: Generate curiosity-led title options paired with concise thumbnail concepts for audience testing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Video Topic) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube packaging expert. Generate 8 high-CTR Title + Thumbnail pairings for a video about 'how independent creators can explain a useful idea in a short video'. Keep titles under 55 characters and specify exact thumbnail visual layout + maximum 3 words of bold text on the image.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-ctr youtube thumbnail & title a/b pairs. It should match this brief: generate curiosity-gap titles paired with 3-word visual thumbnail concepts and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-ctr youtube thumbnail & title a/b pairs. It should match this brief: generate curiosity-led title options paired with concise thumbnail concepts for audience testing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For YouTube Thumbnail & Title A/B Concept Generator, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
     }
   },
@@ -1569,11 +1569,11 @@
       "Creator"
     ],
     "guide": {
-      "when_to_use": "Use YouTube engaging High-Contrast Thumbnail Background when you need a deliverable for this brief: Generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube High-Contrast Thumbnail Background Designer when you need a deliverable for this brief: Generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Specify the subject's appearance, setting, framing, lighting, palette, visual medium, and aspect ratio. State what should remain unchanged and what to avoid. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Dramatic high-contrast studio background for a tech YouTube thumbnail, futuristic dark server room with glowing neon cyan and orange rim lights, shallow depth of field bokeh, clean negative space on the right side for text overlay, 8k octane render --ar 16:9 --v 6.0",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube engaging high-contrast thumbnail background. It should match this brief: generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For YouTube engaging High-Contrast Thumbnail Background, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube high-contrast thumbnail background designer. It should match this brief: generate dramatic, clean backgrounds with depth and copy space for YouTube thumbnails and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For YouTube High-Contrast Thumbnail Background Designer, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
     }
   },
   {
@@ -1744,10 +1744,10 @@
       "Sales"
     ],
     "guide": {
-      "when_to_use": "Use Digital Product Gumroad / LemonSqueezy Sales Page when you need a deliverable for this brief: Write conversion-focused product descriptions for templates, prompt packs, and Notion systems. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Digital Product Gumroad / LemonSqueezy Sales Page when you need a deliverable for this brief: Draft clear product-page copy for templates, prompt packs, and digital resources, including features, limitations, and buyer FAQs. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Digital Product Name) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Write a persuasive product description page for Gumroad/LemonSqueezy selling 'an appointment-booking platform for independent clinics'. Include a benefit-driven headline, 'Who is this for?' checklist, bulleted 'What's Inside' breakdown, 3 objection-handling FAQs, and an urgent CTA.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for digital product gumroad / lemonsqueezy sales page. It should match this brief: write conversion-focused product descriptions for templates, prompt packs, and Notion systems and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a practical business document, workflow, or decision aid for digital product gumroad / lemonsqueezy sales page. It should match this brief: draft clear product-page copy for templates, prompt packs, and digital resources, including features, limitations, and buyer FAQs and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Digital Product Gumroad / LemonSqueezy Sales Page, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
@@ -1764,10 +1764,10 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use Career Skills & Upskilling Plan for an AI-Changed Workplace when you need a deliverable for this brief: Identify the highest-leverage AI tools and skills to future-proof your specific profession. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Career Skills & Upskilling Plan for an AI-Changed Workplace when you need a deliverable for this brief: Identify relevant AI tools and skills to help plan professional development as the field changes. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Your Job Title) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Future-of-Work career strategist. Analyze how AI is transforming the 'Junior Product Manager' role. List the top 5 tasks being automated, the 5 high-value human + AI skills that command top salaries, and a 60-day practical learning plan with project ideas.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for ai-proof career skill gap & upskilling plan. It should match this brief: identify the highest-leverage AI tools and skills to future-proof your specific profession and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for ai-proof career skill gap & upskilling plan. It should match this brief: identify relevant AI tools and skills to help plan professional development as the field changes and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Career Skills & Upskilling Plan for an AI-Changed Workplace, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
     }
   },
@@ -1995,11 +1995,11 @@
       "Career"
     ],
     "guide": {
-      "when_to_use": "Use engaging GitHub README Portfolio Showcase when you need a deliverable for this brief: Design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use GitHub README Portfolio Showcase Writer when you need a deliverable for this brief: Design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Your Name, Your Role, e.g., Full-Stack AI Builder) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Senior Developer Advocate. Write a stunning, highly engaging GitHub profile `README.md` markdown file for Alex Morgan, a Junior Product Manager. Include dynamic GitHub stats cards, tech stack badge grids, featured project highlights, and a professional 'Contact / Hire Me' callout.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for engaging github readme portfolio showcase. It should match this brief: design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For engaging GitHub README Portfolio Showcase, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for github readme portfolio showcase writer. It should match this brief: design an eye-catching, recruiter-magnet GitHub profile README with stats, tech stacks, and badges and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For GitHub README Portfolio Showcase Writer, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
     }
   },
   {
@@ -2392,11 +2392,11 @@
       "Traffic"
     ],
     "guide": {
-      "when_to_use": "Use Google Discover & engaging reader-focused Article Angle Generator when you need a deliverable for this brief: Craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Google Discover Article Angle Generator when you need a deliverable for this brief: Craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Digital Media Editor specializing in Google Discover traffic. For the niche 'how a small team can use a clear, repeatable process to solve a common problem', generate 10 high-curiosity, non-clickbait headlines that trigger emotional interest or timely relevance. For the top 3 headlines, outline a fast-paced 800-word article structure.",
-      "expected_output": "Expect a structured written draft or research synthesis for google discover & engaging reader-focused article angle generator. It should match this brief: craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Google Discover & engaging reader-focused Article Angle Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "expected_output": "Expect a structured written draft or research synthesis for google discover article angle generator. It should match this brief: craft curiosity-driven headlines and article structures engineered for Google Discover and social feeds and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Google Discover Article Angle Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
     }
   },
   {
@@ -2452,11 +2452,11 @@
       "Hooks"
     ],
     "guide": {
-      "when_to_use": "Use Substack & Medium engaging Essay Opener (5 Hooks) when you need a deliverable for this brief: Write gripping opening paragraphs using personal story, contrarian truth, or surprising data. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Substack & Medium Essay Opener (5 Hooks) when you need a deliverable for this brief: Write gripping opening paragraphs using personal story, contrarian truth, or surprising data. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a bestselling essayist. Write 5 distinct opening paragraphs (100 words each) for an essay about 'practical ways small businesses can use AI responsibly'. Use these 5 angles: 1) Vulnerable personal moment, 2) Counter-intuitive industry truth, 3) Surprising statistic, 4) Vivid scene-setting, and 5) Direct reader challenge.",
-      "expected_output": "Expect a structured written draft or research synthesis for substack & medium engaging essay opener (5 hooks). It should match this brief: write gripping opening paragraphs using personal story, contrarian truth, or surprising data and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Substack & Medium engaging Essay Opener (5 Hooks), define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "expected_output": "Expect a structured written draft or research synthesis for substack & medium essay opener (5 hooks). It should match this brief: write gripping opening paragraphs using personal story, contrarian truth, or surprising data and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Substack & Medium Essay Opener (5 Hooks), define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -2472,10 +2472,10 @@
       "Blogging"
     ],
     "guide": {
-      "when_to_use": "Use Product Comparison & 'Best X vs Y' SEO Review Writer when you need a deliverable for this brief: Write unbiased, conversion-focused comparison articles with pros/cons tables and buyer recommendations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Product Comparison & 'Best X vs Y' SEO Review Writer when you need a deliverable for this brief: Structure a balanced comparison with transparent criteria, evidence-based pros and cons, and clearly disclosed limitations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product A, Product B, Target User) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Tech Product Reviewer. Write a comprehensive, objective comparison guide between 'an appointment-booking platform for independent clinics' and 'an appointment-booking platform for independent clinics' for owners of small service businesses with limited time. Include a quick verdict summary box, a Markdown feature comparison table, pros/cons for each, and 'Who should buy which?' recommendations.",
-      "expected_output": "Expect a structured written draft or research synthesis for product comparison & 'best x vs y' seo review writer. It should match this brief: write unbiased, conversion-focused comparison articles with pros/cons tables and buyer recommendations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured written draft or research synthesis for product comparison & 'best x vs y' seo review writer. It should match this brief: structure a balanced comparison with transparent criteria, evidence-based pros and cons, and clearly disclosed limitations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Product Comparison & 'Best X vs Y' SEO Review Writer, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
     }
   },
@@ -2669,11 +2669,11 @@
       "Copywriting"
     ],
     "guide": {
-      "when_to_use": "Use engaging WhatsApp & Telegram Channel Broadcast Writer when you need a deliverable for this brief: Craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use WhatsApp & Telegram Channel Broadcast Writer when you need a deliverable for this brief: Craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/Offer) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Community Manager. Write 3 punchy, high-engagement broadcast messages (under 90 words each) for a WhatsApp/Telegram channel about 'how a small team can use a clear, repeatable process to solve a common problem'. Use bold formatting, clean spacing, bullet points, and a clear link click CTA.",
-      "expected_output": "Expect a structured written draft or research synthesis for engaging whatsapp & telegram channel broadcast writer. It should match this brief: craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For engaging WhatsApp & Telegram Channel Broadcast Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "expected_output": "Expect a structured written draft or research synthesis for whatsapp & telegram channel broadcast writer. It should match this brief: craft high-open, scannable broadcast updates for WhatsApp Channels and Telegram communities and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For WhatsApp & Telegram Channel Broadcast Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
     }
   },
   {
@@ -2749,11 +2749,11 @@
       "Blogging"
     ],
     "guide": {
-      "when_to_use": "Use Pinterest SEO Pin Title, Description & Board Strategist when you need a deliverable for this brief: Drive evergreen blog and tool traffic from Pinterest using keyword-optimized pin copy. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Pinterest SEO Pin Title, Description & Board Planner when you need a deliverable for this brief: Draft relevant Pinterest pin titles, descriptions and board ideas for blog and tool pages. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/URL) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Pinterest Traffic Strategist. Generate 6 SEO-optimized Pinterest Pin titles, keyword-rich descriptions (under 500 chars), and text-overlay hooks for my webpage/article about 'a practical guide to improving search visibility for a small business website' to drive consistent outbound clicks.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo pin title, description & board strategist. It should match this brief: drive evergreen blog and tool traffic from Pinterest using keyword-optimized pin copy and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Pinterest SEO Pin Title, Description & Board Strategist, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo pin title, description & board planner. It should match this brief: draft relevant Pinterest pin titles, descriptions and board ideas for blog and tool pages and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Pinterest SEO Pin Title, Description & Board Planner, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
   {
@@ -2827,11 +2827,11 @@
       "Site Structure"
     ],
     "guide": {
-      "when_to_use": "Use Internal Linking & Silo Architecture SEO Optimizer when you need a deliverable for this brief: Plan strategic internal links across your blog posts and tools to boost page authority and indexing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Internal Linking & Site Architecture Planner when you need a deliverable for this brief: Plan useful internal links across blog posts and tools, with descriptive anchor text and clear site structure. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (List Your Pages/Articles) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an On-Page SEO Architect. Given these URLs/topics on my website: A short source draft with the key facts, intended audience, and desired next step., create an internal linking map specifying which pages should link to each other and suggest natural, keyword-rich anchor text variations.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for internal linking & silo architecture seo optimizer. It should match this brief: plan strategic internal links across your blog posts and tools to boost page authority and indexing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Internal Linking & Silo Architecture SEO Optimizer, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for internal linking & site architecture planner. It should match this brief: plan useful internal links across blog posts and tools, with descriptive anchor text and clear site structure and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Internal Linking & Site Architecture Planner, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
     }
   },
   {
@@ -2865,10 +2865,10 @@
       "App Marketing"
     ],
     "guide": {
-      "when_to_use": "Use App Store (ASO) & Chrome Web Store Listing Optimizer when you need a deliverable for this brief: Rank higher in app and extension marketplaces with keyword-dense titles and benefit-led descriptions. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use App Store (ASO) & Chrome Web Store Listing Optimizer when you need a deliverable for this brief: Improve app and extension listing titles, descriptions, and feature summaries while keeping claims accurate and relevant. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (App/Extension Name, Core Function) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an App Store Optimization (ASO) Specialist. Write an optimized listing for 'an appointment-booking platform for independent clinics' which does 'a TypeScript function that validates a form and returns clear field errors'. Provide: 1) Keyword-rich Title, 2) Short summary tagline, 3) Scannable feature bullets, and 4) High-intent search tags.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for app store (aso) & chrome web store listing optimizer. It should match this brief: rank higher in app and extension marketplaces with keyword-dense titles and benefit-led descriptions and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for app store (aso) & chrome web store listing optimizer. It should match this brief: improve app and extension listing titles, descriptions, and feature summaries while keeping claims accurate and relevant and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For App Store (ASO) & Chrome Web Store Listing Optimizer, map each message to a real search intent and avoid repeating keywords unnaturally; check that the page delivers the promise made by its headline."
     }
   },
@@ -2904,7 +2904,7 @@
       "Viral"
     ],
     "guide": {
-      "when_to_use": "Use this prompt when you have identified a current news item and want to decide whether it is relevant to your audience.",
+      "when_to_use": "Use YouTube Shorts / Reels Trend-Jacking Angle Finder when you have identified a current news item and want to decide whether it is relevant to your audience.",
       "how_to_customize": "Replace the prompt fields (Trending News/Tool, My Niche/Website) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Suggest short-video angles based on a verified product announcement. Mark the feature details and release availability that need checking against the official announcement.",
       "expected_output": "Five audience-relevant video angles, each with a clear hook and a list of facts to verify before publishing.",
@@ -2923,11 +2923,11 @@
       "Small Business"
     ],
     "guide": {
-      "when_to_use": "Use Local Business Google Business Profile (GBP) SEO Booster when you need a deliverable for this brief: Optimize local service descriptions, Q&As, and weekly Google posts to rank in the Local Map Pack. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Local Business Google Business Profile (GBP) Copywriter when you need a deliverable for this brief: Draft accurate business descriptions, Q&As and post ideas for a Google Business Profile; do not promise map rankings. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Business Type, City/Region) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Local SEO Consultant. Write an optimized Google Business Profile description (under 750 chars), 5 seeded Q&A pairs with local keywords, and 3 promotional Google Posts for a 'a 15-person B2B software company serving independent retailers' located in 'Austin, Texas'.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for local business google business profile (gbp) seo booster. It should match this brief: optimize local service descriptions, Q&As, and weekly Google posts to rank in the Local Map Pack and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Local Business Google Business Profile (GBP) SEO Booster, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for local business google business profile (gbp) copywriter. It should match this brief: draft accurate business descriptions, Q&As and post ideas for a Google Business Profile; do not promise map rankings and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Local Business Google Business Profile (GBP) Copywriter, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
     }
   },
   {
@@ -2962,10 +2962,10 @@
       "Social Selling"
     ],
     "guide": {
-      "when_to_use": "Use LinkedIn Comment-to-DM Lead Magnet Funnel when you need a deliverable for this brief: Write engaging LinkedIn 'Comment [WORD] and I'll send you...' posts that improve relevance and invite discussion and leads. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use LinkedIn Comment-to-DM Lead Magnet Funnel when you need a deliverable for this brief: Draft a LinkedIn post and follow-up message for an optional resource, with a clear offer and no misleading engagement bait. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Free Resource/Tool Name, KEYWORD) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a LinkedIn Growth Hacker. Write a high-engagement post offering my free resource 'Small Business Website Audit Checklist'. Include a results-backed hook, a 4-bullet preview of what's inside, and a clear 'Comment AI productivity tools for small business owners below and I'll DM it to you' CTA.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for linkedin comment-to-dm lead magnet funnel. It should match this brief: write engaging LinkedIn 'Comment [WORD] and I'll send you...' posts that improve relevance and invite discussion and leads and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for linkedin comment-to-dm lead magnet funnel. It should match this brief: draft a LinkedIn post and follow-up message for an optional resource, with a clear offer and no misleading engagement bait and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For LinkedIn Comment-to-DM Lead Magnet Funnel, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
@@ -2982,10 +2982,10 @@
       "Web"
     ],
     "guide": {
-      "when_to_use": "Use Google AdSense & Display Ad Placement Layout Advisor when you need a deliverable for this brief: Plan high-RPM, user-friendly ad placements that maximize revenue without hurting Core Web Vitals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Google AdSense & Display Ad Placement Layout Advisor when you need a deliverable for this brief: Review ad placement options with attention to policy, readability, mobile experience, and Core Web Vitals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Tools & Blog Directory) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher Monetization & AdOps Specialist. Recommend an optimal, policy-compliant Google AdSense / display ad layout for a 'AI tools and tutorial directory' on both desktop and mobile. Specify container reservations to prevent Cumulative Layout Shift (CLS) and protect UX.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for google adsense & display ad placement layout advisor. It should match this brief: plan high-RPM, user-friendly ad placements that maximize revenue without hurting Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for google adsense & display ad placement layout advisor. It should match this brief: review ad placement options with attention to policy, readability, mobile experience, and Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Prioritize readable content and predictable page layout. Reserve space for ad slots, avoid placing ads where they can be mistaken for navigation or download controls, and check layout shifts and mobile usability after implementation."
     }
   },
@@ -3536,10 +3536,10 @@
       "Business"
     ],
     "guide": {
-      "when_to_use": "Use Competitive SWOT & Blue-Ocean Strategy Workshop when you need a deliverable for this brief: Uncover uncontested market angles where your small business or website can dominate. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Competitive SWOT & Blue-Ocean Strategy Workshop when you need a deliverable for this brief: Explore competitive alternatives and potential market gaps using explicit assumptions and evidence that can be checked. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Business/Website Idea, Industry) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Business Strategy Consultant. Conduct a sharp SWOT analysis and Blue-Ocean Strategy assessment for 'how a small team can use a clear, repeatable process to solve a common problem' in the 'independent e-commerce retailers' market. Identify 3 overcrowded features to eliminate and 3 high-value differentiators to double down on.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for competitive swot & blue-ocean strategy workshop. It should match this brief: uncover uncontested market angles where your small business or website can dominate and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a practical business document, workflow, or decision aid for competitive swot & blue-ocean strategy workshop. It should match this brief: explore competitive alternatives and potential market gaps using explicit assumptions and evidence that can be checked and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Competitive SWOT & Blue-Ocean Strategy Workshop, define the customer segment and geography, then separate evidence from estimates; validate market assumptions with current customer or competitor research."
     }
   },
@@ -3734,11 +3734,11 @@
       "Side Hustle"
     ],
     "guide": {
-      "when_to_use": "Use Fiverr & Freelance Gig Title, SEO Tags & Package Optimizer when you need a deliverable for this brief: Rank higher on Fiverr search with buyer-intent gig titles, 3-tier packages, and FAQ sections. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Fiverr & Freelance Gig Title, SEO Tags & Package Planner when you need a deliverable for this brief: Refine freelance gig titles, tags, package descriptions and FAQs for clarity and relevance to the service offered. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Service, e.g., AI Website Integration / SEO Blog Writing) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Top-Rated Fiverr Marketplace Strategist. Optimize my freelance gig offering 'an appointment-booking platform for independent clinics'. Provide an SEO-friendly gig title, 5 high-volume search tags, Basic/Standard/Premium tier breakdowns, and persuasive description copy.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for fiverr & freelance gig title, seo tags & package optimizer. It should match this brief: rank higher on Fiverr search with buyer-intent gig titles, 3-tier packages, and FAQ sections and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Fiverr & Freelance Gig Title, SEO Tags & Package Optimizer, compare the full package and local market range, not salary alone; decide your evidence-backed target and walk-away point before negotiating."
+      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for fiverr & freelance gig title, seo tags & package planner. It should match this brief: refine freelance gig titles, tags, package descriptions and FAQs for clarity and relevance to the service offered and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Fiverr & Freelance Gig Title, SEO Tags & Package Planner, compare the full package and local market range, not salary alone; decide your evidence-backed target and walk-away point before negotiating."
     }
   },
   {
@@ -3994,10 +3994,10 @@
       "2026"
     ],
     "guide": {
-      "when_to_use": "Use AdSense Layout & Core Web Vitals Reviewer when you need a deliverable for this brief: Deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use AdSense Layout & Core Web Vitals Reviewer when you need a deliverable for this brief: Review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Prompt Library / Tech Blog) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a 'AI prompt library and practical tech blog' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-rpm adsense layout & core web vitals protector. It should match this brief: deploy high-earning Google AdSense placements while reserving layout space to prevent CLS penalties and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-rpm adsense layout & core web vitals protector. It should match this brief: review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Measure page performance before and after each layout change. Reserve ad space to reduce unexpected shifts, keep ads separate from interactive controls, and do not sacrifice readability or navigation for additional placements."
     }
   },
@@ -4453,11 +4453,11 @@
       "Storytelling"
     ],
     "guide": {
-      "when_to_use": "Use engaging YouTube Documentary Scriptwriting Framework when you need a deliverable for this brief: Draft high-retention investigative documentary scripts with powerful psychological hooks and pacing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube Documentary Scriptwriting Framework when you need a deliverable for this brief: Draft investigative documentary scripts with clear structure, sourced claims and considered pacing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an investigative documentary filmmaker and retention specialist. Write an engaging 1,200-word script opening for a documentary on 'practical ways small businesses can use AI responsibly'. Incorporate a cold open hook, dramatic narrative tension beats every 90 seconds, and seamless curiosity loops.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for engaging youtube documentary scriptwriting framework. It should match this brief: draft high-retention investigative documentary scripts with powerful psychological hooks and pacing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For engaging YouTube Documentary Scriptwriting Framework, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube documentary scriptwriting framework. It should match this brief: draft investigative documentary scripts with clear structure, sourced claims and considered pacing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For YouTube Documentary Scriptwriting Framework, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
     }
   },
   {
@@ -4492,10 +4492,10 @@
       "Writing"
     ],
     "guide": {
-      "when_to_use": "Use Newsletter Welcome Email Series when you need a deliverable for this brief: Welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Newsletter Welcome Email Series when you need a deliverable for this brief: Create a three-part automated welcome sequence that introduces the publication, sets expectations and gives subscribers useful next steps. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Publication Name, Niche) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a top newsletter creator. Design a 3-part welcome email sequence for my publication 'The Practical AI Newsletter' covering 'independent e-commerce retailers'. Email 1: Instant value delivery + best-of links. Email 2: Personal origin story + core philosophy. Email 3: Community engagement prompt + social handles.",
-      "expected_output": "Expect a ready-to-edit email or message draft for substack & beehiiv high-conversion welcome email series. It should match this brief: welcome new newsletter subscribers with a 3-part automated sequence that builds instant trust and readership and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a ready-to-edit email or message draft for substack & beehiiv high-conversion welcome email series. It should match this brief: create a three-part automated welcome sequence that introduces the publication, sets expectations and gives subscribers useful next steps and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Newsletter Welcome Email Series, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
     }
   },
@@ -4512,10 +4512,10 @@
       "Growth"
     ],
     "guide": {
-      "when_to_use": "Use Programmatic SEO (pSEO) Dataset & Matrix Planner when you need a deliverable for this brief: Map out high-intent data variables and programmatic article structures for massive organic traffic scaling. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Programmatic SEO (pSEO) Dataset & Matrix Planner when you need a deliverable for this brief: Organize useful data variables and article structures for scalable publishing, while identifying where unique information is needed. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Seed Modifier, e.g., Best AI Tool for {Profession} in {City}) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Programmatic SEO Strategist. Build a comprehensive pSEO data matrix for the seed modifier 'Best AI scheduling tool for independent clinics in Austin'. Define 3 primary modifier categories, 20 variable combinations, and unique data table structures to prevent thin content flags.",
-      "expected_output": "Expect a structured written draft or research synthesis for programmatic seo (pseo) dataset & matrix planner. It should match this brief: map out high-intent data variables and programmatic article structures for massive organic traffic scaling and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured written draft or research synthesis for programmatic seo (pseo) dataset & matrix planner. It should match this brief: organize useful data variables and article structures for scalable publishing, while identifying where unique information is needed and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Programmatic SEO (pSEO) Dataset & Matrix Planner, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
     }
   },
@@ -4632,10 +4632,10 @@
       "Indie Hacker"
     ],
     "guide": {
-      "when_to_use": "Use Zero-Budget Product Hunt Launch Strategy & Copy when you need a deliverable for this brief: Dominate Product Hunt leaderboard with optimized maker comments, taglines, and hunter outreach. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Zero-Budget Product Hunt Launch Strategy & Copy when you need a deliverable for this brief: Prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product Name) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Product Hunt launch expert. Create a complete launch day playbook for 'an appointment-booking platform for independent clinics': 1) 60-character catchy tagline, 2) First comment maker story, 3) Social media announcement templates, and 4) Community engagement checklist for launch day.",
-      "expected_output": "Expect a ready-to-edit email or message draft for zero-budget product hunt launch strategy & copy. It should match this brief: dominate Product Hunt leaderboard with optimized maker comments, taglines, and hunter outreach and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a ready-to-edit email or message draft for zero-budget product hunt launch strategy & copy. It should match this brief: prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Zero-Budget Product Hunt Launch Strategy & Copy, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
     }
   },
@@ -4652,10 +4652,10 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Meta & TikTok UGC Ad Creative Brief Generator when you need a deliverable for this brief: Write conversion-focused User-Generated Content briefs that creators can shoot immediately. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Meta & TikTok UGC Ad Creative Brief Generator when you need a deliverable for this brief: Create practical user-generated-content ad briefs with audience context, creative direction, required disclosures, and deliverables. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Product, Audience) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Paid Media Growth Marketer. Create a detailed UGC ad creative brief for 'an appointment-booking platform for independent clinics' targeting 'owners of small service businesses with limited time'. Include hook angles (Problem/Solution, Unboxing, Reaction), body talking points, visual overlays, and call-to-action guidelines.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for meta & tiktok ugc ad creative brief generator. It should match this brief: write conversion-focused User-Generated Content briefs that creators can shoot immediately and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for meta & tiktok ugc ad creative brief generator. It should match this brief: create practical user-generated-content ad briefs with audience context, creative direction, required disclosures, and deliverables and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Meta & TikTok UGC Ad Creative Brief Generator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
@@ -4672,10 +4672,10 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Google AdSense Layout & Policy Reviewer when you need a deliverable for this brief: Maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Google AdSense Layout & Policy Reviewer when you need a deliverable for this brief: Review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for google adsense high-rpm ad layout & policy optimizer. It should match this brief: maximize display ad revenue while staying 100% compliant with Google AdSense policies and Core Web Vitals and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for google adsense high-rpm ad layout & policy optimizer. It should match this brief: review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Check every proposed placement against current AdSense programme policies and the actual page layout. Keep ads clearly distinguishable from content and navigation, and verify performance and usability on mobile as well as desktop."
     }
   },
@@ -4732,10 +4732,10 @@
       "Growth"
     ],
     "guide": {
-      "when_to_use": "Use Reddit Organic Growth & Community Value Funnel when you need a deliverable for this brief: Drive massive targeted traffic from Reddit subreddits without violating self-promotion rules. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Reddit Organic Growth & Community Value Funnel when you need a deliverable for this brief: Plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Subreddit, Your Tool/Resource) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Community Growth Marketer. Outline an organic Reddit engagement strategy for r/r/smallbusiness. Provide 3 post angles that share deep educational value or lessons learned while organically positioning 'a free website accessibility checklist' as part of the solution.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & community value funnel. It should match this brief: drive massive targeted traffic from Reddit subreddits without violating self-promotion rules and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & community value funnel. It should match this brief: plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Reddit Organic Growth & Community Value Funnel, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
     }
   },
@@ -4752,11 +4752,11 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use Pinterest SEO Pin Title & Description Optimizer when you need a deliverable for this brief: Generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Pinterest SEO Pin Title & Description Writer when you need a deliverable for this brief: Write relevant, keyword-informed pin titles and descriptions for Pinterest search. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Topic/URL) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about 'a practical guide to improving search visibility for a small business website' to capture high organic search volume.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo traffic machine pin optimizer. It should match this brief: generate keyword-rich pin titles and descriptions to drive passive search traffic from Pinterest and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Pinterest SEO Pin Title & Description Optimizer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo traffic machine pin optimizer. It should match this brief: write relevant, keyword-informed pin titles and descriptions for Pinterest search and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "pro_tips": "For Pinterest SEO Pin Title & Description Writer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
   {
@@ -4812,10 +4812,10 @@
       "Marketing"
     ],
     "guide": {
-      "when_to_use": "Use YouTube Channel Packaging & Title Test Planner when you need a deliverable for this brief: Combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use YouTube Channel Packaging & Title Test Planner when you need a deliverable for this brief: Develop title options and thumbnail concepts that can be tested for clarity and audience relevance. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Video Idea) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a YouTube Packaging Strategist. Generate 10 high-CTR Title and Thumbnail concepts for a video titled 'how independent creators can explain a useful idea in a short video'. Ensure titles use curiosity loops under 55 characters and describe explicit thumbnail imagery with max 3 words of bold text.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube channel packaging & high-ctr title generator. It should match this brief: combine curiosity-gap titles with psychological thumbnail concepts to maximize click-through rate and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for youtube channel packaging & high-ctr title generator. It should match this brief: develop title options and thumbnail concepts that can be tested for clarity and audience relevance and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For YouTube Channel Packaging & Title Test Planner, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
     }
   },
@@ -4852,10 +4852,10 @@
       "Business"
     ],
     "guide": {
-      "when_to_use": "Use AI Automation Agency Workflow Pitch Deck when you need a deliverable for this brief: Package high-ticket AI workflow automation services for traditional local and regional businesses. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use AI Automation Agency Workflow Pitch Deck when you need a deliverable for this brief: Present a practical AI workflow automation service with scope, use cases, assumptions and implementation steps. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Replace the prompt fields (Target Industry, e.g., Real Estate Agencies) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as an AI Agency Consultant. Structure a 6-slide client pitch deck for selling custom AI customer support agents and lead-qualification workflows to independent e-commerce retailers. Highlight time saved, increased conversion, and flat monthly retainer pricing.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for ai automation agency (aaa) client pitch deck. It should match this brief: package high-ticket AI workflow automation services for traditional local and regional businesses and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a practical business document, workflow, or decision aid for ai automation agency (aaa) client pitch deck. It should match this brief: present a practical AI workflow automation service with scope, use cases, assumptions and implementation steps and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For AI Automation Agency Workflow Pitch Deck, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
@@ -5012,10 +5012,10 @@
       "Business"
     ],
     "guide": {
-      "when_to_use": "Use Remote Async Work Culture & Handbook Architect when you need a deliverable for this brief: Draft clear async communication guidelines and remote team handbooks that eliminate endless meetings. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
+      "when_to_use": "Use Remote Async Work Culture & Handbook Architect when you need a deliverable for this brief: Draft practical async-work guidelines covering documentation, response expectations, decision ownership, and team coordination. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
       "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
       "example_input": "Act as a Remote Work Operations Lead. Write a concise asynchronous work policy for distributed teams covering communication tools (Slack vs Notion vs Loom), expected response time SLAs, meeting reduction rules, and deep-work protection blocks.",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for remote async work culture & handbook architect. It should match this brief: draft clear async communication guidelines and remote team handbooks that eliminate endless meetings and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
+      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for remote async work culture & handbook architect. It should match this brief: draft practical async-work guidelines covering documentation, response expectations, decision ownership, and team coordination and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "Set clear expectations for response times, documentation, decision ownership, meeting use, and escalation. Include examples across time zones and distinguish urgent communication from routine updates."
     }
   },
