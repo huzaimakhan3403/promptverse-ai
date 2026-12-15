@@ -114,26 +114,6 @@
     }
   },
   {
-    "id": 101,
-    "title": "Full-Stack Bug Fixer & Code Reviewer",
-    "category": "Coding",
-    "desc": "Analyze messy code snippets, find performance bottlenecks, and output clean, production-ready code with explanations.",
-    "prompt": "Act as an expert Senior Full-Stack Engineer. Review the following code for security vulnerabilities, memory leaks, and performance bottlenecks. Provide a refactored, clean, and optimized version along with a brief explanation of what was fixed:\n\n[Insert your code here]",
-    "tags": [
-      "Coding",
-      "Debugging",
-      "JavaScript",
-      "React"
-    ],
-    "guide": {
-      "when_to_use": "Use Full-Stack Bug Fixer & Code Reviewer when you need a deliverable for this brief: Analyze messy code snippets, find performance bottlenecks, and output clean, production-ready code with explanations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Insert your code here) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an expert Senior Full-Stack Engineer. Review the following code for security vulnerabilities, memory leaks, and performance bottlenecks. Provide a refactored, clean, and optimized version along with a brief explanation of what was fixed:\n\na TypeScript function that validates a form and returns clear field errors",
-      "expected_output": "Expect a code implementation or technical design with validation steps for full-stack bug fixer & code reviewer. It should match this brief: analyze messy code snippets, find performance bottlenecks, and output clean, production-ready code with explanations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Full-Stack Bug Fixer & Code Reviewer, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
-    }
-  },
-  {
     "id": 102,
     "title": "Structured Ad Copywriter (AIDA & PAS)",
     "category": "Marketing",
@@ -1173,25 +1153,6 @@
     }
   },
   {
-    "id": 156,
-    "title": "Storytelling LinkedIn Carousel Copywriter",
-    "category": "Writing",
-    "desc": "Turn actionable frameworks into swipe-worthy 8-slide LinkedIn PDF carousels.",
-    "prompt": "Act as a LinkedIn ghostwriter. Convert '[Topic/Framework]' into an 8-slide LinkedIn carousel script. Slide 1: Bold contrarian hook (under 10 words). Slides 2-7: One clear insight per slide (max 25 words each). Slide 8: Actionable checklist + save/repost CTA.",
-    "tags": [
-      "LinkedIn",
-      "Carousel",
-      "Ghostwriting"
-    ],
-    "guide": {
-      "when_to_use": "Use Storytelling LinkedIn Carousel Copywriter when you need a deliverable for this brief: Turn actionable frameworks into swipe-worthy 8-slide LinkedIn PDF carousels. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Topic/Framework) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a LinkedIn ghostwriter. Convert 'how a small team can use a clear, repeatable process to solve a common problem' into an 8-slide LinkedIn carousel script. Slide 1: Bold contrarian hook (under 10 words). Slides 2-7: One clear insight per slide (max 25 words each). Slide 8: Actionable checklist + save/repost CTA.",
-      "expected_output": "Expect a structured written draft or research synthesis for storytelling linkedin carousel copywriter. It should match this brief: turn actionable frameworks into swipe-worthy 8-slide LinkedIn PDF carousels and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Storytelling LinkedIn Carousel Copywriter, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
-    }
-  },
-  {
     "id": 157,
     "title": "Natural Tone & AI-Assisted Draft Editor",
     "category": "Writing",
@@ -1362,63 +1323,6 @@
       "example_input": "Act as a Reddit community growth strategist. Write a high-value, authentic post for r/r/smallbusiness sharing lessons learned about 'practical ways small businesses can use AI responsibly' that naturally mentions 'a free website accessibility checklist' as part of the workflow without sounding like spam. Include 3 engaging title options.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & value-first post planner. It should match this brief: write helpful, non-promotional Reddit posts that build authority and respect each community’s rules and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Reddit Organic Growth & Value-First Post Planner, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
-    }
-  },
-  {
-    "id": 166,
-    "title": "SaaS Onboarding 5-Day Email Drip",
-    "category": "Marketing",
-    "desc": "Convert free signups into active paid users with a behavior-triggered onboarding sequence.",
-    "prompt": "Act as a SaaS lifecycle marketer. Write a 5-email onboarding sequence for new signups of '[App Name]'. Email 1: Welcome + Quick Win in 2 minutes. Email 2: Core feature tutorial. Email 3: Overcome common roadblock. Email 4: Customer success story. Email 5: Upgrade nudge.",
-    "tags": [
-      "Email Marketing",
-      "SaaS",
-      "Retention"
-    ],
-    "guide": {
-      "when_to_use": "Use SaaS Onboarding 5-Day Email Drip when you need a deliverable for this brief: Convert free signups into active paid users with a behavior-triggered onboarding sequence. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (App Name) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a SaaS lifecycle marketer. Write a 5-email onboarding sequence for new signups of 'an appointment-booking platform for independent clinics'. Email 1: Welcome + Quick Win in 2 minutes. Email 2: Core feature tutorial. Email 3: Overcome common roadblock. Email 4: Customer success story. Email 5: Upgrade nudge.",
-      "expected_output": "Expect a ready-to-edit email or message draft for saas onboarding 5-day email drip. It should match this brief: convert free signups into active paid users with a behavior-triggered onboarding sequence and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For SaaS Onboarding 5-Day Email Drip, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
-    }
-  },
-  {
-    "id": 167,
-    "title": "YouTube Thumbnail & Title A/B Concept Generator",
-    "category": "Marketing",
-    "desc": "Generate curiosity-led title options paired with concise thumbnail concepts for audience testing.",
-    "prompt": "Act as a YouTube packaging expert. Generate 8 high-CTR Title + Thumbnail pairings for a video about '[Video Topic]'. Keep titles under 55 characters and specify exact thumbnail visual layout + maximum 3 words of bold text on the image.",
-    "tags": [
-      "YouTube",
-      "CTR",
-      "Thumbnails"
-    ],
-    "guide": {
-      "when_to_use": "Use YouTube Thumbnail & Title A/B Concept Generator when you need a deliverable for this brief: Generate curiosity-led title options paired with concise thumbnail concepts for audience testing. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Video Topic) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a YouTube packaging expert. Generate 8 high-CTR Title + Thumbnail pairings for a video about 'how independent creators can explain a useful idea in a short video'. Keep titles under 55 characters and specify exact thumbnail visual layout + maximum 3 words of bold text on the image.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for high-ctr youtube thumbnail & title a/b pairs. It should match this brief: generate curiosity-led title options paired with concise thumbnail concepts for audience testing and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For YouTube Thumbnail & Title A/B Concept Generator, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
-    }
-  },
-  {
-    "id": 168,
-    "title": "Programmatic SEO Page Template Architect",
-    "category": "Marketing",
-    "desc": "Plan reusable page templates for structured datasets, with checks for unique information, search intent and reader value.",
-    "prompt": "Act as a programmatic SEO editor. Design a reusable page template for [Niche]. Define the data fields, page structure, source requirements, internal links and quality checks. Explain what unique information each page must provide. Do not recommend publishing pages that only swap keywords or variables, and do not promise rankings.",
-    "tags": [
-      "Programmatic SEO",
-      "SEO",
-      "Growth"
-    ],
-    "guide": {
-      "when_to_use": "Use this prompt when a dataset could support genuinely distinct pages that answer different user needs.",
-      "how_to_customize": "Replace the prompt fields (Niche, e.g., Best AI Tools for {Profession}) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Plan a directory template for local public libraries using verified opening hours, services, accessibility details and official source links. Identify which records are incomplete and should not be published.",
-      "expected_output": "A reusable template and a quality gate that prevents duplicate, unsupported or low-value pages.",
-      "pro_tips": "Publish only pages with useful unique information, verify source data and review whether a single comprehensive page would serve readers better."
     }
   },
   {
@@ -1791,25 +1695,6 @@
     }
   },
   {
-    "id": 188,
-    "title": "GitHub Portfolio & README Showcase Optimizer",
-    "category": "Career",
-    "desc": "Turn coding projects into recruiter-magnet GitHub repositories with visual READMEs.",
-    "prompt": "Act as a Senior Engineering Manager. Write a clean, impressive `README.md` for my project '[Project Name]' built with '[Tech Stack]'. Include a clear problem statement, key features, architecture overview, live demo link placeholder, local setup commands, and future roadmap.",
-    "tags": [
-      "GitHub",
-      "Portfolio",
-      "Developers"
-    ],
-    "guide": {
-      "when_to_use": "Use GitHub Portfolio & README Showcase Optimizer when you need a deliverable for this brief: Turn coding projects into recruiter-magnet GitHub repositories with visual READMEs. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Project Name, Tech Stack) with details from your actual task. Include the target role, actual experience, job criteria, measurable achievements you can verify, and the outcome you want. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Senior Engineering Manager. Write a clean, impressive `README.md` for my project 'Customer Feedback Dashboard' built with 'Next.js, TypeScript, and Tailwind CSS'. Include a clear problem statement, key features, architecture overview, live demo link placeholder, local setup commands, and future roadmap.",
-      "expected_output": "Expect a career document, interview preparation, or role-specific action plan for github portfolio & readme showcase optimizer. It should match this brief: turn coding projects into recruiter-magnet GitHub repositories with visual READMEs and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For GitHub Portfolio & README Showcase Optimizer, keep the examples grounded in your actual background and tailor the language to the role; remove personal information that an employer does not need."
-    }
-  },
-  {
     "id": 189,
     "title": "System Design Interview Coach & Grader",
     "category": "Career",
@@ -1964,26 +1849,6 @@
     }
   },
   {
-    "id": 197,
-    "title": "AI Answer Engine (Perplexity/ChatGPT) Content Optimizer",
-    "category": "Writing",
-    "desc": "Format articles and product pages so AI search engines cite your brand as the primary authority.",
-    "prompt": "Act as an AI Search Optimization (GEO) specialist. Rewrite the following content on '[Topic]' to maximize citation probability in Perplexity, ChatGPT Search, and Google AI Overviews. Include concise 40-word definitive answer summaries, factual statistics, and structured JSON-LD FAQ data blocks.",
-    "tags": [
-      "GEO",
-      "AI SEO",
-      "Writing",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use AI Answer Engine (Perplexity/ChatGPT) Content Optimizer when you need a deliverable for this brief: Format articles and product pages so AI search engines cite your brand as the primary authority. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an AI Search Optimization (GEO) specialist. Rewrite the following content on 'practical ways small businesses can use AI responsibly' to maximize citation probability in Perplexity, ChatGPT Search, and Google AI Overviews. Include concise 40-word definitive answer summaries, factual statistics, and structured JSON-LD FAQ data blocks.",
-      "expected_output": "Expect a structured written draft or research synthesis for ai answer engine (perplexity/chatgpt) content optimizer. It should match this brief: format articles and product pages so AI search engines cite your brand as the primary authority and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For AI Answer Engine (Perplexity/ChatGPT) Content Optimizer, separate source facts from interpretation and preserve important qualifications; compare the summary with the original material before sharing it."
-    }
-  },
-  {
     "id": 198,
     "title": "GitHub README Portfolio Showcase Writer",
     "category": "Career",
@@ -2039,26 +1904,6 @@
       "example_input": "Act as an AI Solutions Architect. Design a 4-step prompt chaining workflow for how a small team can use a clear, repeatable process to solve a common problem. Define the input schema, system prompt, output format (JSON/Markdown), and error handling for each individual chain step.",
       "expected_output": "Expect a code implementation or technical design with validation steps for ai prompt chaining architecture planner. It should match this brief: design robust multi-step prompt chains where LLM output feeds seamlessly into downstream tasks and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For AI Prompt Chaining Architecture Planner, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
-    }
-  },
-  {
-    "id": 201,
-    "title": "MCP (Model Context Protocol) Server Builder",
-    "category": "Coding",
-    "desc": "Build custom Model Context Protocol (MCP) servers in TypeScript or Python to connect AI agents to local tools and APIs.",
-    "prompt": "Act as a Senior AI Infrastructure Engineer. Write a complete, production-ready Model Context Protocol (MCP) server in [TypeScript / Python] that exposes tools for [Describe Tool Capability, e.g., querying a local SQLite database / reading GitHub issues]. Include strict input schema validation using Zod/Pydantic, proper error handling, and stdio transport setup.",
-    "tags": [
-      "MCP",
-      "AI Agents",
-      "Claude",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use MCP (Model Context Protocol) Server Builder when you need a deliverable for this brief: Build custom Model Context Protocol (MCP) servers in TypeScript or Python to connect AI agents to local tools and APIs. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (TypeScript / Python, Describe Tool Capability, e.g., querying a local SQLite database / reading GitHub issues) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Senior AI Infrastructure Engineer. Write a complete, production-ready Model Context Protocol (MCP) server in TypeScript that exposes tools for A project deadline moved forward while two key requirements remain unclear. Include strict input schema validation using Zod/Pydantic, proper error handling, and stdio transport setup.",
-      "expected_output": "Expect a code implementation or technical design with validation steps for mcp (model context protocol) server builder. It should match this brief: build custom Model Context Protocol (MCP) servers in TypeScript or Python to connect AI agents to local tools and APIs and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For MCP (Model Context Protocol) Server Builder, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
     }
   },
   {
@@ -3564,45 +3409,6 @@
     }
   },
   {
-    "id": 278,
-    "title": "Digital Course / SaaS Lifetime Deal (LTD) Calculator",
-    "category": "Business",
-    "desc": "Model the financial pros, support costs, and cash-injection upside of running a Lifetime Deal.",
-    "prompt": "Act as a SaaS Pricing Strategist. Evaluate whether offering a Lifetime Deal (LTD) at $[Price] for '[Product]' makes financial sense given my monthly server/API cost per user of $[Cost]. Calculate break-even user lifespan, cap limits, and tier structure.",
-    "tags": [
-      "SaaS",
-      "Lifetime Deal",
-      "Pricing",
-      "Finance"
-    ],
-    "guide": {
-      "when_to_use": "Use Digital Course / SaaS Lifetime Deal (LTD) Calculator when you need a deliverable for this brief: Model the financial pros, support costs, and cash-injection upside of running a Lifetime Deal. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Price, Product, Cost) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a SaaS Pricing Strategist. Evaluate whether offering a Lifetime Deal (LTD) at $49 for 'an appointment-booking platform for independent clinics' makes financial sense given my monthly server/API cost per user of $49. Calculate break-even user lifespan, cap limits, and tier structure.",
-      "expected_output": "Expect a transparent calculation or financial model with stated assumptions for digital course / saas lifetime deal (ltd) calculator. It should match this brief: model the financial pros, support costs, and cash-injection upside of running a Lifetime Deal and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Digital Course / SaaS Lifetime Deal (LTD) Calculator, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
-    }
-  },
-  {
-    "id": 279,
-    "title": "Weekly CEO Focus & Priority Matrix Planner",
-    "category": "Business",
-    "desc": "Organize chaotic founder to-do lists into high-leverage revenue vs low-leverage busywork.",
-    "prompt": "Act as an Executive Productivity Coach. Categorize my messy task list below using the Eisenhower Matrix (Do First, Schedule, Delegate/Automate, Eliminate) based on direct impact on traffic, revenue, and product quality:\n\n[Paste Task List]",
-    "tags": [
-      "Productivity",
-      "Founders",
-      "Time Management"
-    ],
-    "guide": {
-      "when_to_use": "Use Weekly CEO Focus & Priority Matrix Planner when you need a deliverable for this brief: Organize chaotic founder to-do lists into high-leverage revenue vs low-leverage busywork. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Paste Task List) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an Executive Productivity Coach. Categorize my messy task list below using the Eisenhower Matrix (Do First, Schedule, Delegate/Automate, Eliminate) based on direct impact on traffic, revenue, and product quality:\n\nReview customer feedback; update the onboarding email; test the signup flow",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for weekly ceo focus & priority matrix planner. It should match this brief: organize chaotic founder to-do lists into high-leverage revenue vs low-leverage busywork and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Weekly CEO Focus & Priority Matrix Planner, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
-    }
-  },
-  {
     "id": 280,
     "title": "Salary & Job Offer Counter-Offer Negotiation Script",
     "category": "Career",
@@ -3939,66 +3745,6 @@
       "example_input": "Act as a Lead AI Systems Architect. Build an autonomous agent execution loop for owners of small service businesses with limited time. Design the step-by-step state machine, tool-selection criteria, reflection/critique phase, and final JSON output formatting.",
       "expected_output": "Expect a code implementation or technical design with validation steps for autonomous ai agent multi-step workflow designer. It should match this brief: architect self-correcting agentic workflows with strict verification loops and JSON parsing guardrails and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Autonomous AI Agent Multi-Step Workflow Designer, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
-    }
-  },
-  {
-    "id": 297,
-    "title": "Generative Engine Optimization (GEO) Content Formatter",
-    "category": "Writing",
-    "desc": "Optimize articles and landing pages so Perplexity, ChatGPT Search, and Google AI Overviews cite your brand.",
-    "prompt": "Act as an AI Search Optimization (GEO) specialist. Rewrite the following article draft on '[Topic]' to maximize citation frequency in generative search engines. Include explicit 40-word definitive answer summaries, verifiable statistical claims, comparison matrices, and FAQ JSON-LD schema.",
-    "tags": [
-      "GEO",
-      "AI SEO",
-      "Perplexity",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use Generative Engine Optimization (GEO) Content Formatter when you need a deliverable for this brief: Optimize articles and landing pages so Perplexity, ChatGPT Search, and Google AI Overviews cite your brand. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an AI Search Optimization (GEO) specialist. Rewrite the following article draft on 'practical ways small businesses can use AI responsibly' to maximize citation frequency in generative search engines. Include explicit 40-word definitive answer summaries, verifiable statistical claims, comparison matrices, and FAQ JSON-LD schema.",
-      "expected_output": "Expect a structured written draft or research synthesis for generative engine optimization (geo) content formatter. It should match this brief: optimize articles and landing pages so Perplexity, ChatGPT Search, and Google AI Overviews cite your brand and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Generative Engine Optimization (GEO) Content Formatter, separate source facts from interpretation and preserve important qualifications; compare the summary with the original material before sharing it."
-    }
-  },
-  {
-    "id": 298,
-    "title": "Vibe Coding & Cursor IDE Context Rules (.cursorrules)",
-    "category": "Coding",
-    "desc": "Generate custom AI rules and architectural guardrails for Cursor, Windsurf, and Claude Code.",
-    "prompt": "Act as a Principal Staff Engineer. Create a comprehensive `.cursorrules` configuration file for a project utilizing [Tech Stack, e.g., Next.js 16, Tailwind v4, Drizzle ORM]. Define strict code style rules, folder structure constraints, error-handling conventions, and prohibited anti-patterns.",
-    "tags": [
-      "Vibe Coding",
-      "Cursor",
-      "Claude Code",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use Vibe Coding & Cursor IDE Context Rules (.cursorrules) when you need a deliverable for this brief: Generate custom AI rules and architectural guardrails for Cursor, Windsurf, and Claude Code. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Tech Stack, e.g., Next.js 16, Tailwind v4, Drizzle ORM) with details from your actual task. Provide the language, framework and versions, relevant code, exact error or goal, expected behavior, constraints, and test cases. Remove secrets before sharing code. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Principal Staff Engineer. Create a comprehensive `.cursorrules` configuration file for a project utilizing Next.js, TypeScript, and Tailwind CSS. Define strict code style rules, folder structure constraints, error-handling conventions, and prohibited anti-patterns.",
-      "expected_output": "Expect a code implementation or technical design with validation steps for vibe coding & cursor ide context rules (.cursorrules). It should match this brief: generate custom AI rules and architectural guardrails for Cursor, Windsurf, and Claude Code and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Vibe Coding & Cursor IDE Context Rules (.cursorrules), include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
-    }
-  },
-  {
-    "id": 299,
-    "title": "AdSense Layout & Core Web Vitals Reviewer",
-    "category": "Marketing",
-    "desc": "Review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts.",
-    "prompt": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a '[Website Type, e.g., AI Prompt Library / Tech Blog]' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
-    "tags": [
-      "AdSense",
-      "Monetization",
-      "Core Web Vitals",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use AdSense Layout & Core Web Vitals Reviewer when you need a deliverable for this brief: Review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Website Type, e.g., AI Prompt Library / Tech Blog) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Publisher AdOps & Monetization Specialist. Design an optimized ad placement strategy for a 'AI prompt library and practical tech blog' across desktop and mobile. Detail exact CSS container sizing rules to protect Cumulative Layout Shift (CLS) and maximize RPM.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for high-rpm adsense layout & core web vitals protector. It should match this brief: review AdSense placement ideas for policy considerations and reserve layout space to reduce avoidable layout shifts and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "Measure page performance before and after each layout change. Reserve ad space to reduce unexpected shifts, keep ads separate from interactive controls, and do not sacrifice readability or navigation for additional placements."
     }
   },
   {
@@ -4421,26 +4167,6 @@
     }
   },
   {
-    "id": 321,
-    "title": "Generative Engine Optimization (GEO) FAQ Schema Masterclass",
-    "category": "Writing",
-    "desc": "Write structured content blocks optimized for LLM answer engines and Google AI search citations.",
-    "prompt": "Act as an AI Search Optimization (GEO) Director. Rewrite the following topic overview into a multi-tiered citation-optimized format: start with a direct 35-word authoritative answer block, followed by an objective comparison table and structured Q&A pairs designed for Perplexity and ChatGPT Search extraction.",
-    "tags": [
-      "GEO",
-      "AI SEO",
-      "Content Strategy",
-      "2026"
-    ],
-    "guide": {
-      "when_to_use": "Use Generative Engine Optimization (GEO) FAQ Schema Masterclass when you need a deliverable for this brief: Write structured content blocks optimized for LLM answer engines and Google AI search citations. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an AI Search Optimization (GEO) Director. Rewrite the following topic overview into a multi-tiered citation-optimized format: start with a direct 35-word authoritative answer block, followed by an objective comparison table and structured Q&A pairs designed for Perplexity and ChatGPT Search extraction.",
-      "expected_output": "Expect a structured written draft or research synthesis for generative engine optimization (geo) faq schema masterclass. It should match this brief: write structured content blocks optimized for LLM answer engines and Google AI search citations and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Generative Engine Optimization (GEO) FAQ Schema Masterclass, provide the assignment rubric and permitted source material; verify every quotation and citation against the original publication and follow your institution's rules."
-    }
-  },
-  {
     "id": 322,
     "title": "YouTube Documentary Scriptwriting Framework",
     "category": "Writing",
@@ -4580,26 +4306,6 @@
     }
   },
   {
-    "id": 329,
-    "title": "Twitter / X Thread Hook & Architecture Writer",
-    "category": "Writing",
-    "desc": "Plan a structured X thread that explains a useful idea through concise, shareable points.",
-    "prompt": "Act as an X (Twitter) editor. Draft an eight-part thread about [Topic] for [Audience]. Open with an accurate hook, explain one useful point per post and end with a concise summary and relevant call to action. Verify factual claims, avoid engagement bait and do not promise virality or specific reach.",
-    "tags": [
-      "Twitter",
-      "Threads",
-      "Writing",
-      "Growth"
-    ],
-    "guide": {
-      "when_to_use": "Use this prompt when an idea can be explained clearly through a short sequence of connected posts.",
-      "how_to_customize": "Replace the prompt fields (Topic) with details from your actual task. Add the intended reader, purpose, source material, tone, required structure, length, and facts that must be preserved. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Draft an eight-part thread explaining a practical checklist for reviewing AI-generated code. Use concrete advice and flag technical details that need verification.",
-      "expected_output": "A concise thread with a clear structure, useful takeaways and a truthful opening.",
-      "pro_tips": "Use a hook that the thread actually delivers on, keep each post focused and verify claims before publishing."
-    }
-  },
-  {
     "id": 330,
     "title": "Academic Literature Review Synthesizer",
     "category": "Writing",
@@ -4620,26 +4326,6 @@
     }
   },
   {
-    "id": 331,
-    "title": "Zero-Budget Product Hunt Launch Strategy & Copy",
-    "category": "Marketing",
-    "desc": "Prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps.",
-    "prompt": "Act as a Product Hunt launch expert. Create a complete launch day playbook for '[Product Name]': 1) 60-character catchy tagline, 2) First comment maker story, 3) Social media announcement templates, and 4) Community engagement checklist for launch day.",
-    "tags": [
-      "Product Hunt",
-      "Launch",
-      "Marketing",
-      "Indie Hacker"
-    ],
-    "guide": {
-      "when_to_use": "Use Zero-Budget Product Hunt Launch Strategy & Copy when you need a deliverable for this brief: Prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Product Name) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Product Hunt launch expert. Create a complete launch day playbook for 'an appointment-booking platform for independent clinics': 1) 60-character catchy tagline, 2) First comment maker story, 3) Social media announcement templates, and 4) Community engagement checklist for launch day.",
-      "expected_output": "Expect a ready-to-edit email or message draft for zero-budget product hunt launch strategy & copy. It should match this brief: prepare a Product Hunt launch plan with a clear tagline, maker comment, launch assets, and respectful outreach steps and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Zero-Budget Product Hunt Launch Strategy & Copy, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
-    }
-  },
-  {
     "id": 332,
     "title": "Meta & TikTok UGC Ad Creative Brief Generator",
     "category": "Marketing",
@@ -4657,26 +4343,6 @@
       "example_input": "Act as a Paid Media Growth Marketer. Create a detailed UGC ad creative brief for 'an appointment-booking platform for independent clinics' targeting 'owners of small service businesses with limited time'. Include hook angles (Problem/Solution, Unboxing, Reaction), body talking points, visual overlays, and call-to-action guidelines.",
       "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for meta & tiktok ugc ad creative brief generator. It should match this brief: create practical user-generated-content ad briefs with audience context, creative direction, required disclosures, and deliverables and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Meta & TikTok UGC Ad Creative Brief Generator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
-    }
-  },
-  {
-    "id": 333,
-    "title": "Google AdSense Layout & Policy Reviewer",
-    "category": "Marketing",
-    "desc": "Review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience.",
-    "prompt": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
-    "tags": [
-      "AdSense",
-      "Monetization",
-      "SEO",
-      "Marketing"
-    ],
-    "guide": {
-      "when_to_use": "Use Google AdSense Layout & Policy Reviewer when you need a deliverable for this brief: Review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Keep the core instruction, then adapt the named subject, context, format, and constraints to your own task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Publisher AdOps Specialist. Audit my website layout for AdSense optimization. Recommend optimal ad unit placement (In-Article, Anchor, Sidebar) for desktop and mobile, and specify CSS container dimensions to prevent Cumulative Layout Shift (CLS).",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for google adsense high-rpm ad layout & policy optimizer. It should match this brief: review display-ad layout ideas for policy considerations, clear separation from content, and a usable page experience and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "Check every proposed placement against current AdSense programme policies and the actual page layout. Keep ads clearly distinguishable from content and navigation, and verify performance and usability on mobile as well as desktop."
     }
   },
   {
@@ -4717,46 +4383,6 @@
       "example_input": "Act as a SaaS Retention Marketer. Outline a 5-email onboarding drip campaign for new signups of 'an appointment-booking platform for independent clinics'. Day 0: Welcome + Quick Win. Day 1: Core feature walkthrough. Day 3: Case study success. Day 5: Overcoming obstacles. Day 7: Trial expiration & upgrade incentive.",
       "expected_output": "Expect a ready-to-edit email or message draft for saas lifecycle email onboarding & retention drip. It should match this brief: convert free trial signups into paying customers with behavior-triggered email sequences and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For SaaS Lifecycle Email Onboarding & Retention Drip, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
-    }
-  },
-  {
-    "id": 336,
-    "title": "Reddit Organic Growth & Community Value Funnel",
-    "category": "Marketing",
-    "desc": "Plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits.",
-    "prompt": "Act as a Community Growth Marketer. Outline an organic Reddit engagement strategy for r/[Subreddit]. Provide 3 post angles that share deep educational value or lessons learned while organically positioning '[Your Tool/Resource]' as part of the solution.",
-    "tags": [
-      "Reddit",
-      "Organic Traffic",
-      "Community",
-      "Growth"
-    ],
-    "guide": {
-      "when_to_use": "Use Reddit Organic Growth & Community Value Funnel when you need a deliverable for this brief: Plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Subreddit, Your Tool/Resource) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Community Growth Marketer. Outline an organic Reddit engagement strategy for r/r/smallbusiness. Provide 3 post angles that share deep educational value or lessons learned while organically positioning 'a free website accessibility checklist' as part of the solution.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for reddit organic growth & community value funnel. It should match this brief: plan helpful subreddit participation and relevant resources while respecting each community's rules and self-promotion limits and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Reddit Organic Growth & Community Value Funnel, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
-    }
-  },
-  {
-    "id": 337,
-    "title": "Pinterest SEO Pin Title & Description Writer",
-    "category": "Marketing",
-    "desc": "Write relevant, keyword-informed pin titles and descriptions for Pinterest search.",
-    "prompt": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about '[Topic/URL]' to capture high organic search volume.",
-    "tags": [
-      "Pinterest",
-      "SEO",
-      "Traffic",
-      "Marketing"
-    ],
-    "guide": {
-      "when_to_use": "Use Pinterest SEO Pin Title & Description Writer when you need a deliverable for this brief: Write relevant, keyword-informed pin titles and descriptions for Pinterest search. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Topic/URL) with details from your actual task. Define the offer, target audience, platform, campaign goal, brand voice, evidence for claims, and one clear call to action. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Pinterest SEO Expert. Generate 5 keyword-optimized Pin titles, rich descriptions (under 500 chars), and visual text-overlay ideas for my blog post/tool about 'a practical guide to improving search visibility for a small business website' to capture high organic search volume.",
-      "expected_output": "Expect a campaign copy, channel plan, or conversion-focused marketing asset for pinterest seo traffic machine pin optimizer. It should match this brief: write relevant, keyword-informed pin titles and descriptions for Pinterest search and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Pinterest SEO Pin Title & Description Writer, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
     }
   },
   {
@@ -4860,26 +4486,6 @@
     }
   },
   {
-    "id": 343,
-    "title": "Client Scope Creep Boundary Setting & Upsell Script",
-    "category": "Business",
-    "desc": "Handle out-of-scope client requests professionally while turning extra work into paid add-on revenue.",
-    "prompt": "Act as an Agency Client Success Director. A client is requesting '[Out-of-Scope Task]' outside our agreed SOW. Write a firm, polite response that validates their goal, clarifies original project boundaries, and offers a paid change-order quote.",
-    "tags": [
-      "Freelancing",
-      "Scope Creep",
-      "Client Management",
-      "Business"
-    ],
-    "guide": {
-      "when_to_use": "Use Client Scope Creep Boundary Setting & Upsell Script when you need a deliverable for this brief: Handle out-of-scope client requests professionally while turning extra work into paid add-on revenue. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Out-of-Scope Task) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as an Agency Client Success Director. A client is requesting 'add a custom analytics dashboard not listed in the signed scope of work' outside our agreed SOW. Write a firm, polite response that validates their goal, clarifies original project boundaries, and offers a paid change-order quote.",
-      "expected_output": "Expect a structured video script, storyboard, or shot-by-shot plan for client scope creep boundary setting & upsell script. It should match this brief: handle out-of-scope client requests professionally while turning extra work into paid add-on revenue and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Client Scope Creep Boundary Setting & Upsell Script, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
-    }
-  },
-  {
     "id": 344,
     "title": "SaaS Lifetime Deal (LTD) Profitability & Risk Analyst",
     "category": "Business",
@@ -4900,26 +4506,6 @@
     }
   },
   {
-    "id": 345,
-    "title": "Investor Pitch Deck 10-Slide Seed Round Storyline",
-    "category": "Business",
-    "desc": "Structure a compelling seed-stage investor presentation that highlights traction, market size, and team.",
-    "prompt": "Act as a Venture Capitalist. Outline a 10-slide seed round pitch deck for a '[Industry]' startup. Detail the exact narrative arc, key metrics, and bullet points required for the Problem, Solution, Market Opportunity, Traction, and Asks slides.",
-    "tags": [
-      "Pitch Deck",
-      "Fundraising",
-      "Startups",
-      "Business"
-    ],
-    "guide": {
-      "when_to_use": "Use Investor Pitch Deck 10-Slide Seed Round Storyline when you need a deliverable for this brief: Structure a compelling seed-stage investor presentation that highlights traction, market size, and team. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Industry) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Venture Capitalist. Outline a 10-slide seed round pitch deck for a 'independent e-commerce retailers' startup. Detail the exact narrative arc, key metrics, and bullet points required for the Problem, Solution, Market Opportunity, Traction, and Asks slides.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for investor pitch deck 10-slide seed round storyline. It should match this brief: structure a compelling seed-stage investor presentation that highlights traction, market size, and team and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Investor Pitch Deck 10-Slide Seed Round Storyline, define the customer segment and geography, then separate evidence from estimates; validate market assumptions with current customer or competitor research."
-    }
-  },
-  {
     "id": 346,
     "title": "Founder Eisenhower Matrix Weekly Priority Planner",
     "category": "Business",
@@ -4937,66 +4523,6 @@
       "example_input": "Act as an Executive Productivity Coach. Categorize my messy founder task list below into the Eisenhower Matrix (Do First, Schedule, Delegate/Automate, Eliminate) based strictly on impact on product quality, traffic growth, and revenue generation:\n\nReview customer feedback; update the onboarding email; test the signup flow",
       "expected_output": "Expect a practical business document, workflow, or decision aid for founder eisenhower matrix weekly priority planner. It should match this brief: organize chaotic solo-founder to-do lists into high-impact revenue generators vs trivial busywork and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
       "pro_tips": "For Founder Eisenhower Matrix Weekly Priority Planner, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
-    }
-  },
-  {
-    "id": 347,
-    "title": "Standard Operating Procedure (SOP) Systemizer",
-    "category": "Business",
-    "desc": "Turn messy team operations into crystal-clear, repeatable step-by-step SOP documents.",
-    "prompt": "Act as a Chief Operating Officer. Convert these rough workflow notes into a standardized SOP document. Include Objective, Prerequisites, Step-by-Step Execution Checklist, Quality Assurance guidelines, and Troubleshooting fixes:\n\n[Paste Notes]",
-    "tags": [
-      "SOP",
-      "Operations",
-      "Business",
-      "Productivity"
-    ],
-    "guide": {
-      "when_to_use": "Use Standard Operating Procedure (SOP) Systemizer when you need a deliverable for this brief: Turn messy team operations into crystal-clear, repeatable step-by-step SOP documents. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Paste Notes) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a Chief Operating Officer. Convert these rough workflow notes into a standardized SOP document. Include Objective, Prerequisites, Step-by-Step Execution Checklist, Quality Assurance guidelines, and Troubleshooting fixes:\n\nCustomers report confusion during onboarding; support receives about 20 setup questions each week.",
-      "expected_output": "Expect a structured policy, handbook, procedure, or scope document for standard operating procedure (sop) systemizer. It should match this brief: turn messy team operations into crystal-clear, repeatable step-by-step SOP documents and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Standard Operating Procedure (SOP) Systemizer, assign an owner and deadline to every action; include dependencies, approval points, and a fallback for steps that fail."
-    }
-  },
-  {
-    "id": 348,
-    "title": "B2B SaaS Churn Reduction & Exit Survey Flow",
-    "category": "Business",
-    "desc": "Design cancellation survey funnels and dynamic save offers that retain departing subscribers.",
-    "prompt": "Act as a SaaS Retention Specialist. Design a 3-step cancellation flow for '[Product]'. Include 5 exit survey reasons, tailored discount/pause offers for each reason, and an automated win-back email sequence sent 30 days later.",
-    "tags": [
-      "Churn",
-      "Retention",
-      "SaaS",
-      "Business"
-    ],
-    "guide": {
-      "when_to_use": "Use B2B SaaS Churn Reduction & Exit Survey Flow when you need a deliverable for this brief: Design cancellation survey funnels and dynamic save offers that retain departing subscribers. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Product) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a SaaS Retention Specialist. Design a 3-step cancellation flow for 'an appointment-booking platform for independent clinics'. Include 5 exit survey reasons, tailored discount/pause offers for each reason, and an automated win-back email sequence sent 30 days later.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for b2b saas churn reduction & exit survey flow. It should match this brief: design cancellation survey funnels and dynamic save offers that retain departing subscribers and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For B2B SaaS Churn Reduction & Exit Survey Flow, state the decision to be made, constraints, and people affected; compare options using consistent criteria and identify what evidence is still missing."
-    }
-  },
-  {
-    "id": 349,
-    "title": "Enterprise MEDDIC Sales Qualification Battlecard",
-    "category": "Business",
-    "desc": "Audit complex enterprise deals against the MEDDIC framework to eliminate blind spots and close faster.",
-    "prompt": "Act as a VP of Enterprise Sales. Audit my open deal notes below using the MEDDIC framework (Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion). Score deal health out of 10 and give 3 precise questions to uncover hidden risks:\n\n[Paste Notes]",
-    "tags": [
-      "Sales",
-      "MEDDIC",
-      "B2B",
-      "Business"
-    ],
-    "guide": {
-      "when_to_use": "Use Enterprise MEDDIC Sales Qualification Battlecard when you need a deliverable for this brief: Audit complex enterprise deals against the MEDDIC framework to eliminate blind spots and close faster. It is especially useful when you can provide the real context, constraints, source material, and a clear definition of a successful result.",
-      "how_to_customize": "Replace the prompt fields (Paste Notes) with details from your actual task. Add the organization context, stakeholders, current figures, decision to make, budget, timeline, and operational constraints. Remove irrelevant fields and never invent facts, credentials, metrics, or results.",
-      "example_input": "Act as a VP of Enterprise Sales. Audit my open deal notes below using the MEDDIC framework (Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion). Score deal health out of 10 and give 3 precise questions to uncover hidden risks:\n\nCustomers report confusion during onboarding; support receives about 20 setup questions each week.",
-      "expected_output": "Expect a practical business document, workflow, or decision aid for enterprise meddic sales qualification battlecard. It should match this brief: audit complex enterprise deals against the MEDDIC framework to eliminate blind spots and close faster and follow the requested format, audience, and constraints. Check factual claims, calculations, names, and any assumptions before using or sharing the result.",
-      "pro_tips": "For Enterprise MEDDIC Sales Qualification Battlecard, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
     }
   },
   {
