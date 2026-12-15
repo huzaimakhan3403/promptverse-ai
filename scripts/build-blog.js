@@ -129,7 +129,7 @@ function article(p, posts) {
     '<main class="max-w-6xl mx-auto px-5 py-12"><div class="max-w-4xl mx-auto"><a href="/#blog" class="text-indigo-300 text-sm">← All articles</a><div class="mt-8 mb-6"><span class="text-indigo-300 text-sm font-semibold">' + esc(p.category || 'AI Guides') + '</span><h1 class="text-3xl md:text-5xl font-extrabold leading-tight mt-3 mb-5">' + esc(p.title) + '</h1><p class="text-sm text-slate-500">' + esc(dateLabel) + ' · <a href="/about.html">Muhammad Huzaima</a></p></div>' +
     '<img src="' + esc(image) + '" alt="' + esc(p.image_alt || p.title) + '" class="w-full aspect-[16/8] object-cover rounded-3xl border border-slate-800 mb-8" width="1200" height="675" decoding="async" onerror="this.onerror=null;this.src=\'' + FALLBACK_IMAGE + '\'">' +
     '<div class="grid md:grid-cols-[230px_1fr] gap-10">' + toc + '<article class="prose min-w-0">' + rendered + relatedMarkup + '<div class="border-t border-slate-800 mt-10 pt-7"><h2 class="font-bold text-xl mb-4">Explore PromptVerse AI</h2><div class="flex flex-wrap gap-3"><a href="/#prompts" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">AI Prompts</a><a href="/#ai-tools" class="px-4 py-2 rounded-xl bg-slate-800 text-sm">Free Web Tools</a><a href="/#blog" class="px-4 py-2 rounded-xl bg-indigo-600 text-sm">More AI Guides</a></div></div></article></div></div></main>' +
-    '<footer class="border-t border-slate-800"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row flex-wrap items-center justify-between gap-4 text-sm text-slate-400"><a href="/" class="text-indigo-300 font-semibold">PromptVerse AI</a><nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-5 gap-y-3"><a href="/about.html" class="hover:text-white">About Us</a><a href="/editorial-policy.html" class="hover:text-white">Editorial Policy</a><a href="/privacy-policy.html" class="hover:text-white">Privacy Policy</a><a href="/terms-and-disclaimer.html" class="hover:text-white">Terms &amp; Disclaimer</a><a href="/#contact" class="hover:text-white">Contact</a></nav><span>Free AI prompts, tools and practical guides.</span></div></footer></body></html>';
+    '<footer class="border-t border-slate-800"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-col sm:flex-row flex-wrap items-center justify-between gap-4 text-sm text-slate-400"><a href="/" class="text-indigo-300 font-semibold">PromptVerse AI</a><nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-5 gap-y-3"><a href="/about.html" class="hover:text-white">About Us</a><a href="/editorial-policy.html" class="hover:text-white">Editorial Policy</a><a href="/privacy-policy.html" class="hover:text-white">Privacy Policy</a><a href="/terms-and-disclaimer.html" class="hover:text-white">Terms &amp; Disclaimer</a><a href="/contact.html" class="hover:text-white">Contact</a></nav><span>Free AI prompts, tools and practical guides.</span></div></footer></body></html>';
 }
 function archivePage(posts) {
   const cardsMarkup = posts.map(p => {
@@ -158,7 +158,7 @@ function archivePage(posts) {
     '<header class="border-b border-slate-800"><div class="max-w-6xl mx-auto px-5 py-5 flex justify-between items-center"><a href="/" class="font-bold text-xl"><span class="text-indigo-400">Prompt</span>Verse AI</a><nav class="flex gap-5 text-sm text-slate-300"><a href="/#prompts">Prompts</a><a href="/#ai-tools">Tools</a><a href="/#blog" class="text-indigo-300">Home</a></nav></div></header>' +
     '<main class="max-w-6xl mx-auto px-5 py-12"><div class="max-w-3xl mb-10"><p class="text-xs font-semibold uppercase tracking-widest text-indigo-300">PromptVerse Library</p><h1 class="text-4xl md:text-5xl font-extrabold mt-3 mb-4">AI Guides & Tutorials</h1><p class="text-slate-300 leading-8">Practical, carefully structured guides for writing prompts, evaluating AI tools, creating content and checking AI-assisted work. Each article includes examples, limitations and links for further reading.</p><p class="text-sm text-slate-500 mt-4">' + posts.length + ' published guides</p></div>' +
     '<section aria-label="All PromptVerse articles" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">' + cardsMarkup + '</section></main>' +
-    '<footer class="border-t border-slate-800"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-400"><a href="/" class="text-indigo-300 font-semibold">PromptVerse AI</a><nav aria-label="Footer" class="flex flex-wrap gap-5"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/#contact">Contact</a></nav></div></footer></body></html>';
+    '<footer class="border-t border-slate-800"><div class="max-w-6xl mx-auto px-5 py-8 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-400"><a href="/" class="text-indigo-300 font-semibold">PromptVerse AI</a><nav aria-label="Footer" class="flex flex-wrap gap-5"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></div></footer></body></html>';
 }
 
 function main() {
@@ -173,7 +173,7 @@ function main() {
   // Vercel serves files from the configured output directory itself.
   // Copy the contents of /public to that root so URLs such as /uploads/image.avif
   // resolve correctly instead of being nested under /public/uploads/.
-  const requiredPublicFiles = ['about.html','privacy-policy.html','terms-and-disclaimer.html','editorial-policy.html','robots.txt','sitemap.xml','ads.txt'];
+  const requiredPublicFiles = ['about.html','privacy-policy.html','terms-and-disclaimer.html','editorial-policy.html','contact.html','robots.txt','sitemap.xml','ads.txt'];
   for (const file of requiredPublicFiles) {
     if (!fs.existsSync(path.join(OUT, file))) throw new Error('Required public file was not copied to dist: ' + file);
   }
@@ -254,10 +254,11 @@ function main() {
     BASE + '/about.html',
     BASE + '/privacy-policy.html',
     BASE + '/terms-and-disclaimer.html',
-    BASE + '/editorial-policy.html'
+    BASE + '/editorial-policy.html',
+    BASE + '/contact.html'
   ];
-  if (sitemapUrls.length !== 15 || new Set(sitemapUrls).size !== sitemapUrls.length) {
-    throw new Error('Sitemap must contain exactly 15 unique public URLs; found ' + sitemapUrls.length + '.');
+  if (sitemapUrls.length !== 16 || new Set(sitemapUrls).size !== sitemapUrls.length) {
+    throw new Error('Sitemap must contain exactly 16 unique public URLs; found ' + sitemapUrls.length + '.');
   }
   const missingUrls = expectedUrls.filter(url => !sitemapUrls.includes(url));
   const unexpectedUrls = sitemapUrls.filter(url => !expectedUrls.includes(url));
