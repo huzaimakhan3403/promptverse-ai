@@ -50,7 +50,7 @@ function page(c) {
     '<h2>' + list.length + ' ' + esc(c.category.toLowerCase()) + ' prompts</h2><div class="g">' + cards + '</div>' +
     '<h2>Frequently asked questions</h2>' + c.faqs.map(f => '<h3>' + esc(f.q) + '</h3><p>' + esc(f.a) + '</p>').join('') +
     '<h2>Keep exploring</h2><nav>' + categoryLinks(c.related) + '<a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a></nav></main>' +
-    '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a></nav></footer>' +
+    '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
     '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
 }
 
