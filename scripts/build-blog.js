@@ -207,9 +207,10 @@ function main() {
         if (depth === 0) closeStart = match.index;
       }
       if (closeStart !== -1) {
-        html = html.slice(0, contentStart) + cards(posts) + html.slice(closeStart);
-        const gridCloseEnd = closeStart + 6;
-        html = html.slice(0, gridCloseEnd) +
+        const cardsHtml = cards(posts);
+        html = html.slice(0, contentStart) + cardsHtml + html.slice(closeStart);
+        const gridCloseEnd = contentStart + cardsHtml.length + '</div>'.length;
+        if (!html.includes('Browse all articles')) html = html.slice(0, gridCloseEnd) +
           '\n<div class="mt-8 text-center"><a href="/blog/" class="inline-flex items-center gap-2 rounded-xl border border-indigo-500/40 px-5 py-3 text-sm font-semibold text-indigo-300 hover:bg-indigo-500/10">Browse all articles <span aria-hidden="true">→</span></a></div>\n' +
           html.slice(gridCloseEnd);
       }
