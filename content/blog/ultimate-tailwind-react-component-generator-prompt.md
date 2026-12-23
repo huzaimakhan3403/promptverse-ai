@@ -2,7 +2,7 @@
 title: Ultimate Tailwind & React Component Generator Prompt
 slug: ultimate-tailwind-react-component-generator-prompt
 date: 2026-11-12
-date_modified: "2026-12-07"
+date_modified: "2026-12-23"
 category: Prompt Engineering
 description: A practical master prompt and workflow for planning, generating and reviewing responsive React components with Tailwind CSS.
 featured_image: /uploads/f5376034-3711-46b5-bc1a-c056e29a39b0.webp
@@ -11,8 +11,9 @@ draft: false
 seo_title: Ultimate Tailwind & React Component Generator Prompt (2026)
 seo_description: Use this React and Tailwind CSS component prompt with clear requirements, responsive design guidance, accessibility checks and a practical review workflow.
 ---
-
 # Ultimate Tailwind & React Component Generator Prompt
+
+After generating a component, use a structured review process; our guide to [testing and improving AI prompts](/blog/how-to-test-and-improve-ai-prompts.html) explains how to evaluate outputs against clear requirements.
 
 React and Tailwind CSS can be used together to build reusable interface components, but a short request such as “make a modern navbar” leaves many decisions unanswered. The result may have the wrong layout, missing mobile behavior, inaccessible controls or imports that do not match your project.
 
@@ -194,3 +195,4 @@ Check the documentation for the versions installed in your project before using 
 - [Browse the PromptVerse AI prompt library](/#prompts)
 - [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
 - [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
+
