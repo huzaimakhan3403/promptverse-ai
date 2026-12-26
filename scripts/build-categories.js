@@ -54,7 +54,45 @@ function page(c) {
     '<main class="w"><h1>' + esc(c.h1) + '</h1><p>' + esc(c.intro) + '</p>' +
     '<h2>' + list.length + ' ' + esc(c.category.toLowerCase()) + ' prompts</h2><details><summary>Jump to a prompt</summary><nav>' + list.map(p => '<a href="#prompt-' + esc(p.id) + '">' + esc(p.title) + '</a>').join('') + '</nav></details><div class="g">' + cards + '</div>' +
     '<h2>Frequently asked questions</h2>' + c.faqs.map(f => '<h3>' + esc(f.q) + '</h3><p>' + esc(f.a) + '</p>').join('') +
-    '<h2>Keep exploring</h2><nav>' + categoryLinks(categories.map(x => x.slug).filter(s => s !== c.slug)) + '<a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a></nav></main>' +
+    '<h2>Keep exploring</h2><nav>' + categoryLinks(categories.map(x => x.slug).filter(s => s !== c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a></nav></main>' +
+    '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
+    '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
+}
+
+// Collection page for AI video prompts. The full usage guides stay on the category pages (linked), so text is not repeated.
+const VIDEO_IDS = [352, 351, 177, 353, 359, 360, 355, 356, 357, 354, 358];
+
+function videoPage() {
+  const url = BASE + '/prompts/video';
+  const title = 'AI Video Prompts for Veo, Kling and Runway | PromptVerse';
+  const description = 'Copy AI video prompts for text-to-video, image-to-video, product, food, travel and explainer clips, with a simple method for writing and checking your own.';
+  const list = VIDEO_IDS.map(id => {
+    const p = prompts.find(x => x.id === id);
+    if (!p) throw new Error('Missing video prompt ' + id);
+    return p;
+  });
+  const slugOf = p => categories.find(c => c.category === p.category).slug;
+  const schema = {'@context':'https://schema.org','@graph':[
+    {'@type':'CollectionPage', name:'AI video prompts', description, url},
+    {'@type':'BreadcrumbList', itemListElement:[
+      {'@type':'ListItem', position:1, name:'Home', item:BASE + '/'},
+      {'@type':'ListItem', position:2, name:'AI video prompts', item:url}]}]};
+  const cards = list.map(p => '<article id="prompt-' + p.id + '"><h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p><pre>' + esc(p.prompt) + '</pre><button type="button">Copy prompt</button><p><a href="/prompts/' + slugOf(p) + '#prompt-' + p.id + '">How to use: ' + esc(p.title) + '</a></p></article>').join('\n');
+  const faqs = [
+    ['Which tool should I use?', 'These prompts are written as plain instructions, so you can adapt them to tools such as Google Veo (in Google Flow), Kling or Runway. Features, clip lengths and free limits differ and change often, so check the tool before you generate.'],
+    ['Can ChatGPT make the video?', 'Use ChatGPT to improve the wording of a prompt, then generate the clip in a video tool.'],
+    ['Do I need to label AI video?', 'Many platforms, including Facebook and YouTube, ask you to label realistic AI-generated content. Read the current rule of the platform before posting.']];
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' + TRACKING +
+    '<title>' + esc(title) + '</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
+    '<meta name="twitter:card" content="summary"><meta name="twitter:title" content="' + esc(title) + '"><meta name="twitter:description" content="' + esc(description) + '"><meta property="og:type" content="website"><meta property="og:site_name" content="PromptVerse AI"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + BASE + '/images/blog-system-prompts.svg">' +
+    '<script type="application/ld+json">' + json(schema) + '</script><style>' + CSS + '</style></head><body>' +
+    '<header><nav class="w"><a href="/"><strong>PromptVerse AI</strong></a><a href="/#prompts">All prompts</a><a href="/#ai-tools">Tools</a><a href="/blog/">AI guides</a></nav></header>' +
+    '<main class="w"><h1>AI video prompts</h1><p>A video model has to decide everything you leave out. These prompts help you describe a short clip clearly, whether you start from text or from your own picture.</p>' +
+    '<h2>How to write a video prompt</h2><ol><li><strong>Subject:</strong> who or what is in the shot.</li><li><strong>Action:</strong> one clear movement that fits in a few seconds.</li><li><strong>Camera:</strong> close-up or wide, still, slow push-in or orbit.</li><li><strong>Look:</strong> style, lighting and time of day.</li><li><strong>Sound:</strong> ambient noise, effects or music, if the tool supports audio.</li><li><strong>Format:</strong> 9:16 for Reels and Shorts, 16:9 for landscape video.</li></ol>' +
+    '<h2>Check the result before posting</h2><ul><li>Look closely at hands, faces and objects that move.</li><li>Read any text or numbers that appear in the video.</li><li>Use photos of real people only with their permission.</li><li>Do not present a generated scene as a real event.</li></ul>' +
+    '<h2>' + list.length + ' video prompts</h2><div class="g">' + cards + '</div>' +
+    '<h2>Frequently asked questions</h2>' + faqs.map(f => '<h3>' + esc(f[0]) + '</h3><p>' + esc(f[1]) + '</p>').join('') +
+    '<h2>Keep exploring</h2><nav>' + categoryLinks(categories.map(x => x.slug)) + '<a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a></nav></main>' +
     '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
     '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
 }
@@ -65,16 +103,19 @@ for (const c of categories) {
   fs.writeFileSync(path.join(dir, 'index.html'), page(c));
 }
 
+fs.mkdirSync(path.join(OUT, 'prompts', 'video'), {recursive:true});
+fs.writeFileSync(path.join(OUT, 'prompts', 'video', 'index.html'), videoPage());
+
 // Link the new pages from the homepage so visitors and crawlers can reach them.
 const indexPath = path.join(OUT, 'index.html');
 const marker = '<div id="prompts-grid"';
 const home = fs.readFileSync(indexPath, 'utf8');
 if (!home.includes(marker)) throw new Error('Homepage prompt grid not found');
-const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '</nav>\n';
+const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '<a href="/prompts/video">AI video prompts</a></nav>\n';
 fs.writeFileSync(indexPath, home.replace(marker, () => links + marker));
 
 const sitemapPath = path.join(OUT, 'sitemap.xml');
-const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('');
+const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n';
 fs.writeFileSync(sitemapPath, fs.readFileSync(sitemapPath, 'utf8').replace('</urlset>', () => entries + '</urlset>'));
 
 console.log('Category pages built:', categories.map(c => c.slug + ' (' + prompts.filter(p => p.category === c.category).length + ')').join(', '));
