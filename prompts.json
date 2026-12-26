@@ -4815,5 +4815,125 @@
       "expected_output": "A landscape-video prompt with a clear camera path, environmental motion and lighting direction. Geographic accuracy depends on the references and the selected model.",
       "pro_tips": "For a real destination, supply current reference imagery and verify landmarks. Avoid combining a drone orbit, fast zoom and multiple scene transitions in one short clip."
     }
+  },
+{
+  "id": 361,
+  "title": "Excel Formula Builder",
+  "category": "Business",
+  "desc": "Turn a plain description of your sheet into one Excel formula with a step-by-step explanation.",
+  "tags": [
+    "Excel",
+    "Formula",
+    "Data Entry",
+    "Spreadsheet"
+  ],
+  "prompt": "Act as an Excel tutor. My sheet has these columns: [Column letters and headings]. The data starts in row [Row number]. I want to [Goal]. My Excel version is [Version]. Give me one formula, tell me which cell to enter it in, explain each part in simple words and show the result for two sample rows. If something is unclear, ask me before answering.",
+  "guide": {
+    "when_to_use": "You know the result you want in a sheet but not which function produces it.",
+    "how_to_customize": "Name every column the formula needs with its letter, say where the data starts and state your Excel version.",
+    "example_input": "Columns: A Name, B City, C Amount. Data starts in row 2. I want the total amount for Lahore. Excel version: 2019.",
+    "expected_output": "A SUMIF formula such as =SUMIF(B:B,\"Lahore\",C:C), with each argument explained.",
+    "pro_tips": "Check the answer against a few rows you have added up by hand before using it on the full sheet."
   }
+},
+{
+  "id": 362,
+  "title": "Messy Data Cleaning Plan",
+  "category": "Business",
+  "desc": "Plan safe, repeatable steps to clean names, phone numbers, dates and spacing in a spreadsheet.",
+  "tags": [
+    "Excel",
+    "Data Cleaning",
+    "Data Entry",
+    "Google Sheets"
+  ],
+  "prompt": "Act as a data cleaning assistant. I use [Excel / Google Sheets]. Here are made-up sample rows that show the problems in my data: [Sample rows]. The correct format should be: [Rules]. Give me numbered cleaning steps and the formulas for helper columns. Keep the original columns unchanged, and list the cases that need a manual check.",
+  "guide": {
+    "when_to_use": "Imported or hand-typed data has mixed formats, extra spaces or inconsistent capital letters.",
+    "how_to_customize": "Paste a few invented rows with the same kinds of mistakes and write the format you want for each column.",
+    "example_input": "Excel. Sample names: \"  ali khan \", \"SARA AHMED\". Names should be in proper case with single spaces.",
+    "expected_output": "Helper-column steps, for example =PROPER(TRIM(A2)), plus a list of values to check by eye.",
+    "pro_tips": "PROPER can change names such as McDonald incorrectly, and TRIM does not remove non-breaking spaces copied from web pages."
+  }
+},
+{
+  "id": 363,
+  "title": "Duplicate Entry Checker",
+  "category": "Business",
+  "desc": "Find repeated records and decide which copy to keep without losing information.",
+  "tags": [
+    "Excel",
+    "Duplicates",
+    "Data Entry",
+    "Quality Check"
+  ],
+  "prompt": "Act as a spreadsheet assistant. I use [Excel / Google Sheets]. My columns are [Columns]. Two rows count as duplicates when these fields match: [Matching fields]. Give me a formula that flags duplicates, explain how to review them, and tell me how to remove them safely. Do not suggest deleting anything before I have a backup.",
+  "guide": {
+    "when_to_use": "A contact list, order sheet or registration list may contain the same record twice.",
+    "how_to_customize": "Decide which fields identify one record, such as a phone number or an order ID, instead of relying on names alone.",
+    "example_input": "Excel. Columns: A Name, B Phone, C City. Rows are duplicates when the phone number matches.",
+    "expected_output": "A flag such as =IF(COUNTIF(B:B,B2)>1,\"Check\",\"\") with review and backup steps.",
+    "pro_tips": "Standardise phone numbers first. The same number written with and without a leading zero will not match."
+  }
+},
+{
+  "id": 364,
+  "title": "Lookup Between Two Sheets",
+  "category": "Business",
+  "desc": "Bring matching details from one sheet into another with XLOOKUP or INDEX and MATCH.",
+  "tags": [
+    "Excel",
+    "XLOOKUP",
+    "INDEX MATCH",
+    "Spreadsheet"
+  ],
+  "prompt": "Act as an Excel expert. Sheet [Sheet 1 name] has [Columns]. Sheet [Sheet 2 name] has [Columns]. Match them using [Key column] and bring [Fields] into Sheet 1. My Excel version is [Version]. Give the formula for the first data row, explain how to copy it down, and say what it shows when there is no match.",
+  "guide": {
+    "when_to_use": "Information about the same items is split between two tabs.",
+    "how_to_customize": "Give exact sheet names, the column that exists in both and the text you want when nothing is found.",
+    "example_input": "Orders has A Product Code. Prices has A Product Code, B Price. Bring Price into Orders. Excel version: Microsoft 365.",
+    "expected_output": "For example =XLOOKUP(A2,Prices!A:A,Prices!B:B,\"Not found\"), with an explanation.",
+    "pro_tips": "XLOOKUP is not available in Excel 2019 or earlier, so state your version and ask for INDEX and MATCH if needed."
+  }
+},
+{
+  "id": 365,
+  "title": "Data Entry Accuracy Checklist",
+  "category": "Business",
+  "desc": "Create a checking routine for a data entry task before you submit it.",
+  "tags": [
+    "Data Entry",
+    "Quality Check",
+    "Checklist",
+    "Freelancing"
+  ],
+  "prompt": "Act as a data entry quality reviewer. My task is to enter [Type of records] from [Source] into [Destination]. The required fields are [Fields] and the client rules are [Rules]. Create a short checklist for before, during and after entry, suggest data validation for each field, and describe how to spot-check a sample. Do not promise an error-free result.",
+  "guide": {
+    "when_to_use": "You are starting a new entry job and want a consistent way to check your own work.",
+    "how_to_customize": "List the real fields and client rules. Leave out any confidential records themselves.",
+    "example_input": "Task: enter 200 invented shop records from scanned forms into Google Sheets. Fields: shop name, phone, city.",
+    "expected_output": "A three-stage checklist, validation ideas such as a city drop-down list and a sampling method.",
+    "pro_tips": "Compare a sample with the original source, not with your own typed copy."
+  }
+},
+{
+  "id": 366,
+  "title": "Monthly Data Summary Report",
+  "category": "Business",
+  "desc": "Turn spreadsheet totals into a short report without inventing reasons behind the numbers.",
+  "tags": [
+    "Excel",
+    "Report",
+    "Data Summary",
+    "Business"
+  ],
+  "prompt": "Act as a reporting assistant. Summarise the figures below for [Audience]. Figures: [Paste totals by category and period]. Write five short bullet points covering the main totals, the biggest changes and anything that looks unusual. Calculate percentage change only when both periods are given. Do not guess why a number changed; list it as a question instead.",
+  "guide": {
+    "when_to_use": "You have totals in a sheet and need to explain them to a manager or client.",
+    "how_to_customize": "Paste summarised figures with clear labels and periods, after removing personal details.",
+    "example_input": "Audience: shop owner. Orders: October 120, November 150. Returns: October 6, November 12.",
+    "expected_output": "A five-point summary with calculated changes and a question about why returns rose.",
+    "pro_tips": "Recalculate the percentages yourself. AI tools can make arithmetic mistakes."
+  }
+}
 ]
