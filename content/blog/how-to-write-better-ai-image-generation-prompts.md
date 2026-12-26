@@ -2,7 +2,7 @@
 title: "How to Write Better AI Image Generation Prompts"
 slug: "how-to-write-better-ai-image-generation-prompts"
 date: "2026-11-11"
-date_modified: "2026-12-07"
+date_modified: "2026-12-23"
 category: "Image Generation"
 description: "A practical guide to subjects, composition, lighting, style and iteration for stronger AI images."
 featured_image: "/images/ai-image-prompt-guide.svg"
@@ -11,8 +11,9 @@ draft: false
 seo_title: "How to Write Better AI Image Generation Prompts | PromptVerse AI"
 seo_description: "Learn a repeatable method for writing AI image prompts with examples for portraits, products and landscapes, plus composition and lighting tips."
 ---
-
 # How to Write Better AI Image Generation Prompts
+
+The same test-and-refine approach is useful beyond images; see our guide to [testing and improving AI prompts](/blog/how-to-test-and-improve-ai-prompts.html).
 
 A useful AI image prompt does more than list attractive keywords. It gives an image generator a clear visual brief: what the main subject is, what it is doing, where the scene takes place, how the image should be framed and what visual treatment to use.
 
@@ -169,3 +170,4 @@ Prompt syntax and available controls differ between image-generation tools and m
 - [Browse the PromptVerse AI prompt library](/#prompts)
 - [How to Test and Improve an AI Prompt](/blog/how-to-test-and-improve-ai-prompts.html)
 - [How to Craft Effective ChatGPT System Prompts](/blog/how-to-craft-perfect-chatgpt-system-prompts.html)
+
