@@ -98,6 +98,31 @@ function videoPage() {
     '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
 }
 
+// Seasonal page: New Year 2027 photo and greeting prompts.
+function newYearPage() {
+  const url = BASE + '/prompts/new-year-2027';
+  const title = 'New Year 2027 AI Photo Prompts for ChatGPT & Gemini';
+  const description = 'Copy New Year 2027 AI prompts for portraits, family photos, WhatsApp status, party posters, videos and wishes. Tips to keep faces and the year correct.';
+  const list = JSON.parse(read('content/new-year-2027.json'));
+  const schema = {'@context':'https://schema.org','@graph':[
+    {'@type':'CollectionPage', name:'New Year 2027 AI prompts', description, url},
+    {'@type':'BreadcrumbList', itemListElement:[
+      {'@type':'ListItem', position:1, name:'Home', item:BASE + '/'},
+      {'@type':'ListItem', position:2, name:'New Year 2027 prompts', item:url}]}]};
+  const cards = list.map((p,i) => '<article id="ny-' + (i+1) + '"><h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p><pre>' + esc(p.prompt) + '</pre><button type="button">Copy prompt</button></article>').join('\n');
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' + TRACKING +
+    '<title>' + esc(title) + '</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
+    '<meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:site_name" content="PromptVerse AI"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + BASE + '/images/og-share.png">' +
+    '<script type="application/ld+json">' + json(schema) + '</script><style>' + CSS + '</style></head><body>' +
+    '<header><nav class="w"><a class="brand" href="/">Prompt<span style="color:#818cf8">Verse</span> AI</a><a href="/#prompts">All prompts</a><a href="/#ai-tools">Tools</a><a href="/blog/">AI guides</a></nav></header>' +
+    '<main class="w"><h1>New Year 2027 AI photo prompts</h1><p class="intro">Use these prompts in an AI image tool such as ChatGPT or Gemini to make New Year portraits, greetings and posters. Replace the words in [brackets] with your own details.</p>' +
+    '<h2>Before you post</h2><ul><li>Upload a clear, front-facing photo and compare the faces in the result with the original.</li><li>Check that the year reads 2027 and every word is spelled correctly. If not, ask the tool to fix only the text.</li><li>Use photos of other people only with their permission.</li></ul>' +
+    '<h2>' + list.length + ' prompts</h2><div class="g">' + cards + '</div>' +
+    '<h2>Keep exploring</h2><nav>' + categoryLinks(categories.map(x => x.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/blog/how-to-write-better-ai-image-generation-prompts.html">Image prompt guide</a></nav></main>' +
+    '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
+    '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
+}
+
 for (const c of categories) {
   const dir = path.join(OUT, 'prompts', c.slug);
   fs.mkdirSync(dir, {recursive:true});
@@ -107,16 +132,28 @@ for (const c of categories) {
 fs.mkdirSync(path.join(OUT, 'prompts', 'video'), {recursive:true});
 fs.writeFileSync(path.join(OUT, 'prompts', 'video', 'index.html'), videoPage());
 
+fs.mkdirSync(path.join(OUT, 'prompts', 'new-year-2027'), {recursive:true});
+fs.writeFileSync(path.join(OUT, 'prompts', 'new-year-2027', 'index.html'), newYearPage());
+
 // Link the new pages from the homepage so visitors and crawlers can reach them.
 const indexPath = path.join(OUT, 'index.html');
 const marker = '<div id="prompts-grid"';
 const home = fs.readFileSync(indexPath, 'utf8');
 if (!home.includes(marker)) throw new Error('Homepage prompt grid not found');
-const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '<a href="/prompts/video">AI video prompts</a></nav>\n';
+const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/prompts/new-year-2027">New Year 2027 prompts</a></nav>\n';
 fs.writeFileSync(indexPath, home.replace(marker, () => links + marker));
 
 const sitemapPath = path.join(OUT, 'sitemap.xml');
-const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n';
+const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n' +
+  '  <url><loc>' + BASE + '/prompts/new-year-2027</loc><lastmod>2026-12-27</lastmod></url>\n';
 fs.writeFileSync(sitemapPath, fs.readFileSync(sitemapPath, 'utf8').replace('</urlset>', () => entries + '</urlset>'));
+
+// Favicon on every generated page (search results show it next to the site name).
+for (const name of fs.readdirSync(OUT, {recursive:true})) {
+  const file = path.join(OUT, name);
+  if (!name.endsWith('.html') || !fs.statSync(file).isFile()) continue;
+  const html = fs.readFileSync(file, 'utf8');
+  if (!/rel="(shortcut )?icon"/.test(html)) fs.writeFileSync(file, html.replace('</head>', () => '<link rel="icon" href="/images/favicon.svg" type="image/svg+xml"></head>'));
+}
 
 console.log('Category pages built:', categories.map(c => c.slug + ' (' + prompts.filter(p => p.category === c.category).length + ')').join(', '));
