@@ -8,7 +8,7 @@ description: A practical master prompt and workflow for planning, generating and
 featured_image: /uploads/f5376034-3711-46b5-bc1a-c056e29a39b0.webp
 image_alt: "Responsive React and Tailwind component planning guide with accessibility and code review checks"
 draft: false
-seo_title: Ultimate Tailwind & React Component Generator Prompt (2026)
+seo_title: Ultimate Tailwind & React Component Generator Prompt
 seo_description: Use this React and Tailwind CSS component prompt with clear requirements, responsive design guidance, accessibility checks and a practical review workflow.
 ---
 # Ultimate Tailwind & React Component Generator Prompt

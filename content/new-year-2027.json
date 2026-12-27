@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Gold Balloon Studio Portrait",
+    "desc": "A polished solo portrait with 2027 balloons.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Create a studio New Year portrait of the person standing beside large gold number balloons reading \"2027\". Outfit: [OUTFIT]. Deep navy backdrop, soft key light, a little falling confetti that does not cover the face. The only year shown is \"2027\", spelled exactly. No other text, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "Rooftop Fireworks Night",
+    "desc": "A night portrait with fireworks over a city skyline.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Place the person on a rooftop at midnight in [CITY], fireworks in the sky behind, warm string lights in front. Natural colour reflected from the fireworks, realistic night exposure. Do not add text. Vertical 4:5."
+  },
+  {
+    "title": "Family Celebration at Home",
+    "desc": "A warm family picture around a table.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Create a cosy New Year family photo in a living room: everyone from the photo around a table with a cake that says \"2027\". Same number of people as the original, correct hands, warm lamp light. The only year shown is \"2027\", spelled exactly. No other text, logos or watermarks. Landscape 3:2."
+  },
+  {
+    "title": "Sparkler Friends Photo",
+    "desc": "A candid group shot with sparklers.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Show the friends in the photo outdoors holding sparklers, laughing, shot like a candid picture with warm glow and soft background lights. Keep the same number of people and do not merge faces. Do not add text. Landscape 3:2."
+  },
+  {
+    "title": "Sunrise of 2027",
+    "desc": "A calm first-morning picture without a party scene.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Show the person watching the first sunrise of the year from [PLACE], soft golden light, light morning mist, quiet mood. Small elegant text at the top reads \"Hello 2027\". No other text. Vertical 9:16."
+  },
+  {
+    "title": "WhatsApp Status Greeting",
+    "desc": "A vertical greeting with space for your message.",
+    "prompt": "Design a vertical 9:16 New Year greeting. Headline: \"Happy New Year 2027\". Below it: \"[YOUR SHORT MESSAGE]\". Navy and gold, fireworks at the edges, plenty of clear space, large readable lettering. Spell every word exactly as written."
+  },
+  {
+    "title": "Business Greeting Card",
+    "desc": "A clean card for customers and clients.",
+    "prompt": "Design a professional New Year greeting card for [BUSINESS NAME]. Text: \"Happy New Year 2027\" and \"Thank you for your trust\". Brand colour: [COLOUR]. Minimal layout, subtle gold details, no invented logo, offers or contact details. Spell the business name exactly. Landscape 3:2."
+  },
+  {
+    "title": "Countdown Party Poster",
+    "desc": "A poster for a New Year's Eve event.",
+    "prompt": "Design a New Year's Eve party poster. Title: \"Countdown to 2027\". Details, exactly as written: \"[DATE] | [TIME] | [VENUE]\". Festive lights and confetti, clear hierarchy, text large enough to read on a phone. Add no other details. Vertical 4:5."
+  },
+  {
+    "title": "Year Vision Board",
+    "desc": "A collage of your goals for the year.",
+    "prompt": "Create a neat vision-board collage titled \"My 2027\". Sections for: [GOAL 1], [GOAL 2], [GOAL 3], [GOAL 4]. One realistic picture and a short label per section, calm colours, even spacing. Spell every label exactly as written."
+  },
+  {
+    "title": "Product New Year Promo",
+    "desc": "A festive product picture for a shop post.",
+    "prompt": "Use the uploaded product photo. Keep its shape, colour, label and packaging unchanged. Place it on a dark festive table with gold ribbon, soft bokeh and a few confetti pieces, with the text \"New Year 2027\". Do not add prices, discounts or claims. Square 1:1."
+  },
+  {
+    "title": "Midnight Video From Your Photo",
+    "desc": "An image-to-video prompt for Reels and Shorts.",
+    "prompt": "Use the uploaded New Year picture as the first frame. The person smiles naturally while fireworks bloom behind and confetti falls slowly. Gentle camera push-in. Keep face, clothes and any \"2027\" lettering unchanged, with no warping. Sound: distant fireworks and cheering, if supported. Vertical 9:16, short single shot."
+  },
+  {
+    "title": "Personal New Year Wishes",
+    "desc": "Write messages that sound like you.",
+    "prompt": "Write 5 short New Year 2027 wishes in [LANGUAGE] for [PERSON OR GROUP]. Our relationship: [DETAILS]. One memory from 2026: [MEMORY]. Tone: [warm / funny / formal]. Each under 40 words, different from one another, and do not invent events."
+  }
+]
