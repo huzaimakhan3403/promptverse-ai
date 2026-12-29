@@ -2,6 +2,7 @@
 title: "AI Prompts for Web Research, Apollo Data Entry and Marketplace Listings"
 slug: "ai-prompts-for-data-entry-and-marketplace-listings"
 date: "2026-12-29"
+date_modified: "2026-12-29"
 category: "Data Entry"
 featured_image: "/images/blog-data-entry.svg"
 description: "A simple workflow for web research, Apollo lead sheets, clean data entry and Facebook Marketplace product listings, with copy-ready AI prompts and checks."
@@ -64,6 +65,21 @@ Write a Facebook Marketplace listing. PRODUCT: [Name]. CONDITION: [New or used, 
 ```
 
 Use your own photos or photos you are allowed to use, and check Facebook's current commerce policies before listing. When buyers ask questions, answer from what you know about the item.
+
+## Common mistakes in research sheets
+
+The examples below are made up.
+
+- **Long sentences in a Yes or No column.** Write "Yes", "No" or "Not found", and put any explanation in a notes column.
+- **"Not applicable" used for missing data.** Use "Not applicable" only when the question does not apply. If you searched and found nothing, write "Not found".
+- **Cut-off text.** "here is no record" should read "There is no record". Read the first letters of pasted cells.
+- **Stray symbols and blank cells.** A cell with only "/" tells the client nothing. Fill it or mark it "Not found".
+- **Extra spaces.** In a spare column, `=TRIM(C2)` removes leading, trailing and repeated spaces.
+- **Website that does not match the company.** If "Example Lending" links to an unrelated domain, open the page and confirm it before keeping the link.
+
+```
+Review these spreadsheet rows. Company names and links have been replaced with fake ones. Columns: [Columns]. Rows: [Rows]. List cut-off text, stray symbols, blank cells, inconsistent answers and long text that should be a short value. Show a suggested fix for each and do not add new facts.
+```
 
 ## Check before you deliver
 
