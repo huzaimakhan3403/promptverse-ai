@@ -257,8 +257,8 @@ function main() {
     BASE + '/editorial-policy.html',
     BASE + '/contact.html'
   ];
-  if (sitemapUrls.length !== 16 || new Set(sitemapUrls).size !== sitemapUrls.length) {
-    throw new Error('Sitemap must contain exactly 16 unique public URLs; found ' + sitemapUrls.length + '.');
+  if (sitemapUrls.length !== expectedUrls.length || new Set(sitemapUrls).size !== sitemapUrls.length) {
+    throw new Error('Sitemap must contain exactly ' + expectedUrls.length + ' unique public URLs; found ' + sitemapUrls.length + '.');
   }
   const missingUrls = expectedUrls.filter(url => !sitemapUrls.includes(url));
   const unexpectedUrls = sitemapUrls.filter(url => !expectedUrls.includes(url));
