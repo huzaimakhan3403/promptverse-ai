@@ -7,7 +7,7 @@ category: "Data Entry"
 featured_image: "/images/blog-data-entry.svg"
 description: "A simple workflow for web research, Apollo lead sheets, clean data entry and Facebook Marketplace product listings, with copy-ready AI prompts and checks."
 draft: false
-seo_title: "AI Prompts for Data Entry and Apollo Lead Research"
+seo_title: "AI Prompts for Data Entry and Apollo Research"
 seo_description: "Use AI for web research, Apollo lead sheets, data cleaning and Facebook Marketplace listings, with prompts and accuracy checks for each step."
 image_alt: "Spreadsheet rows being researched, checked and turned into a product listing"
 ---
