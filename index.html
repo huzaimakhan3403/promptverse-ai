@@ -156,19 +156,19 @@
                     </span>
                 </a>
 
-                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2">
-                    <a href="#home" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Home</a>
-                    <a href="#categories" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Categories</a>
-                    <a href="#prompts" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Prompts</a>
-                    <a href="#ai-tools" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Web Tools</a>
-                    <a href="#blog" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Blog</a>
-                    <a href="#prompt-guidance" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">AI Guidance</a>
-                    <a href="#faq" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">FAQ</a>
+                <nav class="hidden xl:flex items-center space-x-1">
+                    <a href="#home" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Home</a>
+                    <a href="#categories" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Categories</a>
+                    <a href="#prompts" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Prompts</a>
+                    <a href="#ai-tools" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Web Tools</a>
+                    <a href="#blog" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">Blog</a>
+                    <a href="#prompt-guidance" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">AI Guidance</a>
+                    <a href="#faq" class="whitespace-nowrap px-2.5 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-200/60 dark:hover:bg-slate-800/60 transition-all">FAQ</a>
                 </nav>
 
                 <div class="flex items-center gap-2 sm:gap-3">
                     <!-- Saved Bookmarks Button -->
-                    <button onclick="toggleFavoritesModal()" aria-label="Saved Bookmarks" title="Saved Bookmarks" class="relative flex items-center justify-center w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors shadow-sm">
+                    <button onclick="toggleFavoritesModal()" aria-label="Saved Bookmarks" title="Saved Bookmarks" class="relative hidden sm:flex items-center justify-center w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors shadow-sm">
                         <i class="fa-solid fa-bookmark text-pink-500 text-lg"></i>
                         <span id="bookmark-badge" class="hidden absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 bg-pink-600 text-white text-[10px] font-bold rounded-full flex items-center justify-center shadow">0</span>
                     </button>
@@ -179,21 +179,21 @@
                     </button>
 
                     <!-- Submit Prompt Button -->
-                    <button onclick="openModal('submitPromptModal')" class="hidden lg:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm font-semibold transition-all min-h-[44px]">
+                    <button onclick="openModal('submitPromptModal')" class="hidden lg:inline-flex whitespace-nowrap items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700 text-sm font-semibold transition-all min-h-[44px]">
                         <i class="fa-solid fa-plus text-indigo-500"></i> Submit Prompt
                     </button>
 
-                    <button onclick="openModal('contactModal')" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition-all shadow-md hover:shadow-indigo-500/20 active:scale-95 min-h-[44px]">
+                    <button onclick="openModal('contactModal')" class="hidden sm:inline-flex whitespace-nowrap items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold transition-all shadow-md hover:shadow-indigo-500/20 active:scale-95 min-h-[44px]">
                         <i class="fa-regular fa-paper-plane"></i> Contact Us
                     </button>
-                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Mobile Menu" class="md:hidden flex items-center justify-center w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors shadow-sm">
+                    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Toggle Mobile Menu" class="xl:hidden flex items-center justify-center w-11 h-11 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition-colors shadow-sm">
                         <i id="menu-icon" class="fa-solid fa-bars text-lg"></i>
                     </button>
                 </div>
             </div>
         </div>
 
-        <div id="mobile-menu" class="hidden md:hidden border-b border-slate-200 dark:border-slate-800/80 bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl px-4 pt-3 pb-6 transition-all duration-300 ease-in-out">
+        <div id="mobile-menu" class="hidden xl:hidden max-h-[calc(100vh-4rem)] overflow-y-auto border-b border-slate-200 dark:border-slate-800/80 bg-white/95 dark:bg-slate-950/95 backdrop-blur-xl px-4 pt-3 pb-6 transition-all duration-300 ease-in-out">
             <div class="flex flex-col space-y-1">
                 <a href="#home" onclick="handleMobileLinkClick('#home')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-house w-6 text-indigo-500"></i> Home</a>
                 <a href="#categories" onclick="handleMobileLinkClick('#categories')" class="flex items-center gap-3 px-4 py-3 rounded-xl text-base font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 min-h-[44px]"><i class="fa-solid fa-layer-group w-6 text-indigo-500"></i> Categories</a>
