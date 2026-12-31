@@ -145,7 +145,7 @@ fs.writeFileSync(indexPath, home.replace(marker, () => links + marker));
 
 const sitemapPath = path.join(OUT, 'sitemap.xml');
 const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n' +
-  '  <url><loc>' + BASE + '/prompts/new-year-2027</loc><lastmod>2026-12-27</lastmod></url>\n';
+  '  <url><loc>' + BASE + '/prompts/new-year-2027</loc><lastmod>2026-12-31</lastmod></url>\n';
 fs.writeFileSync(sitemapPath, fs.readFileSync(sitemapPath, 'utf8').replace('</urlset>', () => entries + '</urlset>'));
 
 // Favicon on every generated page (search results show it next to the site name).
