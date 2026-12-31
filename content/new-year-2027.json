@@ -1,5 +1,25 @@
 [
   {
+    "title": "2026 vs 2027: Handshake With Your Future Self",
+    "desc": "Trending: your 2026 self shakes hands with your 2027 self.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep the face, skin tone and hair recognisably the same. Show the same man twice in one photo, shaking hands. On the left, his 2026 self in everyday clothes, looking a little tired. On the right, his 2027 self in [OUTFIT], relaxed and confident. Same age and body shape. Warm studio backdrop, natural hands with five fingers each. Label the two clearly with the numbers \"2026\" and \"2027\", spelled exactly, one behind each. No other text, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "2026 vs 2027: Women's Version",
+    "desc": "A graceful then-and-now handshake, with hijab or dupatta kept.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep the face, skin tone and hair recognisably the same. Show the same woman twice in one photo, shaking hands. On the left, her 2026 self in simple everyday clothes. On the right, her 2027 self in [OUTFIT], smiling and confident. If she wears a hijab or dupatta in the photo, keep it on both. Soft warm backdrop, natural hands. Label the two clearly with the numbers \"2026\" and \"2027\", spelled exactly, one behind each. No other text, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "2026 vs 2027: Kids Version",
+    "desc": "A cheerful high-five for parents to make with their child's photo.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep the face, skin tone and hair recognisably the same. Keep the child at their real age. Show the same child twice in one bright, playful photo, giving a high-five. On the left, the 2026 self in casual clothes. On the right, the 2027 self in [OUTFIT] holding a school book or a ball. Soft daylight, simple background with a few balloons. Label the two clearly with the numbers \"2026\" and \"2027\", spelled exactly, one behind each. No other text, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "2026 vs 2027: Couple Version",
+    "desc": "A couple waves goodbye to 2026 and welcomes 2027.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep both faces, skin tones and hair recognisably the same. Show the couple twice in one wide scene. On the left, their 2026 selves waving goodbye in everyday clothes. On the right, their 2027 selves in [OUTFITS], walking forward and smiling. Golden evening light. Large numbers \"2026\" on the left and \"2027\" on the right, spelled exactly. No other text, logos or watermarks. Vertical 4:5."
+  },
+  {
     "title": "Gold Balloon Studio Portrait",
     "desc": "A polished solo portrait with 2027 balloons.",
     "prompt": "Use the uploaded photo as the only face reference. Keep each person's face, age, skin tone and hair unchanged. Create a studio New Year portrait of the person standing beside large gold number balloons reading \"2027\". Outfit: [OUTFIT]. Deep navy backdrop, soft key light, a little falling confetti that does not cover the face. The only year shown is \"2027\", spelled exactly. No other text, logos or watermarks. Vertical 4:5."
