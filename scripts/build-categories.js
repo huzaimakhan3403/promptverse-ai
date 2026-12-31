@@ -187,3 +187,11 @@ for (const name of fs.readdirSync(OUT, {recursive:true})) {
 }
 
 console.log('Category pages built:', categories.map(c => c.slug + ' (' + prompts.filter(p => p.category === c.category).length + ')').join(', '));
+
+// "Back to top" button on the long prompt pages
+const TOP_BUTTON = '<a href="#" aria-label="Back to top" style="position:fixed;right:16px;bottom:16px;z-index:20;background:#4f46e5;color:#fff;border:1px solid #6366f1;border-radius:999px;padding:10px 16px;font-weight:700;font-size:.85rem">&uarr; Top</a>';
+for (const slug of fs.readdirSync(path.join(OUT, 'prompts'))) {
+  const file = path.join(OUT, 'prompts', slug, 'index.html');
+  if (!fs.existsSync(file)) continue;
+  fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('</body>', () => TOP_BUTTON + '</body>'));
+}
