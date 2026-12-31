@@ -123,6 +123,32 @@ function newYearPage() {
     '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
 }
 
+// Seasonal page: Ramadan 2027 prompts.
+function ramadanPage() {
+  const url = BASE + '/prompts/ramadan-2027';
+  const title = 'Ramadan 2027 AI Prompts: Posters, Status and Iftar Deals';
+  const description = 'Copy Ramadan 2027 AI prompts for Ramadan Mubarak posters, WhatsApp status, family iftar photos, Sehri and Iftar deals and Marketplace sellers.';
+  const list = JSON.parse(read('content/ramadan-2027.json'));
+  const schema = {'@context':'https://schema.org','@graph':[
+    {'@type':'CollectionPage', name:'Ramadan 2027 AI prompts', description, url},
+    {'@type':'BreadcrumbList', itemListElement:[
+      {'@type':'ListItem', position:1, name:'Home', item:BASE + '/'},
+      {'@type':'ListItem', position:2, name:'Ramadan 2027 prompts', item:url}]}]};
+  const cards = list.map((p,i) => '<article id="ramadan-' + (i+1) + '"><h3>' + esc(p.title) + '</h3><p>' + esc(p.desc) + '</p><pre>' + esc(p.prompt) + '</pre><button type="button">Copy prompt</button></article>').join('\n');
+  return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' + TRACKING +
+    '<title>' + esc(title) + '</title><meta name="description" content="' + esc(description) + '"><link rel="canonical" href="' + url + '"><meta name="robots" content="index,follow">' +
+    '<meta name="twitter:card" content="summary_large_image"><meta property="og:type" content="website"><meta property="og:site_name" content="PromptVerse AI"><meta property="og:title" content="' + esc(title) + '"><meta property="og:description" content="' + esc(description) + '"><meta property="og:url" content="' + url + '"><meta property="og:image" content="' + BASE + '/images/og-share.png">' +
+    '<script type="application/ld+json">' + json(schema) + '</script><style>' + CSS + '</style></head><body>' +
+    '<header><nav class="w"><a class="brand" href="/">Prompt<span style="color:#818cf8">Verse</span> AI</a><a href="/#prompts">All prompts</a><a href="/#ai-tools">Tools</a><a href="/blog/">AI guides</a></nav></header>' +
+    '<main class="w"><h1>Ramadan 2027 AI prompts</h1><p class="intro">Use these prompts for Ramadan greetings, status images, family photos, iftar offers and daily planning. Replace the words in [brackets] with your own details.</p>' +
+    '<p>Ramadan 2027 is expected to begin around 8 February in Pakistan. The exact date depends on the moon sighting, so follow the official announcement.</p>' +
+    '<h2>Before you post</h2><ul><li>AI image tools often write Arabic incorrectly. Add any verse or Arabic text yourself from a trusted source.</li><li>Check names, prices, dates and phone numbers letter by letter.</li><li>Use photos of other people only with their permission.</li></ul>' +
+    '<h2>' + list.length + ' prompts</h2><div class="g">' + cards + '</div>' +
+    '<h2>Keep exploring</h2><nav>' + categoryLinks(categories.map(x => x.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/blog/how-to-write-better-ai-image-generation-prompts.html">Image prompt guide</a></nav></main>' +
+    '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
+    '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
+}
+
 for (const c of categories) {
   const dir = path.join(OUT, 'prompts', c.slug);
   fs.mkdirSync(dir, {recursive:true});
@@ -132,6 +158,9 @@ for (const c of categories) {
 fs.mkdirSync(path.join(OUT, 'prompts', 'video'), {recursive:true});
 fs.writeFileSync(path.join(OUT, 'prompts', 'video', 'index.html'), videoPage());
 
+fs.mkdirSync(path.join(OUT, 'prompts', 'ramadan-2027'), {recursive:true});
+fs.writeFileSync(path.join(OUT, 'prompts', 'ramadan-2027', 'index.html'), ramadanPage());
+
 fs.mkdirSync(path.join(OUT, 'prompts', 'new-year-2027'), {recursive:true});
 fs.writeFileSync(path.join(OUT, 'prompts', 'new-year-2027', 'index.html'), newYearPage());
 
@@ -140,11 +169,12 @@ const indexPath = path.join(OUT, 'index.html');
 const marker = '<div id="prompts-grid"';
 const home = fs.readFileSync(indexPath, 'utf8');
 if (!home.includes(marker)) throw new Error('Homepage prompt grid not found');
-const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/prompts/new-year-2027">New Year 2027 prompts</a></nav>\n';
+const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify-center gap-4 mb-8 text-sm font-semibold text-indigo-600 dark:text-indigo-400">' + categoryLinks(categories.map(c => c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/prompts/new-year-2027">New Year 2027 prompts</a><a href="/prompts/ramadan-2027">Ramadan 2027 prompts</a></nav>\n';
 fs.writeFileSync(indexPath, home.replace(marker, () => links + marker));
 
 const sitemapPath = path.join(OUT, 'sitemap.xml');
 const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n' +
+  '  <url><loc>' + BASE + '/prompts/ramadan-2027</loc><lastmod>2026-12-31</lastmod></url>\n' +
   '  <url><loc>' + BASE + '/prompts/new-year-2027</loc><lastmod>2026-12-31</lastmod></url>\n';
 fs.writeFileSync(sitemapPath, fs.readFileSync(sitemapPath, 'utf8').replace('</urlset>', () => entries + '</urlset>'));
 

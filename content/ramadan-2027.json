@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Ramadan Mubarak Greeting Poster",
+    "desc": "A calm lantern-and-crescent greeting with your name.",
+    "prompt": "Create a Ramadan greeting poster with a deep teal night sky, a thin crescent moon, hanging brass lanterns and a mosque skyline at the bottom. Large headline \"Ramadan Mubarak\" and below it \"From [YOUR NAME]\", both spelled exactly. No other text. No Arabic calligraphy, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "WhatsApp Status Background",
+    "desc": "A quiet vertical background with space for your own words.",
+    "prompt": "Create a vertical 9:16 Ramadan background: soft gold lantern light, a crescent in a dark blue sky and simple geometric patterns along the edges. Keep the middle third empty for text. No text, Arabic calligraphy, logos or watermarks."
+  },
+  {
+    "title": "Family Iftar Portrait",
+    "desc": "A warm family scene at the iftar table.",
+    "prompt": "Use the uploaded family photo as the only face reference. Keep every face, age and skin tone unchanged, and do not add or remove people. Show the family seated around an iftar spread with dates, fruit, pakoras and drinks in a warm home at sunset. Modest everyday clothes, natural hands. No text, logos or watermarks. Horizontal 4:3."
+  },
+  {
+    "title": "Ramadan Portrait with Lanterns",
+    "desc": "A simple solo portrait in evening light.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep the face, skin tone and hair or head covering unchanged. Show the person in [OUTFIT] beside glowing lanterns near an arched window, with a crescent moon outside. Soft warm light, calm expression. No text, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "Child's First Roza Card",
+    "desc": "A keepsake card for a child's first fast.",
+    "prompt": "Use the uploaded photo as the only face reference. Keep the face, skin tone and hair or head covering unchanged. Keep the child at their real age. Create a cheerful keepsake card with the child in [OUTFIT], small lanterns, stars and a crescent. Headline \"My First Roza\" and below it \"[CHILD NAME]\", spelled exactly. No other text. No Arabic calligraphy, logos or watermarks. Vertical 4:5."
+  },
+  {
+    "title": "Iftar Deal Poster",
+    "desc": "For restaurants and home kitchens.",
+    "prompt": "Create an iftar deal poster for [BUSINESS NAME]. Show [ITEMS] as appetising food on a dark table with a lantern. Text, spelled exactly: \"Iftar Deal\", \"[BUSINESS NAME]\", \"Rs [PRICE]\", \"Order: [PHONE]\". No other text, logos or watermarks. Square 1:1."
+  },
+  {
+    "title": "Sehri Menu Post",
+    "desc": "A clear menu for late-night orders.",
+    "prompt": "Design a Sehri menu post for [BUSINESS NAME] with a night sky and crescent border. List these items and prices exactly as written: [ITEMS AND PRICES]. Add \"Order before [TIME]\". Large readable lettering, plenty of space, no extra items or text. Vertical 4:5."
+  },
+  {
+    "title": "Marketplace Product Photo",
+    "desc": "A Ramadan setting around your real product.",
+    "prompt": "Use the uploaded product photo as the exact product. Do not change its shape, colour, label or size. Place it on a light wooden surface with a small lantern and a few dates softly blurred behind. Natural light, no added text, claims or watermarks. Square 1:1."
+  },
+  {
+    "title": "Ramadan Sale Caption Writer",
+    "desc": "Captions for Facebook and Marketplace offers.",
+    "prompt": "Write 3 short Ramadan offer captions for [PRODUCT] in Roman Urdu and English. Real price: Rs [PRICE]. Offer: [OFFER]. Offer ends: [DATE]. Delivery: [AREA]. Use only these facts. No fake discounts, stock claims or religious promises."
+  },
+  {
+    "title": "Sehri and Iftar Planner",
+    "desc": "A simple weekly meal plan.",
+    "prompt": "Make a 7-day Sehri and Iftar meal plan for [NUMBER] people with a budget of Rs [BUDGET] for the week. Foods we like: [FOODS]. Foods to avoid: [FOODS]. Give a table, then one shopping list. Keep it simple home cooking and remind me to check local prices."
+  },
+  {
+    "title": "Ramadan Daily Routine",
+    "desc": "Balance work or study with the fasting day.",
+    "prompt": "Help me plan a Ramadan weekday. Sehri: [TIME]. Iftar: [TIME]. Work or study hours: [HOURS]. Sleep I need: [HOURS]. Include prayer times that I will fill in, my hardest tasks early, rest and family time. Give a short table."
+  },
+  {
+    "title": "Charity Drive Poster",
+    "desc": "For a ration or iftar collection.",
+    "prompt": "Create a poster for a Ramadan ration drive by [ORGANISER]. Show packed bags of flour, rice and oil with a lantern; no people. Text, spelled exactly: \"Ramadan Ration Drive\", \"[ORGANISER]\", \"Last date: [DATE]\", \"Contact: [PHONE]\". No other text, logos or watermarks. Vertical 4:5."
+  }
+]
