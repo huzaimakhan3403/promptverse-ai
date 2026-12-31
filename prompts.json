@@ -14,7 +14,7 @@
       "how_to_customize": "Replace the subject description with your desired person, character, or subject. Specify appearance, clothing, background, framing, lighting, camera angle, visual style, and aspect ratio. Include details about the mood and composition, and mention anything that should be avoided.",
       "example_input": "A photorealistic studio portrait of a professional young architect wearing a charcoal suit, confident expression, clean neutral studio background, softbox lighting, 85mm portrait lens, shallow depth of field, sharp focus on the eyes, realistic skin texture, cinematic composition, high-detail photography --ar 16:9 --v 6.0",
       "expected_output": "Expect a photorealistic, ultra-detailed studio portrait of the specified subject. The generated image should feature natural-looking studio lighting, realistic skin texture, sharp facial details, balanced composition, and the requested aspect ratio. Review the final image to ensure it matches your subject description and visual requirements.",
-      "pro_tips": "For Ultra-Detailed Studio Portrait, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Describe the subject's age range, expression and clothing instead of just \"[Subject]\". Zoom in on eyes, teeth and hairline before using the image."
     }
   },
   {
@@ -47,7 +47,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For ATS-Optimized Resume Tailor, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Paste the job advert along with your bullets, and ask which requirements your experience does not cover. Delete any number you cannot back up."
     }
   },
   {
@@ -80,7 +80,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For B2B Sales Outreach Email, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Replace the guessed pain point with something visible, such as a job post or a recent announcement. Send a test to yourself to check how it looks on mobile."
     }
   },
   {
@@ -95,7 +95,7 @@
       "Debugging"
     ],
     "guide": {
-      "pro_tips": "For Code Debugger & Optimizer, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Paste the full error message and say what the code should do. Run the fix against the input that failed before and one empty input."
     },
     "sample": {
       "ai": "ChatGPT",
@@ -192,7 +192,7 @@
       "Performance"
     ],
     "guide": {
-      "pro_tips": "For SQL Query Builder & Performance Tuner, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "pro_tips": "Name the database engine, table sizes and columns. Run EXPLAIN ANALYZE on a copy before adding the suggested index."
     },
     "sample": {
       "ai": "ChatGPT",
@@ -214,7 +214,7 @@
       "Frontend"
     ],
     "guide": {
-      "pro_tips": "For React + Tailwind Component Generator, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Give sample data with a very long name and an empty list. Check the component at 360px width and in both colour modes."
     }
   },
   {
@@ -312,7 +312,7 @@
       "Traffic"
     ],
     "guide": {
-      "pro_tips": "For SEO Content Cluster & Pillar Strategy, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "pro_tips": "Search a few of the suggested titles and merge any that return the same kind of results. Publish the pillar page and link each new post to it."
     }
   },
   {
@@ -327,7 +327,7 @@
       "Studio"
     ],
     "guide": {
-      "pro_tips": "For Photorealistic Studio Product Photography, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Name the material, colour and size of the product. If it must match your real item exactly, photograph it, since generators change small details."
     }
   },
   {
@@ -343,7 +343,7 @@
     ],
     "guide": {
       "example_input": "3D isometric icon of a skilled craftsperson working in a bright, carefully composed studio, frosted glassmorphism texture with vibrant indigo and neon cyan gradient accents, soft ambient occlusion shadows, floating over a clean dark slate background, Cinema 4D, Octane render, minimalist UI asset --ar 1:1 --v 6.0",
-      "pro_tips": "For 3D Isometric Tech App Icon, name the material properties and camera angle explicitly; review reflections, edges, shadows, and object proportions in the final render."
+      "pro_tips": "Keep to one object with a bold outline. Shrink the icon to 48 pixels; if you cannot tell what it is, simplify it."
     }
   },
   {
@@ -358,7 +358,7 @@
       "Monetization"
     ],
     "guide": {
-      "pro_tips": "For SaaS Pricing & Monetization Strategist, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Enter your cost per active user, so free limits do not lose money. Ask a few likely buyers about the prices before building the tiers."
     }
   },
   {
@@ -373,7 +373,7 @@
       "Lean Canvas"
     ],
     "guide": {
-      "pro_tips": "For Lean Startup One-Page Business Plan, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Label every box as known or guessed. Pick the guess that would sink the idea if wrong and test it first."
     }
   },
   {
@@ -403,7 +403,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Mock Technical & Behavioral Interviewer, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Answer aloud or type without notes before reading feedback. Note the weakest part of each answer and retry that question a few days later."
     }
   },
   {
@@ -470,7 +470,7 @@
       "Coding"
     ],
     "guide": {
-      "pro_tips": "For Unit Test & Jest/Vitest Generator, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Give the function's real rules, not only its code, or the tests may simply confirm existing bugs. Break the code on purpose once to see a test fail."
     },
     "sample": {
       "ai": "ChatGPT",
@@ -492,7 +492,7 @@
       "UI"
     ],
     "guide": {
-      "pro_tips": "For Tailwind CSS UI Animation Builder, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Ask for transform and opacity animations, which usually run smoothly. Add a motion-reduce variant for people who turn animations off."
     }
   },
   {
@@ -649,7 +649,7 @@
       "Environment"
     ],
     "guide": {
-      "pro_tips": "For Cinematic Cyberpunk Neon Environment, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Give the viewer one path through the scene, such as a lit street. Check that sign lettering and flying vehicles do not look broken."
     }
   },
   {
@@ -664,7 +664,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Minimalist Flat Vector Logo Concept, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Ask for two or three flat colours and test the mark at favicon size. Redraw it as a vector and search for similar logos before using it."
     }
   },
   {
@@ -679,7 +679,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Moody Dark Fantasy Character Art, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Pick one light source to lead, such as the bow or the moon, so the armour details stay readable. Check the fingers on the bow hand."
     }
   },
   {
@@ -694,7 +694,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Cozy Interior Design & Architecture, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "State room size and which wall has the windows. Check chair legs and door frames, and do not present the image as a finished project."
     }
   },
   {
@@ -709,7 +709,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Venture Capital Pitch Deck Outline, define the customer segment and geography, then separate evidence from estimates; validate market assumptions with current customer or competitor research."
+      "pro_tips": "Put a source beside each market figure, and leave traction blank rather than inventing it. Investors will ask how you calculated market size."
     }
   },
   {
@@ -724,7 +724,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Customer Persona & Pain Point Mapper, define the customer segment and geography, then separate evidence from estimates; validate market assumptions with current customer or competitor research."
+      "pro_tips": "Treat the persona as a guess until five real customers have confirmed it. Use their own words for pains and objections."
     }
   },
   {
@@ -769,7 +769,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For LinkedIn Executive Bio & Headline Writer, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "LinkedIn shows only the first few lines of About before \"see more\", so put your strongest point there. Read the headline aloud to catch buzzwords."
     }
   },
   {
@@ -814,7 +814,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Networking Coffee Chat Message Template, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Mention one specific thing of theirs you read or saw. Keep the message short enough to read on a phone, and do not ask for a job in it."
     }
   },
   {
@@ -849,7 +849,7 @@
       "Coding"
     ],
     "guide": {
-      "pro_tips": "For Cursor & Windsurf .cursorrules Generator, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Keep only rules the assistant would otherwise get wrong, and give a short correct example for each. Delete rules your linter already enforces."
     }
   },
   {
@@ -865,7 +865,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Vibe Coding Full-Stack MVP Blueprint, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "pro_tips": "Run and commit each build step before pasting the next prompt. Ask the tool to explain any database rule you do not understand."
     }
   },
   {
@@ -881,7 +881,7 @@
       "Backend"
     ],
     "guide": {
-      "pro_tips": "For Next.js App Router & Server Actions Builder, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Test the Server Action with invalid input and while signed out. Client-side validation can be skipped, so the server must check again."
     }
   },
   {
@@ -916,7 +916,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For RAG Pipeline & Vector Search Optimizer, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "pro_tips": "Write ten real questions with known answers first. Change one setting at a time, such as chunk size, and count how often the right passage is retrieved."
     }
   },
   {
@@ -947,7 +947,7 @@
       "DevOps"
     ],
     "guide": {
-      "pro_tips": "For GitHub Actions CI/CD Auto-Deploy Workflow, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "pro_tips": "Protect the main branch and store tokens as repository secrets. Trigger a failing test on purpose to confirm deployment stops."
     }
   },
   {
@@ -962,7 +962,7 @@
       "Web Dev"
     ],
     "guide": {
-      "pro_tips": "For Chrome Extension Manifest V3 Starter, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Request only the permissions the feature needs. Load it through Developer mode on the extensions page and read errors in the service worker console."
     }
   },
   {
@@ -978,7 +978,7 @@
       "Utilities"
     ],
     "guide": {
-      "pro_tips": "For Regex Pattern Builder & Plain-English Explainer, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "pro_tips": "List real strings that must match and must not match. Run them all in your own language, and test a long input for slow backtracking."
     },
     "sample": {
       "ai": "ChatGPT",
@@ -1083,7 +1083,7 @@
       "Creator"
     ],
     "guide": {
-      "pro_tips": "For Micro-Course & Digital Guide Curriculum Builder, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "pro_tips": "Define what a learner can do after each module. Try lesson one on a beginner and time the exercise before writing the rest."
     }
   },
   {
@@ -1098,7 +1098,7 @@
       "Writing"
     ],
     "guide": {
-      "pro_tips": "For 100-Word Daily Micro-Newsletter Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "pro_tips": "Check the word count and read it once aloud. Keep a list of past ideas so you do not repeat yourself."
     }
   },
   {
@@ -1114,7 +1114,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Product Hunt Launch Day Copy & First Comment, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Check Product Hunt's current limits and launch rules. Ask for feedback rather than upvotes, and have answers ready for price and privacy questions."
     }
   },
   {
@@ -1145,7 +1145,7 @@
       "Ecommerce"
     ],
     "guide": {
-      "pro_tips": "For UGC Video Ad Script for TikTok & Meta, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "pro_tips": "Read the script aloud with a timer. If the speaker did not really use the product, do not present it as a personal experience."
     }
   },
   {
@@ -1160,7 +1160,7 @@
       "Community"
     ],
     "guide": {
-      "pro_tips": "For Reddit Organic Growth & Value-First Post Planner, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "pro_tips": "Read the subreddit's self-promotion rules first. Say plainly that the tool is yours, and write a post that is useful even without the link."
     }
   },
   {
@@ -1192,7 +1192,7 @@
     ],
     "guide": {
       "example_input": "Candid 35mm street photograph of a skilled craftsperson working in a bright, carefully composed studio, natural afternoon golden hour light, Leica M11, 50mm Summilux f/1.4, subtle film grain, authentic candid expression, unposed, natural skin imperfections, zero studio lighting --ar 3:2 --style raw",
-      "pro_tips": "For Flux.1 Hyper-Realistic Candid Street Photo, establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Ask for natural skin and an unposed moment, and name a lens only once. Check background faces and shop signs for distortion."
     }
   },
   {
@@ -1208,7 +1208,7 @@
       "Mockup"
     ],
     "guide": {
-      "pro_tips": "For Modern SaaS Bento Grid UI Mockup, reserve clear negative space for the headline and check the composition at thumbnail size; add important typography manually if generated lettering is unreliable."
+      "pro_tips": "Give the screen's purpose and real card titles. Use it as layout inspiration and rebuild the text and charts in code."
     }
   },
   {
@@ -1223,7 +1223,7 @@
       "Product Photo"
     ],
     "guide": {
-      "pro_tips": "For Editorial Luxury Magazine Flat-Lay, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "List no more than five items and say which is the hero. Count them in the result and check watch faces and pen nibs."
     }
   },
   {
@@ -1239,7 +1239,7 @@
       "Art"
     ],
     "guide": {
-      "pro_tips": "For Anime Key Visual (Makoto Shinkai Style), describe silhouette, palette, line treatment, and character details separately; keep those visual traits consistent across variations."
+      "pro_tips": "Say where the character stands and where light comes from. Ask for an original style description if you will use the art commercially."
     }
   },
   {
@@ -1254,7 +1254,7 @@
       "Branding"
     ],
     "guide": {
-      "pro_tips": "For Consistent Brand Mascot Character Sheet, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Generate all three views in one image so proportions match. Compare the eyes, colours and accessories across views and regenerate if any differ."
     }
   },
   {
@@ -1269,7 +1269,7 @@
       "Branding"
     ],
     "guide": {
-      "pro_tips": "For Minimalist Packaging & Box Mockup, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Leave the box face plain and place your real logo on it in an editor. Check that edges and shadows follow one light direction."
     }
   },
   {
@@ -1284,7 +1284,7 @@
       "Creator"
     ],
     "guide": {
-      "pro_tips": "For YouTube High-Contrast Thumbnail Background Designer, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Say which side your face or text will take and keep it dark and plain. View it at phone thumbnail size before uploading."
     }
   },
   {
@@ -1302,7 +1302,7 @@
     ],
     "guide": {
       "example_input": "Cinematic wide-angle film still of an electric car driving through a misty mountain road, dynamic motion blur on wheels, wet asphalt reflections, IMAX 70mm anamorphic lens, teal and orange color grading, film grain --ar 16:9 --v 6.0 --style raw",
-      "pro_tips": "For AI Video Keyframe (Runway / Kling / Sora), establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Describe one camera move and one action. Look at the still before animating it, since errors grow once it moves."
     }
   },
   {
@@ -1318,7 +1318,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Micro-SaaS Idea Validator & Niche Finder, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Treat the scores as discussion points, not proof. Ask what evidence would change each score, then collect it from real potential users."
     }
   },
   {
@@ -1382,7 +1382,7 @@
       "Startup"
     ],
     "guide": {
-      "pro_tips": "For Unit Economics & CAC/LTV Financial Modeler, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Keep churn and margin as monthly values in the same currency. Check the arithmetic in a spreadsheet and try double the churn."
     }
   },
   {
@@ -1427,7 +1427,7 @@
       "Sales"
     ],
     "guide": {
-      "pro_tips": "For Digital Product Gumroad / LemonSqueezy Sales Page, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "State file format, size and refund terms clearly. Answer objections with what the product really contains and leave out invented buyer quotes."
     }
   },
   {
@@ -1443,7 +1443,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Career Skills & Upskilling Plan for an AI-Changed Workplace, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Compare the list of at-risk tasks with what you do each week. Pick one skill and finish a small proof project before adding another."
     }
   },
   {
@@ -1476,7 +1476,7 @@
       "Engineering"
     ],
     "guide": {
-      "pro_tips": "For System Design Interview Coach & Grader, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "State traffic numbers and ask clarifying questions before drawing anything. Explain one trade-off for each major choice."
     }
   },
   {
@@ -1506,7 +1506,7 @@
       "Leadership"
     ],
     "guide": {
-      "pro_tips": "For 30-60-90 Day New Job Onboarding Plan, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Show the plan to your manager in the first week and change it to match their priorities. Keep one visible quick win for each month."
     }
   },
   {
@@ -1521,7 +1521,7 @@
       "Personal Brand"
     ],
     "guide": {
-      "pro_tips": "For Public Speaking & Tech Talk Outline Builder, keep the examples grounded in your actual background and tailor the language to the role; remove personal information that an employer does not need."
+      "pro_tips": "Rehearse with a timer and prepare a screenshot in case the live demo fails. Open with something that really happened to you."
     }
   },
   {
@@ -1536,7 +1536,7 @@
       "Leadership"
     ],
     "guide": {
-      "pro_tips": "For Difficult Workplace Feedback & Boundary Script, keep the examples grounded in your actual background and tailor the language to the role; remove personal information that an employer does not need."
+      "pro_tips": "Write the facts and dates first, then pick the script closest to your style. Offer an alternative along with the no."
     }
   },
   {
@@ -1552,7 +1552,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Personal Brand Content Pillar & 30-Day Calendar, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Plan only as many posts as you can write. Share lessons from real work and remove client details unless you have permission."
     }
   },
   {
@@ -1568,7 +1568,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Next.js 15 Server Components Security Auditor, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "pro_tips": "Paste the action with the code that checks the session. Try the request as a different user to confirm they cannot read another person's record."
     }
   },
   {
@@ -1583,7 +1583,7 @@
       "CSS"
     ],
     "guide": {
-      "pro_tips": "For Tailwind v4 CSS Theme & Animation Generator, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Define colours as named tokens and check text contrast for each pair. Confirm your project is on Tailwind v4, since v3 configuration differs."
     }
   },
   {
@@ -1598,7 +1598,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For GitHub README Portfolio Showcase Writer, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Preview the README on GitHub in light and dark mode, and remove any stats card that fails to load. Pin the repositories you mention."
     }
   },
   {
@@ -1632,7 +1632,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For AI Prompt Chaining Architecture Planner, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Run each step alone with a saved sample input before chaining them. Validate the output format between steps so one bad reply does not spread."
     }
   },
   {
@@ -1648,7 +1648,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Claude Code & CLAUDE.md Project Rules Generator, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Include only what an agent cannot guess from the code: commands, unusual conventions and things not to touch. Run each listed command once."
     }
   },
   {
@@ -1664,7 +1664,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Context Engineering & Structured XML Prompt Wrapper, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Include one good and one bad example of the output you want. Run the old and new prompt on the same inputs to see whether the rewrite helped."
     }
   },
   {
@@ -1680,7 +1680,7 @@
       "TypeScript"
     ],
     "guide": {
-      "pro_tips": "For Vercel Edge Middleware & Rate Limiter Builder, test authentication, authorization, input validation, and secret handling separately; never paste live credentials and request a threat-focused review."
+      "pro_tips": "In-memory counters are not shared between edge instances, so use a shared store for rate limits. Test on a preview deployment."
     }
   },
   {
@@ -1696,7 +1696,7 @@
       "API"
     ],
     "guide": {
-      "pro_tips": "For Python FastAPI Async Microservice Scaffold, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Ask for one endpoint working end to end before adding more. Check the interactive docs page and make sure blocking calls are not inside async routes."
     }
   },
   {
@@ -1712,7 +1712,7 @@
       "UI"
     ],
     "guide": {
-      "pro_tips": "For UI Screenshot-to-Clean Tailwind HTML Converter, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Attach a sharp screenshot and give the font and colour values if you know them. Compare side by side, then check the narrow layout the image does not show."
     }
   },
   {
@@ -1728,7 +1728,7 @@
       "PostgreSQL"
     ],
     "guide": {
-      "pro_tips": "For Database Schema & Migration Architect (Drizzle / Prisma), include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "pro_tips": "List how records relate, for example whether an order can exist without a customer. Check soft-delete behaviour against unique constraints."
     }
   },
   {
@@ -1744,7 +1744,7 @@
       "Frontend"
     ],
     "guide": {
-      "pro_tips": "For Web Accessibility (WCAG 2.2 AA) & Lighthouse Fixer, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Automated scores miss many problems, so also tab through the page with a keyboard and try a screen reader on the main task."
     }
   },
   {
@@ -1760,7 +1760,7 @@
       "AI Agents"
     ],
     "guide": {
-      "pro_tips": "For n8n & Make.com JSON Automation Workflow Builder, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Say what should happen when an app is down or a field is empty. Run the workflow with dummy records before connecting live customer data."
     }
   },
   {
@@ -1791,7 +1791,7 @@
       "Gemini"
     ],
     "guide": {
-      "pro_tips": "For Structured JSON Output & Function-Calling Schema Designer, document the request and response shapes, status codes, and retry behaviour; test invalid payloads, timeouts, and duplicate requests."
+      "pro_tips": "Test with text that lacks some fields and decide whether they should be null. Valid JSON can still hold wrong values, so check them in code."
     }
   },
   {
@@ -1807,7 +1807,7 @@
       "Hooks"
     ],
     "guide": {
-      "pro_tips": "For React Custom Hook & State Logic Extractor, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Note the current behaviour before refactoring, including loading and error states. Compare both versions, especially when the component unmounts mid-request."
     }
   },
   {
@@ -1823,7 +1823,7 @@
       "TypeScript"
     ],
     "guide": {
-      "pro_tips": "For Playwright End-to-End (E2E) Automated Test Writer, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Use test accounts and test payment keys. Run the suite several times in a row; a test that sometimes fails needs a better wait or locator."
     }
   },
   {
@@ -1838,7 +1838,7 @@
       "Architecture"
     ],
     "guide": {
-      "pro_tips": "For Legacy Codebase Plain-English Architecture Mapper, document the request and response shapes, status codes, and retry behaviour; test invalid payloads, timeouts, and duplicate requests."
+      "pro_tips": "Include the files that call this code. Verify the explanation by adding a log or running a test before changing anything."
     }
   },
   {
@@ -1854,7 +1854,7 @@
       "Automation"
     ],
     "guide": {
-      "pro_tips": "For Linux / Bash Server Automation & Cron Script, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "pro_tips": "Run the script by hand on test files before scheduling it. Cron has a minimal environment, so use full paths and confirm that a backup restores."
     }
   },
   {
@@ -1870,7 +1870,7 @@
       "Performance"
     ],
     "guide": {
-      "pro_tips": "For Browser LocalStorage & IndexedDB Offline Sync Manager, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Test with storage disabled, a full quota and two open tabs. Do not keep passwords or tokens in browser storage."
     }
   },
   {
@@ -1886,7 +1886,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For AI Slop Remover & Punchy Line Editor, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "pro_tips": "Say which phrases and facts must stay. Read both versions side by side and undo any edit that changed your meaning."
     }
   },
   {
@@ -1902,7 +1902,7 @@
       "Traffic"
     ],
     "guide": {
-      "pro_tips": "For Google Discover Article Angle Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "pro_tips": "Reject headlines your article cannot fully answer. Discover traffic is not guaranteed, so write for your regular readers first."
     }
   },
   {
@@ -1936,7 +1936,7 @@
       "Google"
     ],
     "guide": {
-      "pro_tips": "For JSON-LD FAQ & HowTo Schema Markup Writer, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
+      "pro_tips": "Mark up only questions and steps visible on the page. Validate the code, and note that valid schema does not guarantee a rich result."
     }
   },
   {
@@ -1952,7 +1952,7 @@
       "Hooks"
     ],
     "guide": {
-      "pro_tips": "For Substack & Medium Essay Opener (5 Hooks), define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "Pick an opening your essay can actually deliver on. Do not invent a personal story for the vulnerable angle."
     }
   },
   {
@@ -1968,7 +1968,7 @@
       "Blogging"
     ],
     "guide": {
-      "pro_tips": "For Product Comparison & 'Best X vs Y' SEO Review Writer, check the search intent and competing pages before drafting; make the introduction answer the reader's question quickly and support claims with reliable sources."
+      "pro_tips": "Verify prices and features on both official sites and date the comparison. Say whether you tested the products and disclose affiliate links."
     }
   },
   {
@@ -1984,7 +1984,7 @@
       "Creator"
     ],
     "guide": {
-      "pro_tips": "For Podcast Episode Planner with Segments & Talking Points, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "pro_tips": "Write the opening and closing word for word and keep the middle as bullet points. Mark one segment you can cut if time runs short."
     }
   },
   {
@@ -2000,7 +2000,7 @@
       "Global"
     ],
     "guide": {
-      "pro_tips": "For Multilingual Cultural Localization & Transcreation, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "pro_tips": "Say which country the readers are in, since wording differs. Have a native speaker check idioms, names and offers before publishing."
     }
   },
   {
@@ -2041,7 +2041,7 @@
       "Creator"
     ],
     "guide": {
-      "pro_tips": "For YouTube Community Poll & Engagement Post Pack, give the model a clear reader, purpose, and outline; fact-check names and figures, then edit the draft so its wording sounds natural to your audience."
+      "pro_tips": "Make each poll answerable in two seconds. Post one at a time and turn the most chosen option into your next video."
     }
   },
   {
@@ -2072,7 +2072,7 @@
       "Content Strategy"
     ],
     "guide": {
-      "pro_tips": "For Brand Voice & Tone Style Guide Generator, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "pro_tips": "Paste three examples of writing you like and one you dislike. Try the guide on a real email to see whether two people would write alike."
     }
   },
   {
@@ -2087,7 +2087,7 @@
       "Learning"
     ],
     "guide": {
-      "pro_tips": "For Book & Non-Fiction Non-Boring Summary + Action Plan, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "Use this with a book you are reading, and check quotes and page numbers in your copy, since AI often misquotes books."
     }
   },
   {
@@ -2103,7 +2103,7 @@
       "Media"
     ],
     "guide": {
-      "pro_tips": "For Press Release & Media Pitch Announcement, specify whether meaning, voice, or length may change; compare the revision with the original to ensure important details and nuance remain intact."
+      "pro_tips": "Use only approved quotes and confirmed dates. Send it to journalists who cover your topic, with a short personal note."
     }
   },
   {
@@ -2136,7 +2136,7 @@
       "Copywriting"
     ],
     "guide": {
-      "pro_tips": "For WhatsApp & Telegram Channel Broadcast Writer, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "pro_tips": "Send only to people who joined your channel. Put the point in the first line, since previews cut off, and keep one link per message."
     }
   },
   {
@@ -2171,7 +2171,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Zero-Budget Indie Hacker & SaaS Distribution Playbook, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Read each directory's rules and submit only where your product fits. Track visits per source so you can stop what brings nobody."
     }
   },
   {
@@ -2187,7 +2187,7 @@
       "Marketing"
     ],
     "guide": {
-      "pro_tips": "For Meta (Facebook & Instagram) Andromeda Ad Creative Matrix, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Change one thing between variants, such as the hook. Use only real customer proof and check Meta's ad policies for your category."
     }
   },
   {
@@ -2234,7 +2234,7 @@
       "Retention"
     ],
     "guide": {
-      "pro_tips": "For Retargeting & Abandoned Cart Recovery Sequence, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "pro_tips": "Stop the sequence as soon as the person buys. Offer a discount only if you will honour it, and include an unsubscribe link."
     }
   },
   {
@@ -2268,7 +2268,7 @@
       "Site Structure"
     ],
     "guide": {
-      "pro_tips": "For Internal Linking & Site Architecture Planner, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "pro_tips": "Give real URLs with a one-line summary each. Use link text that describes the target page, and check that no page is left without a link to it."
     }
   },
   {
@@ -2346,7 +2346,7 @@
       "Small Business"
     ],
     "guide": {
-      "pro_tips": "For Local Business Google Business Profile (GBP) Copywriter, adapt the hook, length, and call to action to the chosen platform; make each post useful even when readers do not click through."
+      "pro_tips": "Use only services you really offer. Count the description's characters and check Google's current Business Profile rules on posts and questions."
     }
   },
   {
@@ -2362,7 +2362,7 @@
       "Marketing"
     ],
     "guide": {
-      "pro_tips": "For Webinar & Live Workshop Registration Funnel Copy, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "pro_tips": "State date, time zone and replay policy next to the sign-up button. Promise only what 45 minutes can teach."
     }
   },
   {
@@ -2377,7 +2377,7 @@
       "Social Selling"
     ],
     "guide": {
-      "pro_tips": "For LinkedIn Comment-to-DM Lead Magnet Funnel, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Make sure the resource is ready and you can reply to every comment. Check LinkedIn's rules before using any automation for messages."
     }
   },
   {
@@ -2410,7 +2410,7 @@
     ],
     "guide": {
       "example_input": "High-fashion editorial portrait of a confident young architect in a charcoal suit, wearing tailored charcoal jacket with a simple white shirt, minimalist concrete architectural backdrop, controlled hard key light casting sculpted shadows, shot on medium format Hasselblad, 80mm lens, realistic skin pores and fabric texture, Vogue magazine aesthetic --ar 4:5 --v 6.0 --style raw",
-      "pro_tips": "For Editorial Fashion & Vogue-Style Portrait, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Name the fabric and cut of the wardrobe, not only the colour. Avoid naming magazines or real models if the image is for commercial use."
     }
   },
   {
@@ -2426,7 +2426,7 @@
       "Studio"
     ],
     "guide": {
-      "pro_tips": "For Clean E-Commerce Pure White Studio Product Shot, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Sample the background with a colour picker, because \"white\" often comes out grey. Check the marketplace's image rules before listing."
     }
   },
   {
@@ -2443,7 +2443,7 @@
     ],
     "guide": {
       "example_input": "Breathtaking landscape photograph of a misty redwood forest at golden hour, warm sun rays piercing through morning fog, lone hiker standing on a ridge for scale, rich natural colors, shot on 16mm wide-angle lens, National Geographic style --ar 16:9 --v 6.0 --style raw",
-      "pro_tips": "For Golden Hour Travel & Landscape Photography, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Include a small figure or tree for scale. If it shows a real place, label it AI-made so viewers do not take it for a photo."
     }
   },
   {
@@ -2459,7 +2459,7 @@
       "SaaS"
     ],
     "guide": {
-      "pro_tips": "For Minimalist Blog & Tech Article Hero Illustration, name the material properties and camera angle explicitly; review reflections, edges, shadows, and object proportions in the final render."
+      "pro_tips": "Say where the headline will sit and ask for that area to be empty. Reuse the same palette across posts so your blog looks consistent."
     }
   },
   {
@@ -2475,7 +2475,7 @@
     ],
     "guide": {
       "example_input": "Editorial food photography of handmade mushroom ravioli with sage butter plated on a handmade dark ceramic dish, resting on a rustic dark oak table, soft directional window side lighting, subtle rising steam, fresh garnish details, shallow depth of field, 50mm f/2.0 lens, Bon Appetit magazine style --ar 4:5 --v 6.0 --style raw --no text",
-      "pro_tips": "For Gourmet Editorial Food & Restaurant Photography, reserve clear negative space for the headline and check the composition at thumbnail size; add important typography manually if generated lettering is unreliable."
+      "pro_tips": "Describe the dish's actual ingredients. For a restaurant menu, use real photos so customers get what they see."
     }
   },
   {
@@ -2492,7 +2492,7 @@
     ],
     "guide": {
       "example_input": "Epic fantasy book cover concept art of a skilled craftsperson working in a bright, carefully composed studio, dramatic chiaroscuro lighting, rich painterly textures, intricate architectural details, cinematic composition with top negative space for title --ar 2:3 --v 6.0",
-      "pro_tips": "For Book Cover & Fantasy World Concept Art, describe silhouette, palette, line treatment, and character details separately; keep those visual traits consistent across variations."
+      "pro_tips": "Leave space at the top and bottom for title and author name. Generate at your printer's required size and add lettering yourself."
     }
   },
   {
@@ -2507,7 +2507,7 @@
       "Graphic Design"
     ],
     "guide": {
-      "pro_tips": "For Brand Identity Mood Board & Color Palette, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Treat printed hex codes as unreliable and pick the colours yourself from the image. Test the chosen text and background pairs for contrast."
     }
   },
   {
@@ -2523,7 +2523,7 @@
       "Poster"
     ],
     "guide": {
-      "pro_tips": "For Double Exposure Artistic Silhouette Portrait, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Keep the profile outline simple with a clear nose and chin, and ask for a plain background. Busy hair detail can blur the double exposure."
     }
   },
   {
@@ -2539,7 +2539,7 @@
       "Film Still"
     ],
     "guide": {
-      "pro_tips": "For Wes Anderson Symmetrical Pastel Film Still, establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Name the three colours and ask for a centred, front-facing view. Do not imply the image comes from a real film or director."
     }
   },
   {
@@ -2556,7 +2556,7 @@
     ],
     "guide": {
       "example_input": "Extreme macro photography of matte black wireless headphones with a brushed-metal finish, razor-sharp focal plane, creamy bokeh background, dramatic rim light, 100mm macro lens, 8k scientific detail --ar 16:9 --v 6.0 --style raw",
-      "pro_tips": "For Hyper-Detailed Macro Nature & Tech Photography, reserve clear negative space for the headline and check the composition at thumbnail size; add important typography manually if generated lettering is unreliable."
+      "pro_tips": "Name the one detail that must be sharp and let the rest blur. Do not use generated nature images as scientific evidence."
     }
   },
   {
@@ -2572,7 +2572,7 @@
       "Flux"
     ],
     "guide": {
-      "pro_tips": "For Vintage 1990s Analog Disposable Camera Aesthetic, establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Ask for slight blur and uneven flash so it does not look too clean. Label it AI-made if people could take it for a real memory."
     }
   },
   {
@@ -2588,7 +2588,7 @@
       "Presentation"
     ],
     "guide": {
-      "pro_tips": "For Clean Isometric SaaS Architecture Diagram Art, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Number the stages and keep them to about four. Add labels yourself, and check the arrows do not suggest a data flow your system lacks."
     }
   },
   {
@@ -2603,7 +2603,7 @@
       "Branding"
     ],
     "guide": {
-      "pro_tips": "For Podcast Cover Art Bold Typography & Visual, reserve clear negative space for the headline and check the composition at thumbnail size; add important typography manually if generated lettering is unreliable."
+      "pro_tips": "Keep the title to a few large words and add them yourself. Check readability at the small size used in podcast apps."
     }
   },
   {
@@ -2619,7 +2619,7 @@
       "Minimalist"
     ],
     "guide": {
-      "pro_tips": "For Botanical Watercolor & Ink Illustration, describe silhouette, palette, line treatment, and character details separately; keep those visual traits consistent across variations."
+      "pro_tips": "Name the plant parts you want and ask for white paper margins. Check leaf shapes against a real photo if accuracy matters."
     }
   },
   {
@@ -2635,7 +2635,7 @@
       "3D"
     ],
     "guide": {
-      "pro_tips": "For Futuristic Electric Concept Vehicle Studio Shot, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Ask for a three-quarter front view to show shape. Check that both wheels match and no real car brand's badge or signature shape appears."
     }
   },
   {
@@ -2651,7 +2651,7 @@
       "Mobile"
     ],
     "guide": {
-      "pro_tips": "For Mobile Wallpaper Minimalist Abstract Gradient, reserve clear negative space for the headline and check the composition at thumbnail size; add important typography manually if generated lettering is unreliable."
+      "pro_tips": "State your phone's aspect ratio and keep the top third quiet for the clock. Try it on the lock screen before sharing."
     }
   },
   {
@@ -2667,7 +2667,7 @@
       "Pipeline"
     ],
     "guide": {
-      "pro_tips": "For B2B Sales Deal Risk & MEDDIC Pipeline Reviewer, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Mark each MEDDIC field as confirmed by the buyer or assumed by you. An empty Economic Buyer field is your next action, not a detail to fill in."
     }
   },
   {
@@ -2683,7 +2683,7 @@
       "B2B"
     ],
     "guide": {
-      "pro_tips": "For Pre-Call Prospect Research & Discovery Brief, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Turn the three hypotheses into questions you can ask on the call. Drop any that the prospect's answers disprove."
     }
   },
   {
@@ -2698,7 +2698,7 @@
       "Client Management"
     ],
     "guide": {
-      "pro_tips": "For Client Scope Creep Polite Pushback & Upsell Script, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Quote the agreed scope line exactly, then offer two options: add the request with a price and date, or swap it for something of equal effort."
     }
   },
   {
@@ -2730,7 +2730,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Project Wrap-Up, Testimonial & Referral Request, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Send it while the result is still fresh. Ask permission before publishing a testimonial or the client's name, and keep the referral ask to one line."
     }
   },
   {
@@ -2762,7 +2762,7 @@
       "Reporting"
     ],
     "guide": {
-      "pro_tips": "For Board & Investor Monthly Update Email Template, state the decision to be made, constraints, and people affected; compare options using consistent criteria and identify what evidence is still missing."
+      "pro_tips": "Report the same metrics every month, including bad ones. Remove confidential details before using an AI tool, and end with one clear ask."
     }
   },
   {
@@ -2778,7 +2778,7 @@
       "CFO"
     ],
     "guide": {
-      "pro_tips": "For 90-Day Small Business Cash Flow & Expense Optimizer, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Remove account numbers and names before pasting. Total the categories yourself and confirm a subscription is unused before cancelling it."
     }
   },
   {
@@ -2794,7 +2794,7 @@
       "Sourcing"
     ],
     "guide": {
-      "pro_tips": "For E-Commerce Product Sourcing & Supplier Negotiation, state the decision to be made, constraints, and people affected; compare options using consistent criteria and identify what evidence is still missing."
+      "pro_tips": "Get at least three quotes and order a sample first. Confirm what the price includes, such as packaging, shipping and duties."
     }
   },
   {
@@ -2840,7 +2840,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Competitive SWOT & Blue-Ocean Strategy Workshop, define the customer segment and geography, then separate evidence from estimates; validate market assumptions with current customer or competitor research."
+      "pro_tips": "List the competitors you actually checked and their current offer. Test one removed or added feature with users before rebuilding around it."
     }
   },
   {
@@ -2856,7 +2856,7 @@
       "Management"
     ],
     "guide": {
-      "pro_tips": "For Hiring Scorecard & Structured Interview Rubric, state the decision to be made, constraints, and people affected; compare options using consistent criteria and identify what evidence is still missing."
+      "pro_tips": "Agree the scoring scale before the first interview. Ask every candidate the same questions and write evidence, not impressions."
     }
   },
   {
@@ -2872,7 +2872,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Salary & Job Offer Counter-Offer Negotiation Script, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Check salary data for your city and level first. Give one figure, explain it with your value, and get the final offer in writing."
     }
   },
   {
@@ -2888,7 +2888,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Portfolio Case Study Writer for Freelancers & Designers, keep the examples grounded in your actual background and tailor the language to the role; remove personal information that an employer does not need."
+      "pro_tips": "Get client approval before showing their work or numbers. Say which part was yours if a team delivered the project."
     }
   },
   {
@@ -2904,7 +2904,7 @@
       "Essay"
     ],
     "guide": {
-      "pro_tips": "For College / Scholarship Personal Statement Story Finder, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Give small concrete moments, not only achievements. Choose the angle you can tell in your own words, and check your school's rules on AI help."
     }
   },
   {
@@ -2919,7 +2919,7 @@
       "Software Engineer"
     ],
     "guide": {
-      "pro_tips": "For Technical Take-Home Coding Assignment Reviewer, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Check the company's rules on AI help first. Use the feedback to improve your own code, and be ready to explain every line in an interview."
     }
   },
   {
@@ -2935,7 +2935,7 @@
       "Networking"
     ],
     "guide": {
-      "pro_tips": "For Cold Outreach to Startup Founders for Unlisted Roles, mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Try the product first and base both audit points on what you actually saw. Check the founder's name and spelling before sending."
     }
   },
   {
@@ -2951,7 +2951,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Layoff & Employment Gap Confident Interview Answer, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Keep the reason to one honest sentence, then spend the rest on what you did and why this role fits. Practise until it sounds calm, not memorised."
     }
   },
   {
@@ -2983,7 +2983,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Executive Weekly Status Update for Remote Managers, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Lead with results, then blockers and the help you need. Remove internal details your manager's audience should not see."
     }
   },
   {
@@ -2999,7 +2999,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For AI Engineer & Prompt Builder Learning Roadmap (2026), keep the examples grounded in your actual background and tailor the language to the role; remove personal information that an employer does not need."
+      "pro_tips": "Tell it your weekly hours and budget. End each week with something you can show, and check that linked courses still exist."
     }
   },
   {
@@ -3015,7 +3015,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Executive Bio (50-Word, 150-Word & Speaker Versions), mirror relevant job-description language only where it truthfully matches your experience; quantify outcomes only with figures you can explain in an interview."
+      "pro_tips": "Say where each bio will appear and which facts must stay. Ask someone who knows you whether the speaker version sounds like you when read aloud."
     }
   },
   {
@@ -3031,7 +3031,7 @@
       "Management"
     ],
     "guide": {
-      "pro_tips": "For Difficult 1-on-1 Manager Alignment & Career Growth Agenda, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Send the agenda a day early and put your most important question first. Write down agreed actions and dates before the meeting ends."
     }
   },
   {
@@ -3063,7 +3063,7 @@
       "Sales"
     ],
     "guide": {
-      "pro_tips": "For Consultative Sales & Freelance Discovery Call Script, prepare a real example for each competency and structure it around situation, action, and result; practise concise answers rather than memorising a script."
+      "pro_tips": "Let the client talk for most of the call. Do not quote a price until you have repeated their problem back and they agree."
     }
   },
   {
@@ -3079,7 +3079,7 @@
       "Etiquette"
     ],
     "guide": {
-      "pro_tips": "For Graceful Resignation & Knowledge Handover Letter, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Check your contract for the notice period and company property. Keep reasons brief and positive, since the letter stays on file."
     }
   },
   {
@@ -3095,7 +3095,7 @@
       "Career"
     ],
     "guide": {
-      "pro_tips": "For Side-Hustle to Full-Time Solopreneur Transition Checklist, connect two or three verified achievements to the employer's stated needs; replace generic praise with specific reasons supported by research."
+      "pro_tips": "Count months of expenses saved and include tax and health costs. Set the income level that must be reached before you resign."
     }
   },
   {
@@ -3111,7 +3111,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Advanced MCP (Model Context Protocol) Server Architect, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Start with one read-only tool and test it with an MCP inspector. Never write logs to standard output on stdio transport, as this breaks the protocol."
     }
   },
   {
@@ -3127,7 +3127,7 @@
       "2026"
     ],
     "guide": {
-      "pro_tips": "For Autonomous AI Agent Multi-Step Workflow Designer, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Set a maximum number of steps and a spending limit. Decide which actions need your approval before the loop is allowed to continue."
     }
   },
   {
@@ -3181,7 +3181,7 @@
       "Frontend"
     ],
     "guide": {
-      "pro_tips": "For v0 by Vercel React UI Component Generator, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Describe one component per request and list its states. After generating, ask for changes one at a time so working parts stay as they are."
     }
   },
   {
@@ -3213,7 +3213,7 @@
       "Backend"
     ],
     "guide": {
-      "pro_tips": "For Next.js 16 Server-Side Caching & Revalidation Architect, include the exact error, expected behaviour, and smallest reproducible example; run the proposed fix against the failing case and nearby edge cases."
+      "pro_tips": "Caching defaults differ between Next.js versions, so state yours. Verify with a production build, because development mode does not cache the same way."
     }
   },
   {
@@ -3228,7 +3228,7 @@
       "Frontend"
     ],
     "guide": {
-      "pro_tips": "For Tailwind CSS v4 Container Queries & Dynamic Grid Layout, provide the relevant component and expected screen state; check keyboard access, responsive breakpoints, loading states, and console errors after changes."
+      "pro_tips": "Resize the parent box, not only the browser window, to test it. Check that the reading order still makes sense when columns change."
     }
   },
   {
@@ -3244,7 +3244,7 @@
       "RAG"
     ],
     "guide": {
-      "pro_tips": "For PostgreSQL Vector Extension (pgvector) Similarity Search, include the database engine and schema, inspect query plans with realistic data, and test migrations on a backup before production use."
+      "pro_tips": "Match the vector dimension and distance operator to your embedding model. Compare indexed results with an exact search to check accuracy."
     }
   },
   {
@@ -3279,7 +3279,7 @@
       "AI"
     ],
     "guide": {
-      "pro_tips": "For Cloudflare Workers Edge AI Inference Pipeline, document the request and response shapes, status codes, and retry behaviour; test invalid payloads, timeouts, and duplicate requests."
+      "pro_tips": "Check which models Workers AI offers now and their limits. Add authentication and rate limiting so strangers cannot spend your quota."
     }
   },
   {
@@ -3295,7 +3295,7 @@
       "Node.js"
     ],
     "guide": {
-      "pro_tips": "For Stripe Billing Metered Usage & Invoicing Engine, document the request and response shapes, status codes, and retry behaviour; test invalid payloads, timeouts, and duplicate requests."
+      "pro_tips": "Stripe's metered billing API has changed over time, so name your API version and check current docs. Test invoices in test mode with test clocks."
     }
   },
   {
@@ -3327,7 +3327,7 @@
       "Studio"
     ],
     "guide": {
-      "pro_tips": "For Flux.1 Hyper-Realistic Cinematic Product Macro Shot, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Ask for one focal point, such as the dial. Watch numerals and hand positions closely, as they often come out wrong."
     }
   },
   {
@@ -3343,7 +3343,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Cyberpunk Holographic UI HUD Design Asset, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Treat the numbers and code in the result as decoration, because they are usually unreadable. Add any real labels later in a design tool."
     }
   },
   {
@@ -3359,7 +3359,7 @@
       "Photography"
     ],
     "guide": {
-      "pro_tips": "For Minimalist Scandinavian Architectural Exterior, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Name the season and time of day. Look at window reflections and roof lines, where impossible geometry usually appears."
     }
   },
   {
@@ -3375,7 +3375,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Surrealist Dreamscape Concept Art (Magritte Inspired), describe silhouette, palette, line treatment, and character details separately; keep those visual traits consistent across variations."
+      "pro_tips": "Choose one impossible idea so the image reads at a glance. Describe the look rather than copying a particular painting."
     }
   },
   {
@@ -3391,7 +3391,7 @@
       "Midjourney"
     ],
     "guide": {
-      "pro_tips": "For Cyberpunk Neon Samurai Character Portrait, settle the subject's identity, expression, pose, and crop before experimenting with style; inspect eyes, hands, and facial details at full size."
+      "pro_tips": "Limit the neon to two colours so the face stands out. Check that visor reflections and rain do not cover the eyes."
     }
   },
   {
@@ -3407,7 +3407,7 @@
       "Design"
     ],
     "guide": {
-      "pro_tips": "For Editorial Architecture & Brutalist Concrete Interior, define the viewpoint, scale cues, and spatial layout first; check perspective, repeated structures, and lighting consistency across the scene."
+      "pro_tips": "Describe where the sun enters, so all shadows fall the same way. Ask for straight vertical lines to avoid leaning walls."
     }
   },
   {
@@ -3423,7 +3423,7 @@
       "Retro"
     ],
     "guide": {
-      "pro_tips": "For Vintage 35mm Film Still of 1970s Road Trip, establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Mention the decade's car shape, clothing and road signs. Look for modern details such as new headlights or phones."
     }
   },
   {
@@ -3439,7 +3439,7 @@
       "Design"
     ],
     "guide": {
-      "pro_tips": "For Abstract Fluid 3D Glass & Chrome Sculpture, specify the exact product shape, label placement, and brand-safe colours; check that text and logos are not distorted before using the image commercially."
+      "pro_tips": "Name two or three colours for the reflections and ask for a calm background. Crop to your final ratio to see that no ribbon is cut awkwardly."
     }
   },
   {
@@ -3455,7 +3455,7 @@
       "Concept Art"
     ],
     "guide": {
-      "pro_tips": "For Cozy Fantasy Treehouse Village at Dusk, describe silhouette, palette, line treatment, and character details separately; keep those visual traits consistent across variations."
+      "pro_tips": "Plan how the bridges link the houses and light only a few windows. Check that ladders and ropes actually attach to something."
     }
   },
   {
@@ -3471,7 +3471,7 @@
       "Detailed"
     ],
     "guide": {
-      "pro_tips": "For Hyper-Detailed Steampunk Mechanical Clockwork Heart, establish the focal point and aspect ratio first, then vary lighting, palette, and rendering style one at a time; compare outputs at the intended display size."
+      "pro_tips": "Ask for a plain dark tray so gears stay visible. Zoom in to check that gear teeth and springs connect sensibly."
     }
   },
   {
@@ -3487,7 +3487,7 @@
       "Storytelling"
     ],
     "guide": {
-      "pro_tips": "For YouTube Documentary Scriptwriting Framework, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "Collect your sources before writing and attach one to each claim. Do not add drama that the evidence does not support."
     }
   },
   {
@@ -3518,7 +3518,7 @@
       "Writing"
     ],
     "guide": {
-      "pro_tips": "For Newsletter Welcome Email Series, state the purpose near the beginning and use a tone appropriate to the recipient; verify names, dates, attachments, and the requested next step."
+      "pro_tips": "Send yourself all three emails and click every link. Tell readers how often you will write, and keep that promise."
     }
   },
   {
@@ -3569,7 +3569,7 @@
       "Growth"
     ],
     "guide": {
-      "pro_tips": "For LinkedIn Thought Leadership Carousel Scriptwriter, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "Put one idea on each slide and check it on a phone screen. Make the first slide a claim you can defend in the comments."
     }
   },
   {
@@ -3585,7 +3585,7 @@
       "Writing"
     ],
     "guide": {
-      "pro_tips": "For Technical Documentation & SDK Quickstart Guide, define the audience, point of view, and emotional change before expanding scenes; read dialogue aloud and remove exposition that does not move the story forward."
+      "pro_tips": "Run the steps on a clean machine exactly as written. Use placeholder keys and state the SDK version you tested."
     }
   },
   {
@@ -3617,7 +3617,7 @@
       "Marketing"
     ],
     "guide": {
-      "pro_tips": "For Meta & TikTok UGC Ad Creative Brief Generator, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Give the creator the product to try and let them use their own words. Require a clear ad disclosure and agree usage rights in writing."
     }
   },
   {
@@ -3633,7 +3633,7 @@
       "Outreach"
     ],
     "guide": {
-      "pro_tips": "For B2B Cold Email Hyper-Personalization Framework, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "pro_tips": "Choose a trigger you can link to, such as a new hire or launch. Stop following up after a no and include an easy way to opt out."
     }
   },
   {
@@ -3649,7 +3649,7 @@
       "Marketing"
     ],
     "guide": {
-      "pro_tips": "For SaaS Lifecycle Email Onboarding & Retention Drip, personalize the opening with a verified detail, keep one clear offer, and make the reply request easy to answer in a single sentence."
+      "pro_tips": "Send later emails based on what the user has done, not only the day number. Skip the setup reminder for people who already finished."
     }
   },
   {
@@ -3681,7 +3681,7 @@
       "Marketing"
     ],
     "guide": {
-      "pro_tips": "For Landing Page CRO Heatmap & Conversion Audit, test distinct hooks against the same audience and offer; keep claims evidence-based and judge variants using conversion data rather than clicks alone."
+      "pro_tips": "Paste the page text and describe what a phone shows before scrolling. Fix the clearest problem first and compare sign-ups before and after."
     }
   },
   {
@@ -3713,7 +3713,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Solo-Founder Micro-SaaS Financial & Runway Model, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Include payment fees, hosting and your own living costs. Run one case where growth is half of what you hope."
     }
   },
   {
@@ -3729,7 +3729,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For AI Automation Agency Workflow Pitch Deck, distinguish a prospect's confirmed needs from assumptions; tailor the offer to one business problem and make the proposed next step low-pressure."
+      "pro_tips": "Show one workflow from the client's own day instead of a feature list. State setup cost, running cost and what a human still has to handle."
     }
   },
   {
@@ -3745,7 +3745,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For SaaS Lifetime Deal (LTD) Profitability & Risk Analyst, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Model heavy users, not only the average, because lifetime costs never stop. Cap usage in the offer terms before selling."
     }
   },
   {
@@ -3761,7 +3761,7 @@
       "Business"
     ],
     "guide": {
-      "pro_tips": "For Founder Eisenhower Matrix Weekly Priority Planner, provide the period, currency, and source of each figure; ask for assumptions to be shown separately and test a downside scenario before deciding."
+      "pro_tips": "Write a deadline and effort estimate next to each task. Move no more than three items into Do First for the week."
     }
   },
   {
