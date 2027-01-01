@@ -166,7 +166,9 @@ function main() {
   fs.rmSync(OUT, {recursive:true, force:true});
   fs.mkdirSync(OUT, {recursive:true});
   for (const name of fs.readdirSync(ROOT)) {
-    if (['.git','node_modules','dist','.vercel','public','promptverse-ai.zip','README-CMS.md'].includes(name)) continue;
+    // Source and config files stay in the repo and are not published.
+    if (['.git','.github','.gitignore','.pages.yml','node_modules','dist','.vercel','public','promptverse-ai.zip','README-CMS.md',
+         'App.jsx','ProtectedRoute.jsx','src','scripts','content','package.json','package-lock.json','vercel.json'].includes(name)) continue;
     fs.cpSync(path.join(ROOT,name), path.join(OUT,name), {recursive:true});
   }
 

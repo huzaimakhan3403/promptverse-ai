@@ -47,6 +47,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Target role: Customer Support Lead. Bullet: \"Answered customer emails and helped new staff.\" Advert asks for coaching, ticket triage and reporting.",
+      "expected_output": "Rewritten bullets that lead with coaching and triage. Any number not in your notes should show as a blank to fill, not a guess.",
       "pro_tips": "Paste the job advert along with your bullets, and ask which requirements your experience does not cover. Delete any number you cannot back up."
     }
   },
@@ -80,6 +82,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Service: monthly bookkeeping. Prospect: owner of a two-branch bakery. Pain point: receipts pile up until tax season.",
+      "expected_output": "A subject line and four sentences that mention the receipts problem and ask for a 15-minute call, with no pressure tactics.",
       "pro_tips": "Replace the guessed pain point with something visible, such as a job post or a recent announcement. Send a test to yourself to check how it looks on mobile."
     }
   },
@@ -95,6 +99,8 @@
       "Debugging"
     ],
     "guide": {
+      "example_input": "A Python function that sums order totals but crashes when the list contains an order with no \"price\" key.",
+      "expected_output": "The failing line named, a corrected function with a clear choice for missing prices, and two test cases that show the fix.",
       "pro_tips": "Paste the full error message and say what the code should do. Run the fix against the input that failed before and one empty input."
     },
     "sample": {
@@ -162,6 +168,8 @@
       "Photography"
     ],
     "guide": {
+      "example_input": "Person: a woman with a red umbrella. Location: old city bazaar lane. Time: just after rain at dusk.",
+      "expected_output": "A wide frame where the umbrella is a small point of colour, wet ground reflecting shop lights and lines leading toward her.",
       "pro_tips": "Name one place and time of day. If the person looks too large, ask for a wider shot."
     }
   },
@@ -177,6 +185,8 @@
       "Clean Code"
     ],
     "guide": {
+      "example_input": "Language: Node.js with Express. Code: a route that builds an SQL string from req.query.id. Data at risk: customer addresses.",
+      "expected_output": "Injection listed first as high severity, the exact line, a parameterised query and a request you can send to confirm it is closed.",
       "pro_tips": "Remove passwords and keys before pasting code. Recheck each fix, because a review can miss problems."
     }
   },
@@ -192,6 +202,8 @@
       "Performance"
     ],
     "guide": {
+      "example_input": "PostgreSQL. Goal: last 30 days of revenue per product. Tables: orders(id, created_at), items(order_id, product_id, qty, price).",
+      "expected_output": "A grouped query with a date filter, one or two suggested indexes with reasons and a note to compare EXPLAIN ANALYZE before and after.",
       "pro_tips": "Name the database engine, table sizes and columns. Run EXPLAIN ANALYZE on a copy before adding the suggested index."
     },
     "sample": {
@@ -214,6 +226,8 @@
       "Frontend"
     ],
     "guide": {
+      "example_input": "Component: pricing card with plan name, price, three features and a button, highlighted when \"popular\" is true.",
+      "expected_output": "One React component with typed props, dark mode classes, visible focus styles and a short usage snippet.",
       "pro_tips": "Give sample data with a very long name and an empty list. Check the component at 360px width and in both colour modes."
     }
   },
@@ -312,6 +326,8 @@
       "Traffic"
     ],
     "guide": {
+      "example_input": "Niche: container gardening for small apartment balconies.",
+      "expected_output": "A pillar page title and ten supporting posts, each with search intent and what it links to. Check demand in a keyword tool before writing.",
       "pro_tips": "Search a few of the suggested titles and merge any that return the same kind of results. Publish the pillar page and link each new post to it."
     }
   },
@@ -327,6 +343,8 @@
       "Studio"
     ],
     "guide": {
+      "example_input": "Product: a matte green ceramic coffee grinder with a brass handle.",
+      "expected_output": "A centred product on dark slate with rim light separating its edge from the background. Compare handle and logo shape with the real item.",
       "pro_tips": "Name the material, colour and size of the product. If it must match your real item exactly, photograph it, since generators change small details."
     }
   },
@@ -343,6 +361,7 @@
     ],
     "guide": {
       "example_input": "3D isometric icon of a skilled craftsperson working in a bright, carefully composed studio, frosted glassmorphism texture with vibrant indigo and neon cyan gradient accents, soft ambient occlusion shadows, floating over a clean dark slate background, Cinema 4D, Octane render, minimalist UI asset --ar 1:1 --v 6.0",
+      "expected_output": "A rounded app-style icon with glassy depth and soft shadows. Check that it still reads at small size.",
       "pro_tips": "Keep to one object with a bold outline. Shrink the icon to 48 pixels; if you cannot tell what it is, simplify it."
     }
   },
@@ -358,6 +377,8 @@
       "Monetization"
     ],
     "guide": {
+      "example_input": "Product: invoice reminder tool. Market: freelancers and agencies under five people.",
+      "expected_output": "Three tiers with limits tied to invoices sent, prices with stated assumptions and a list of what to validate with real users.",
       "pro_tips": "Enter your cost per active user, so free limits do not lose money. Ask a few likely buyers about the prices before building the tiers."
     }
   },
@@ -373,6 +394,8 @@
       "Lean Canvas"
     ],
     "guide": {
+      "example_input": "Idea: a subscription that delivers prepared sabzi boxes to working families in one city.",
+      "expected_output": "All the canvas blocks filled briefly, with the riskiest assumptions marked and a cheap test for each.",
       "pro_tips": "Label every box as known or guessed. Pick the guess that would sink the idea if wrong and test it first."
     }
   },
@@ -388,6 +411,8 @@
       "Job Search"
     ],
     "guide": {
+      "example_input": "Bullets: \"Maintained product sheets\", \"Handled returns\". Role: e-commerce operations assistant.",
+      "expected_output": "Questions asking for volumes and error rates first, then action-plus-result bullets using only your answers.",
       "pro_tips": "Keep your own list of numbers beside the result and delete any figure you cannot explain in an interview."
     }
   },
@@ -403,6 +428,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Job title: junior data analyst. Interview focus: SQL and explaining findings to non-technical staff.",
+      "expected_output": "A single question, then after your reply a score out of 10, what was missing in Situation, Task, Action or Result, and the next question.",
       "pro_tips": "Answer aloud or type without notes before reading feedback. Note the weakest part of each answer and retry that question a few days later."
     }
   },
@@ -418,6 +445,8 @@
       "Types"
     ],
     "guide": {
+      "example_input": "{\"id\": 7, \"name\": \"Sana\", \"address\": {\"city\": \"Multan\"}, \"tags\": []} with a note that address is sometimes absent.",
+      "expected_output": "Named interfaces for the user and address, address marked optional and an explicit element type for the empty tags array.",
       "pro_tips": "For TypeScript Type Definition Generator, state the language version and input/output contract; add tests for empty, malformed, and boundary inputs before measuring performance."
     },
     "sample": {
@@ -440,6 +469,8 @@
       "Coding"
     ],
     "guide": {
+      "example_input": "Node 22 API, started with node server.js, built with npm run build, listening on port 3000.",
+      "expected_output": "A multi-stage Dockerfile with a non-root user, a .dockerignore and the commands to build, run and check image size.",
       "pro_tips": "Build the image and run it locally, then confirm the process is not running as root."
     }
   },
@@ -455,6 +486,8 @@
       "Backend"
     ],
     "guide": {
+      "example_input": "POST /bookings, bearer token auth, body with date and seats, 201 on success and 409 when the slot is full.",
+      "expected_output": "Valid OpenAPI YAML with request and error schemas plus a curl example. Paste it into an OpenAPI viewer to catch mistakes.",
       "pro_tips": "Validate the YAML in an OpenAPI editor and compare it with a real response from your API."
     }
   },
@@ -470,6 +503,8 @@
       "Coding"
     ],
     "guide": {
+      "example_input": "A Vitest target: applyDiscount(total, code) that accepts SAVE10 and rejects negative totals.",
+      "expected_output": "Named tests for the valid code, unknown code, zero, negative and missing input, runnable as one file.",
       "pro_tips": "Give the function's real rules, not only its code, or the tests may simply confirm existing bugs. Break the code on purpose once to see a test fail."
     },
     "sample": {
@@ -492,6 +527,8 @@
       "UI"
     ],
     "guide": {
+      "example_input": "A card that lifts slightly and gains a soft shadow on hover, without moving for reduced-motion users.",
+      "expected_output": "HTML with Tailwind transition classes, a motion-reduce variant and a note on how to change the timing.",
       "pro_tips": "Ask for transform and opacity animations, which usually run smoothly. Add a motion-reduce variant for people who turn animations off."
     }
   },
@@ -619,6 +656,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Offer: split AC servicing. Keyword: \"ac service near me\". Page says: visit charge stated, same-week booking. Area: Rawalpindi.",
+      "expected_output": "Headlines and descriptions within Google's character limits that claim only what the page says. Count characters before uploading.",
       "pro_tips": "Count characters in Google Ads itself and read its advertising policies before publishing."
     }
   },
@@ -634,6 +673,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Brand: handmade leather wallets. Creator: a desk-setup reviewer whose wallet-free pocket video you watched. Offer: free wallet plus a stated fee.",
+      "expected_output": "A short message that opens with a true detail from their video, states payment and deadline plainly and makes declining easy.",
       "pro_tips": "Watch the creator's content first. A specific, honest opening matters more than a long pitch."
     }
   },
@@ -649,6 +690,8 @@
       "Environment"
     ],
     "guide": {
+      "example_input": "Keep the Neo-Tokyo street but add a lone food cart with warm light in the foreground.",
+      "expected_output": "A rainy neon street with layered depth. Check signs for garbled lettering and reflections that do not match their source.",
       "pro_tips": "Give the viewer one path through the scene, such as a lit street. Check that sign lettering and flying vehicles do not look broken."
     }
   },
@@ -664,6 +707,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Startup name: Kite. Symbol: a paper kite formed from three triangles. Colours: navy and orange.",
+      "expected_output": "A simple flat mark that reads at small size. Redraw the chosen one as a vector and run a trademark search before use.",
       "pro_tips": "Ask for two or three flat colours and test the mark at favicon size. Redraw it as a vector and search for similar logos before using it."
     }
   },
@@ -679,6 +724,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Replace the elf with a hooded lantern keeper standing on a broken stone bridge.",
+      "expected_output": "A painterly character with moonlit fog and armour detail. Inspect hands, bow strings and weapon shapes for errors.",
       "pro_tips": "Pick one light source to lead, such as the bow or the moon, so the armour details stay readable. Check the fingers on the bow hand."
     }
   },
@@ -694,6 +741,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Room: small study with one arched window, oak desk, sage armchair and a full bookshelf.",
+      "expected_output": "A believable, sunlit interior for mood boards. Furniture sizes are illustrative, so measure before buying anything.",
       "pro_tips": "State room size and which wall has the windows. Check chair legs and door frames, and do not present the image as a finished project."
     }
   },
@@ -709,6 +758,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Industry: cold-chain logistics for small dairy farms, raising a seed round.",
+      "expected_output": "Ten slide outlines with the evidence each needs. Gaps such as traction or market figures are for you to fill from real sources.",
       "pro_tips": "Put a source beside each market figure, and leave traction blank rather than inventing it. Investors will ask how you calculated market size."
     }
   },
@@ -724,6 +775,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Product: a billing app for neighbourhood pharmacies.",
+      "expected_output": "A persona with daily frustrations, objections and buying triggers, labelled as assumptions to test in a few owner interviews.",
       "pro_tips": "Treat the persona as a guess until five real customers have confirmed it. Use their own words for pains and objections."
     }
   },
@@ -739,6 +792,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Team: support, 4 people. Baseline: first reply in 9 hours. Period: Q2, priority is faster replies.",
+      "expected_output": "Up to three objectives with starting and target numbers, an owner for each and one risk to review monthly.",
       "pro_tips": "If a key result has no current number, spend the first week measuring it."
     }
   },
@@ -754,6 +809,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Facts: online orders were down for five hours on Tuesday; no payment data involved as far as checks show; refunds started.",
+      "expected_output": "A plain statement that separates confirmed facts from open questions, with apology, actions and a contact. Have it approved before release.",
       "pro_tips": "Publish only confirmed facts and give a time for the next update."
     }
   },
@@ -769,6 +826,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Job title: digital marketer, 3 years, skills: Meta ads, Google Ads, reporting.",
+      "expected_output": "Headline options and an About section in first person. Delete any achievement you could not defend in an interview.",
       "pro_tips": "LinkedIn shows only the first few lines of About before \"see more\", so put your strongest point there. Read the headline aloud to catch buzzwords."
     }
   },
@@ -784,6 +843,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Current: data entry operator, 2 years. Target: junior data analyst. Hours: 8 a week. Budget: small.",
+      "expected_output": "A skills gap table, a month-by-month learning order and two portfolio projects that use public datasets.",
       "pro_tips": "Use recent job adverts from your own market, not general assumptions about the role."
     }
   },
@@ -799,6 +860,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Wins: cut listing errors by adding a checklist, trained two joiners, took over weekly reporting. Target: team lead.",
+      "expected_output": "A one-page case grouped by business impact, with blanks where figures are needed and a clear request at the end.",
       "pro_tips": "For Performance Review & Promotion Request, turn broad ambitions into dated milestones and observable evidence of progress; prioritise skills that appear repeatedly in relevant job postings."
     }
   },
@@ -814,6 +877,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Company: a logistics software firm. Their person wrote a post about moving from spreadsheets to dashboards.",
+      "expected_output": "A message of a few lines that cites the post, asks for 15 minutes and does not ask for a job.",
       "pro_tips": "Mention one specific thing of theirs you read or saw. Keep the message short enough to read on a phone, and do not ask for a job in it."
     }
   },
@@ -849,6 +914,8 @@
       "Coding"
     ],
     "guide": {
+      "example_input": "Stack: Next.js, TypeScript, Tailwind, Supabase.",
+      "expected_output": "A concise rules file covering folders, naming, data access and tests. Remove any rule your team does not actually follow.",
       "pro_tips": "Keep only rules the assistant would otherwise get wrong, and give a short correct example for each. Delete rules your linter already enforces."
     }
   },
@@ -865,6 +932,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "App idea: a tool where tutors log lessons and parents see fees due.",
+      "expected_output": "Six ordered prompts from schema and login to screens and deployment, each ending with what to test before the next.",
       "pro_tips": "Run and commit each build step before pasting the next prompt. Ask the tool to explain any database rule you do not understand."
     }
   },
@@ -881,6 +950,8 @@
       "Backend"
     ],
     "guide": {
+      "example_input": "Feature: visitors submit a review with a name, rating from 1 to 5 and a short comment.",
+      "expected_output": "A Zod schema, a server action that validates on the server and a form that shows pending and error states.",
       "pro_tips": "Test the Server Action with invalid input and while signed out. Client-side validation can be skipped, so the server must check again."
     }
   },
@@ -916,6 +987,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Documents: about 300 pages of product manuals with tables and part numbers.",
+      "expected_output": "A retrieval design with chunking choices, hybrid search for part numbers, citation rules and a small question set for evaluation.",
       "pro_tips": "Write ten real questions with known answers first. Change one setting at a time, such as chunk size, and count how often the right passage is retrieved."
     }
   },
@@ -932,6 +1005,8 @@
       "Node.js"
     ],
     "guide": {
+      "example_input": "Node and Express. Plans: Basic unlocks exports, Pro adds team seats. Subscriptions stored in PostgreSQL.",
+      "expected_output": "A webhook handler with signature verification, duplicate-event protection and handling for cancel and failed payment. Test with the Stripe CLI.",
       "pro_tips": "Send the same test event twice and confirm the second one changes nothing."
     }
   },
@@ -947,6 +1022,8 @@
       "DevOps"
     ],
     "guide": {
+      "example_input": "Node repository using npm test and tsc, deploying from main.",
+      "expected_output": "A workflow file with separate check and deploy jobs, pinned actions and secrets referenced by name only.",
       "pro_tips": "Protect the main branch and store tokens as repository secrets. Trigger a failing test on purpose to confirm deployment stops."
     }
   },
@@ -962,6 +1039,8 @@
       "Web Dev"
     ],
     "guide": {
+      "example_input": "Extension: counts words in the text you select on any page.",
+      "expected_output": "Four small files with minimal permissions and steps to load it unpacked in Chrome for testing.",
       "pro_tips": "Request only the permissions the feature needs. Load it through Developer mode on the extensions page and read errors in the service worker console."
     }
   },
@@ -978,6 +1057,8 @@
       "Utilities"
     ],
     "guide": {
+      "example_input": "Match Pakistani mobile numbers written as 03XX-XXXXXXX or +92 3XX XXXXXXX.",
+      "expected_output": "A pattern with each part explained and lists of strings that should and should not match. Run both lists yourself.",
       "pro_tips": "List real strings that must match and must not match. Run them all in your own language, and test a long input for slow backtracking."
     },
     "sample": {
@@ -1038,6 +1119,8 @@
       "Copywriting"
     ],
     "guide": {
+      "example_input": "Draft: a stiff 200-word email to a landlord about a leaking pipe. Sample: a casual message you wrote to a colleague.",
+      "expected_output": "A shorter version in your own tone that keeps every date and fact, with a list of what was cut.",
       "pro_tips": "Your own writing sample makes the biggest difference. Read the result aloud before using it."
     }
   },
@@ -1053,6 +1136,8 @@
       "Documentary"
     ],
     "guide": {
+      "example_input": "Topic: why city streets flood after short rain. Sources: two news reports and a drainage authority page. Length: 6 minutes.",
+      "expected_output": "A sectioned script where claims point to a source, visuals are suggested and unsupported points are flagged.",
       "pro_tips": "Open each source yourself and check names, dates and quotes before recording."
     }
   },
@@ -1068,6 +1153,8 @@
       "Writing"
     ],
     "guide": {
+      "example_input": "Notes: rebuilt a clinic's booking form. Metrics: missed appointments over two months before and after. Permission: no patient or clinic name.",
+      "expected_output": "A problem, approach, work and results write-up with anonymised details and stated limits on what the numbers prove.",
       "pro_tips": "Get written permission before naming a client or publishing their figures."
     }
   },
@@ -1083,6 +1170,8 @@
       "Creator"
     ],
     "guide": {
+      "example_input": "Skill: keeping clean customer records in Excel. Audience: new office assistants.",
+      "expected_output": "Five modules with lessons, a practice sheet exercise for each and one final task that shows the skill.",
       "pro_tips": "Define what a learner can do after each module. Try lesson one on a beginner and time the exercise before writing the rest."
     }
   },
@@ -1098,6 +1187,8 @@
       "Writing"
     ],
     "guide": {
+      "example_input": "Idea: saving a prompt with its best output makes the next job faster.",
+      "expected_output": "About 120 words in three labelled moves: observation, takeaway and closing line, ready to edit in your voice.",
       "pro_tips": "Check the word count and read it once aloud. Keep a list of past ideas so you do not repeat yourself."
     }
   },
@@ -1114,6 +1205,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Product: TidyCSV, which cleans duplicate rows in the browser.",
+      "expected_output": "A tagline within 60 characters, short description, screenshot headlines and a maker comment. No requests for upvotes.",
       "pro_tips": "Check Product Hunt's current limits and launch rules. Ask for feedback rather than upvotes, and have answers ready for price and privacy questions."
     }
   },
@@ -1129,6 +1222,8 @@
       "Lead Magnet"
     ],
     "guide": {
+      "example_input": "Niche: home bakers selling through social media.",
+      "expected_output": "Five tool ideas such as a recipe cost calculator, each with who searches for it, build effort and how it leads to your offer.",
       "pro_tips": "Keep the tool focused on one task and make the result genuinely useful without requiring an email address. Test it with people in the intended audience, check mobile usability, and explain any assumptions behind its calculations."
     }
   },
@@ -1145,6 +1240,8 @@
       "Ecommerce"
     ],
     "guide": {
+      "example_input": "Product: a habit tracker app with a one-tap check-in.",
+      "expected_output": "A timed script with hook, screen demo and ending. Present it as an ad and let the speaker share only a real experience.",
       "pro_tips": "Read the script aloud with a timer. If the speaker did not really use the product, do not present it as a personal experience."
     }
   },
@@ -1160,6 +1257,8 @@
       "Community"
     ],
     "guide": {
+      "example_input": "Subreddit: r/smallbusiness. Topic: what went wrong while tracking stock in spreadsheets. Tool: your stock template.",
+      "expected_output": "A useful post that stands without the link and states your connection to the tool. Read the subreddit rules first.",
       "pro_tips": "Read the subreddit's self-promotion rules first. Say plainly that the tool is yours, and write a post that is useful even without the link."
     }
   },
@@ -1175,6 +1274,8 @@
       "Growth"
     ],
     "guide": {
+      "example_input": "Product: 25 dollar template pack. Profit per sale: 20. Partners: Excel tutorial creators.",
+      "expected_output": "A commission with the arithmetic shown, partner terms, a welcome note and rules against misleading promotion.",
       "pro_tips": "Work out the profit on one referred sale before announcing a commission."
     }
   },
@@ -1192,6 +1293,7 @@
     ],
     "guide": {
       "example_input": "Candid 35mm street photograph of a skilled craftsperson working in a bright, carefully composed studio, natural afternoon golden hour light, Leica M11, 50mm Summilux f/1.4, subtle film grain, authentic candid expression, unposed, natural skin imperfections, zero studio lighting --ar 3:2 --style raw",
+      "expected_output": "A natural-looking candid frame with warm side light and grain. Inspect hands, faces and background lettering.",
       "pro_tips": "Ask for natural skin and an unposed moment, and name a lens only once. Check background faces and shop signs for distortion."
     }
   },
@@ -1208,6 +1310,8 @@
       "Mockup"
     ],
     "guide": {
+      "example_input": "Dashboard for a clinic booking product with today's appointments, no-shows and revenue cards.",
+      "expected_output": "A bento-style concept image for direction only. Text and charts in it will need rebuilding in real design files.",
       "pro_tips": "Give the screen's purpose and real card titles. Use it as layout inspiration and rebuild the text and charts in code."
     }
   },
@@ -1223,6 +1327,8 @@
       "Product Photo"
     ],
     "guide": {
+      "example_input": "Items: brass compass, folded map, film camera, olive green notebook.",
+      "expected_output": "A tidy overhead composition with soft window shadows. Check that every object has a plausible shape.",
       "pro_tips": "List no more than five items and say which is the hero. Count them in the result and check watch faces and pen nibs."
     }
   },
@@ -1239,6 +1345,8 @@
       "Art"
     ],
     "guide": {
+      "example_input": "Scene: two school friends sharing headphones on a rooftop as evening trains pass below.",
+      "expected_output": "A luminous anime-style key visual with large clouds and warm light. Avoid asking for existing characters.",
       "pro_tips": "Say where the character stands and where light comes from. Ask for an original style description if you will use the art commercially."
     }
   },
@@ -1254,6 +1362,8 @@
       "Branding"
     ],
     "guide": {
+      "example_input": "Mascot: a round paper-plane courier with a small satchel, teal and coral.",
+      "expected_output": "Front, side and three-quarter views. Compare proportions across views and redraw mismatches before reuse.",
       "pro_tips": "Generate all three views in one image so proportions match. Compare the eyes, colours and accessories across views and regenerate if any differ."
     }
   },
@@ -1269,6 +1379,8 @@
       "Branding"
     ],
     "guide": {
+      "example_input": "Box colour: deep forest green, with a simple circle emblem.",
+      "expected_output": "A calm packaging mock-up for presentations. Real print results depend on your material and printer.",
       "pro_tips": "Leave the box face plain and place your real logo on it in an editor. Check that edges and shadows follow one light direction."
     }
   },
@@ -1284,6 +1396,8 @@
       "Creator"
     ],
     "guide": {
+      "example_input": "Keep the dark server room but switch the accent lights to green and leave the left side empty.",
+      "expected_output": "A background with clear space for a headline. Add the text yourself in an editor so spelling stays correct.",
       "pro_tips": "Say which side your face or text will take and keep it dark and plain. View it at phone thumbnail size before uploading."
     }
   },
@@ -1302,6 +1416,7 @@
     ],
     "guide": {
       "example_input": "Cinematic wide-angle film still of an electric car driving through a misty mountain road, dynamic motion blur on wheels, wet asphalt reflections, IMAX 70mm anamorphic lens, teal and orange color grading, film grain --ar 16:9 --v 6.0 --style raw",
+      "expected_output": "A wide still with motion blur and wet reflections that you can use as a first frame in a video tool.",
       "pro_tips": "Describe one camera move and one action. Look at the still before animating it, since errors grow once it moves."
     }
   },
@@ -1318,6 +1433,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Idea: automatic follow-up reminders for tailors when stitching orders are ready.",
+      "expected_output": "Four scores with reasons, narrower niches and a one-week test such as talking to ten tailors.",
       "pro_tips": "Treat the scores as discussion points, not proof. Ask what evidence would change each score, then collect it from real potential users."
     }
   },
@@ -1352,6 +1469,8 @@
       "Productivity"
     ],
     "guide": {
+      "example_input": "Notes: download orders, check address, print label, mark sheet. Role: dispatch assistant. Tools: Shopify, Google Sheets.",
+      "expected_output": "Numbered single-action steps with expected results and what to do when an address is incomplete.",
       "pro_tips": "Ask someone who has never done the task to follow the steps, and fix where they stop."
     }
   },
@@ -1367,6 +1486,8 @@
       "Agency"
     ],
     "guide": {
+      "example_input": "Client: a dental clinic losing enquiries in chat apps. Work: one booking page and a tracking sheet. Timeline: 3 weeks.",
+      "expected_output": "A proposal with problem, deliverables, exclusions, payment terms and next step, using only the price you gave.",
       "pro_tips": "Write down what is not included. It prevents most arguments about scope."
     }
   },
@@ -1382,6 +1503,8 @@
       "Startup"
     ],
     "guide": {
+      "example_input": "Price 20 dollars a month, margin 80 percent, churn 5 percent, CAC 120 dollars.",
+      "expected_output": "LTV of 320, a ratio of about 2.7 and payback of 7.5 months, with the formulas shown and the churn assumption questioned.",
       "pro_tips": "Keep churn and margin as monthly values in the same currency. Check the arithmetic in a spreadsheet and try double the churn."
     }
   },
@@ -1397,6 +1520,8 @@
       "SaaS"
     ],
     "guide": {
+      "example_input": "Product: a meal planning app with a monthly plan.",
+      "expected_output": "A three-screen flow with five reasons and matching offers, where the cancel button stays easy to find.",
       "pro_tips": "Make cancellation straightforward and ask for feedback without obstructing the user's choice. Offer a relevant alternative only when appropriate, explain its terms clearly, and honour the customer's decision and applicable cancellation rules."
     }
   },
@@ -1412,6 +1537,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Clause: \"This agreement renews for one year unless cancelled 90 days before expiry. All deliverables belong to the Provider.\"",
+      "expected_output": "The renewal window and ownership terms explained in plain words with questions to raise. A lawyer should review anything important.",
       "pro_tips": "For Vendor & Software Contract Red-Flag Reviewer, treat the output as a working draft rather than legal advice; check obligations, dates, fees, and local requirements with a qualified reviewer."
     }
   },
@@ -1427,6 +1554,8 @@
       "Sales"
     ],
     "guide": {
+      "example_input": "Product: a set of 12 Excel invoice templates for small shops.",
+      "expected_output": "Headline, who it suits, contents list and objection answers. Testimonials are left out unless you have real ones.",
       "pro_tips": "State file format, size and refund terms clearly. Answer objections with what the product really contains and leave out invented buyer quotes."
     }
   },
@@ -1443,6 +1572,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Job title: data entry clerk.",
+      "expected_output": "Tasks likely to be automated, skills worth building and a 60-day plan. Treat salary or market claims as things to verify.",
       "pro_tips": "Compare the list of at-risk tasks with what you do each week. Pick one skill and finish a small proof project before adding another."
     }
   },
@@ -1476,6 +1607,8 @@
       "Engineering"
     ],
     "guide": {
+      "example_input": "Level: mid. Topic preference: anything involving queues and retries.",
+      "expected_output": "One design problem, then staged follow-up questions that wait for your answers, ending with strengths and gaps.",
       "pro_tips": "State traffic numbers and ask clarifying questions before drawing anything. Explain one trade-off for each major choice."
     }
   },
@@ -1491,6 +1624,8 @@
       "Job Search"
     ],
     "guide": {
+      "example_input": "Advert: asks for written communication and CRM upkeep. Experience: handled a shared inbox and cleaned a contact list. Time zone: UTC+5.",
+      "expected_output": "A short letter matching two requirements to your real examples and stating overlap hours honestly.",
       "pro_tips": "Read the advert again and delete any sentence that would fit every company."
     }
   },
@@ -1506,6 +1641,8 @@
       "Leadership"
     ],
     "guide": {
+      "example_input": "Job title: marketing executive. Company type: ten-person online retailer.",
+      "expected_output": "A three-phase plan with learning goals, small early wins and check-in questions to agree with your manager.",
       "pro_tips": "Show the plan to your manager in the first week and change it to match their priorities. Keep one visible quick win for each month."
     }
   },
@@ -1521,6 +1658,8 @@
       "Personal Brand"
     ],
     "guide": {
+      "example_input": "Topic: what we learned moving from paper to spreadsheets. Audience: small shop owners.",
+      "expected_output": "A timed outline with a story opening, three takeaways with demos and a closing action.",
       "pro_tips": "Rehearse with a timer and prepare a screenshot in case the live demo fails. Open with something that really happened to you."
     }
   },
@@ -1536,6 +1675,8 @@
       "Leadership"
     ],
     "guide": {
+      "example_input": "Situation: a client wants a full redesign by Monday, requested on Friday evening.",
+      "expected_output": "Three scripts from soft to firm, each offering a realistic alternative date or smaller scope.",
       "pro_tips": "Write the facts and dates first, then pick the script closest to your style. Offer an alternative along with the no."
     }
   },
@@ -1552,6 +1693,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Role: freelance web developer. Goal: local business clients.",
+      "expected_output": "Four content pillars and 30 short post ideas, including weeks with lighter effort so the plan is sustainable.",
       "pro_tips": "Plan only as many posts as you can write. Share lessons from real work and remove client details unless you have permission."
     }
   },
@@ -1568,6 +1711,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "A server action deleteInvoice(id) that does not check who owns the invoice.",
+      "expected_output": "The missing ownership check identified as the main risk, corrected code and a test using a second account.",
       "pro_tips": "Paste the action with the code that checks the session. Try the request as a different user to confirm they cannot read another person's record."
     }
   },
@@ -1583,6 +1728,8 @@
       "CSS"
     ],
     "guide": {
+      "example_input": "Palette: ink blue and saffron. Fonts: Inter and Fraunces. One fade-up animation.",
+      "expected_output": "A CSS file with @theme tokens and keyframes plus sample classes. Check text contrast for both colours.",
       "pro_tips": "Define colours as named tokens and check text contrast for each pair. Confirm your project is on Tailwind v4, since v3 configuration differs."
     }
   },
@@ -1598,6 +1745,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Name: Bilal. Role: front-end developer learning Node. Projects: a budget tracker and a recipe site.",
+      "expected_output": "README markdown with short intro, stack and project links. Remove badges for tools you have not used.",
       "pro_tips": "Preview the README on GitHub in light and dark mode, and remove any stats card that fails to load. Pin the repositories you mention."
     }
   },
@@ -1632,6 +1781,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Task: weekly summary of customer complaints into a manager report.",
+      "expected_output": "Four stages with input and output format for each, validation between steps and what to do when one fails.",
       "pro_tips": "Run each step alone with a saved sample input before chaining them. Validate the output format between steps so one bad reply does not spread."
     }
   },
@@ -1648,6 +1799,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Stack: React, Vite, Tailwind, Node.",
+      "expected_output": "A short CLAUDE.md with commands, structure and conventions. Run each command once to confirm it is correct.",
       "pro_tips": "Include only what an agent cannot guess from the code: commands, unusual conventions and things not to touch. Run each listed command once."
     }
   },
@@ -1664,6 +1817,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Rough prompt: \"write email to customers about new timing, make it good\".",
+      "expected_output": "A tagged prompt with role, context, constraints and output format, plus questions for missing details such as the new hours.",
       "pro_tips": "Include one good and one bad example of the output you want. Run the old and new prompt on the same inputs to see whether the rewrite helped."
     }
   },
@@ -1680,6 +1835,8 @@
       "TypeScript"
     ],
     "guide": {
+      "example_input": "Protect /api/* at 60 requests a minute per visitor.",
+      "expected_output": "Middleware with headers and rate limiting, and a clear note that in-memory counters do not work reliably across edge regions.",
       "pro_tips": "In-memory counters are not shared between edge instances, so use a shared store for rate limits. Test on a preview deployment."
     }
   },
@@ -1696,6 +1853,8 @@
       "API"
     ],
     "guide": {
+      "example_input": "Service: store and list feedback messages.",
+      "expected_output": "A small modular project with typed models, async routes, structured logs and one test. Add authentication before exposing it.",
       "pro_tips": "Ask for one endpoint working end to end before adding more. Check the interactive docs page and make sure blocking calls are not inside async routes."
     }
   },
@@ -1712,6 +1871,8 @@
       "UI"
     ],
     "guide": {
+      "example_input": "A screenshot of a login card with logo, two fields and a button.",
+      "expected_output": "Semantic, responsive markup close to the design. Compare spacing side by side and swap in your own assets.",
       "pro_tips": "Attach a sharp screenshot and give the font and colour values if you know them. Compare side by side, then check the narrow layout the image does not show."
     }
   },
@@ -1728,6 +1889,8 @@
       "PostgreSQL"
     ],
     "guide": {
+      "example_input": "Features: a library app with members, books, copies and loans with due dates.",
+      "expected_output": "Related tables with indexes, soft delete and a migration. Check that one copy cannot be on two active loans.",
       "pro_tips": "List how records relate, for example whether an order can exist without a customer. Check soft-delete behaviour against unique constraints."
     }
   },
@@ -1744,6 +1907,8 @@
       "Frontend"
     ],
     "guide": {
+      "example_input": "A form with placeholder-only inputs, a clickable div used as a button and light grey text.",
+      "expected_output": "Each issue mapped to a WCAG point with corrected code. Then test with the keyboard only.",
       "pro_tips": "Automated scores miss many problems, so also tab through the page with a keyboard and try a screen reader on the main task."
     }
   },
@@ -1760,6 +1925,8 @@
       "AI Agents"
     ],
     "guide": {
+      "example_input": "Process: new website form entry goes to a sheet and sends the team a Slack message.",
+      "expected_output": "Node-by-node steps, sample payload, error path and duplicate protection, to test with dummy data first.",
       "pro_tips": "Say what should happen when an app is down or a field is empty. Run the workflow with dummy records before connecting live customer data."
     }
   },
@@ -1775,6 +1942,8 @@
       "Developer Tools"
     ],
     "guide": {
+      "example_input": "Situation: rebased my branch and two files show conflict markers; I have not pushed.",
+      "expected_output": "Safe commands in order with a backup branch first and what each does before you run it.",
       "pro_tips": "For Git Merge Conflict Resolver & History Cleaner, share the runtime, dependencies, and expected behaviour; request a minimal patch with tests, then review maintainability and security before merging."
     }
   },
@@ -1791,6 +1960,8 @@
       "Gemini"
     ],
     "guide": {
+      "example_input": "Fields: invoice number, date, total and currency from pasted email text.",
+      "expected_output": "A strict schema with described fields, an enum for currency and null allowed when a value is absent.",
       "pro_tips": "Test with text that lacks some fields and decide whether they should be null. Valid JSON can still hold wrong values, so check them in code."
     }
   },
@@ -1807,6 +1978,8 @@
       "Hooks"
     ],
     "guide": {
+      "example_input": "A component that fetches a product list inside useEffect and tracks loading and error with three useState calls.",
+      "expected_output": "A useProducts hook with request cancellation and types, plus the slimmer component that uses it.",
       "pro_tips": "Note the current behaviour before refactoring, including loading and error states. Compare both versions, especially when the component unmounts mid-request."
     }
   },
@@ -1823,6 +1996,8 @@
       "TypeScript"
     ],
     "guide": {
+      "example_input": "Flow: a visitor signs up, confirms a form message and lands on the dashboard.",
+      "expected_output": "A Playwright file using role and label locators with assertions at each step and test data you can replace.",
       "pro_tips": "Use test accounts and test payment keys. Run the suite several times in a row; a test that sometimes fails needs a better wait or locator."
     }
   },
@@ -1838,6 +2013,8 @@
       "Architecture"
     ],
     "guide": {
+      "example_input": "A 60-line function that reads a CSV, removes duplicates and emails a report.",
+      "expected_output": "A plain summary, the data path in order, side effects such as the email and places it could fail.",
       "pro_tips": "Include the files that call this code. Verify the explanation by adding a log or running a test before changing anything."
     }
   },
@@ -1854,6 +2031,8 @@
       "Automation"
     ],
     "guide": {
+      "example_input": "Task: nightly backup of one PostgreSQL database, keep 7 days.",
+      "expected_output": "A commented script with logging and a crontab line. Restore one backup to a test database before trusting it.",
       "pro_tips": "Run the script by hand on test files before scheduling it. Cron has a minimal environment, so use full paths and confirm that a backup restores."
     }
   },
@@ -1870,6 +2049,8 @@
       "Performance"
     ],
     "guide": {
+      "example_input": "Save a draft form locally and expire it after 24 hours.",
+      "expected_output": "A small typed module with expiry, fallback and quota errors handled. Keep passwords and tokens out of it.",
       "pro_tips": "Test with storage disabled, a full quota and two open tabs. Do not keep passwords or tokens in browser storage."
     }
   },
@@ -1886,6 +2067,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Paragraph: \"In today's fast-paced world, it is important to note that our service is not just a service, but a solution.\"",
+      "expected_output": "A direct rewrite with the filler removed and a note where a concrete fact is still needed.",
       "pro_tips": "Say which phrases and facts must stay. Read both versions side by side and undo any edit that changed your meaning."
     }
   },
@@ -1902,6 +2085,8 @@
       "Traffic"
     ],
     "guide": {
+      "example_input": "Niche: budget home networking.",
+      "expected_output": "Ten headline angles and three outlines. Discover traffic cannot be predicted, so keep each headline true to the article.",
       "pro_tips": "Reject headlines your article cannot fully answer. Discover traffic is not guaranteed, so write for your regular readers first."
     }
   },
@@ -1936,6 +2121,8 @@
       "Google"
     ],
     "guide": {
+      "example_input": "An article answering four questions about renewing a passport photo size.",
+      "expected_output": "Valid JSON-LD that repeats only what is visible on the page. Validate it; rich results are not guaranteed.",
       "pro_tips": "Mark up only questions and steps visible on the page. Validate the code, and note that valid schema does not guarantee a rich result."
     }
   },
@@ -1952,6 +2139,8 @@
       "Hooks"
     ],
     "guide": {
+      "example_input": "Topic: learning to say no as a freelancer.",
+      "expected_output": "Five different openings. The statistic angle should leave a placeholder until you have a source.",
       "pro_tips": "Pick an opening your essay can actually deliver on. Do not invent a personal story for the vulnerable angle."
     }
   },
@@ -1968,6 +2157,8 @@
       "Blogging"
     ],
     "guide": {
+      "example_input": "Product A: Google Sheets. Product B: Excel. User: a shop owner with two staff.",
+      "expected_output": "A verdict box, comparison table and who should pick which. Confirm current features and prices on official pages.",
       "pro_tips": "Verify prices and features on both official sites and date the comparison. Say whether you tested the products and disclose affiliate links."
     }
   },
@@ -1984,6 +2175,8 @@
       "Creator"
     ],
     "guide": {
+      "example_input": "Topic: running a home-based food business.",
+      "expected_output": "A 30-minute run-of-show with timings, questions, a transition line and a closing action.",
       "pro_tips": "Write the opening and closing word for word and keep the middle as bullet points. Mark one segment you can cut if time runs short."
     }
   },
@@ -2000,6 +2193,8 @@
       "Global"
     ],
     "guide": {
+      "example_input": "English: \"Fresh bread, baked while you sleep.\" Target: Urdu, casual.",
+      "expected_output": "Two or three natural Urdu options with a note on what each keeps. Ask a native reader to check the tone.",
       "pro_tips": "Say which country the readers are in, since wording differs. Have a native speaker check idioms, names and offers before publishing."
     }
   },
@@ -2041,6 +2236,8 @@
       "Creator"
     ],
     "guide": {
+      "example_input": "Niche: mobile photography tips.",
+      "expected_output": "Seven posts mixing polls, opinions and previews, none of which ask for artificial engagement.",
       "pro_tips": "Make each poll answerable in two seconds. Post one at a time and turn the most chosen option into your next video."
     }
   },
@@ -2057,6 +2254,8 @@
       "Students"
     ],
     "guide": {
+      "example_input": "Paste an abstract about whether short walking breaks affect afternoon concentration in office workers.",
+      "expected_output": "A brief with hypothesis, method, sample, findings and limits, marking anything the abstract does not state.",
       "pro_tips": "For Academic Research Paper Summarizer & Critique, separate source facts from interpretation and preserve important qualifications; compare the summary with the original material before sharing it."
     }
   },
@@ -2072,6 +2271,8 @@
       "Content Strategy"
     ],
     "guide": {
+      "example_input": "Brand: Chai Corner, a tea stall chain aimed at office workers.",
+      "expected_output": "Four personality traits with do and don't examples, sample captions and words to avoid.",
       "pro_tips": "Paste three examples of writing you like and one you dislike. Try the guide on a real email to see whether two people would write alike."
     }
   },
@@ -2087,6 +2288,8 @@
       "Learning"
     ],
     "guide": {
+      "example_input": "Give a book title and author you have read, plus your notes on the chapters.",
+      "expected_output": "A thesis, five ideas and a weekly action plan. Check claims against the book because summaries can misattribute.",
       "pro_tips": "Use this with a book you are reading, and check quotes and page numbers in your copy, since AI often misquotes books."
     }
   },
@@ -2103,6 +2306,8 @@
       "Media"
     ],
     "guide": {
+      "example_input": "News: a clinic booking app adds Urdu. Company: your business name.",
+      "expected_output": "Headline, dateline, body, boilerplate and contact, with quotes left blank for a real person to supply.",
       "pro_tips": "Use only approved quotes and confirmed dates. Send it to journalists who cover your topic, with a short personal note."
     }
   },
@@ -2136,6 +2341,8 @@
       "Copywriting"
     ],
     "guide": {
+      "example_input": "Topic: weekend discount on school uniforms at a local shop.",
+      "expected_output": "Three short messages with different angles, dates and terms. Send only to people who joined the channel.",
       "pro_tips": "Send only to people who joined your channel. Put the point in the first line, since previews cut off, and keep one link per message."
     }
   },
@@ -2171,6 +2378,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Product: a free invoice generator.",
+      "expected_output": "A day-by-day checklist of realistic channels with effort for each. The visitor target is a goal, not a promise.",
       "pro_tips": "Read each directory's rules and submit only where your product fits. Track visits per source so you can stop what brings nobody."
     }
   },
@@ -2187,6 +2396,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Offer: online spoken English class. Audience: adults in job search.",
+      "expected_output": "Four angles with hook, primary text, visual idea and what to measure, without claims about the viewer's personal situation.",
       "pro_tips": "Change one thing between variants, such as the hook. Use only real customer proof and check Meta's ad policies for your category."
     }
   },
@@ -2203,6 +2414,8 @@
       "Blogging"
     ],
     "guide": {
+      "example_input": "URL: your recipe page. Topic: 15-minute lunchbox ideas. Reader: parents.",
+      "expected_output": "Pin titles, descriptions, board names and image text options that match the page.",
       "pro_tips": "Check that the page delivers what the pin promises before you publish it."
     }
   },
@@ -2218,6 +2431,8 @@
       "Strategy"
     ],
     "guide": {
+      "example_input": "My product: a Urdu typing tutor. Competitors: two apps whose feature lists you paste.",
+      "expected_output": "A matrix from the supplied facts, clear unknowns and two positioning options.",
       "pro_tips": "For Competitor Gap & Positioning Matrix Analyzer, provide examples of approved brand language and words to avoid; review the result for consistency across channels and audience segments."
     }
   },
@@ -2234,6 +2449,8 @@
       "Retention"
     ],
     "guide": {
+      "example_input": "Product: an online course checkout abandoned at payment.",
+      "expected_output": "Three timed messages: help, answers to doubts and a final reminder, each with an unsubscribe line.",
       "pro_tips": "Stop the sequence as soon as the person buys. Offer a discount only if you will honour it, and include an unsubscribe link."
     }
   },
@@ -2268,6 +2485,8 @@
       "Site Structure"
     ],
     "guide": {
+      "example_input": "List six blog URLs with their titles about AI prompts and Excel.",
+      "expected_output": "A link map with anchor text suggestions and any orphan page called out.",
       "pro_tips": "Give real URLs with a one-line summary each. Use link text that describes the target page, and check that no page is left without a link to it."
     }
   },
@@ -2283,6 +2502,8 @@
       "Affiliates"
     ],
     "guide": {
+      "example_input": "Niche: desk accessories. Product: cable organisers. Share: 15 percent per sale.",
+      "expected_output": "An outreach script plus simple written terms, including how sales are tracked and disclosure of the deal.",
       "pro_tips": "Agree in writing how sales are counted and when the creator is paid."
     }
   },
@@ -2298,6 +2519,8 @@
       "App Marketing"
     ],
     "guide": {
+      "example_input": "App: a prayer-time reminder with offline use. Core function: local notifications.",
+      "expected_output": "Title and descriptions within store limits with natural keywords and screenshot captions.",
       "pro_tips": "For App Store (ASO) & Chrome Web Store Listing Optimizer, map each message to a real search intent and avoid repeating keywords unnaturally; check that the page delivers the promise made by its headline."
     }
   },
@@ -2314,6 +2537,8 @@
       "Product"
     ],
     "guide": {
+      "example_input": "Product: a prompt library website.",
+      "expected_output": "Five short questions including the \"how would you feel without it\" question and one open follow-up.",
       "pro_tips": "Ask about recent behaviour and specific alternatives rather than leading users toward praise. Keep questions neutral, avoid collecting unnecessary personal data, and interpret a small sample as directional feedback rather than proof of product-market fit."
     }
   },
@@ -2346,6 +2571,8 @@
       "Small Business"
     ],
     "guide": {
+      "example_input": "Business: a family bakery in Hyderabad offering custom cakes with one-day notice.",
+      "expected_output": "A description under 750 characters, suggested questions and answers and post ideas using only true details.",
       "pro_tips": "Use only services you really offer. Count the description's characters and check Google's current Business Profile rules on posts and questions."
     }
   },
@@ -2362,6 +2589,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Title: Excel for Shopkeepers. Audience: small retailers.",
+      "expected_output": "Headline, agenda, who should attend and confirmation message. Scarcity lines appear only if seats are really limited.",
       "pro_tips": "State date, time zone and replay policy next to the sign-up button. Promise only what 45 minutes can teach."
     }
   },
@@ -2377,6 +2606,8 @@
       "Social Selling"
     ],
     "guide": {
+      "example_input": "Resource: a free duplicate-check spreadsheet.",
+      "expected_output": "A post with a clear hook and how to get the file, plus a polite direct message template.",
       "pro_tips": "Make sure the resource is ready and you can reply to every comment. Check LinkedIn's rules before using any automation for messages."
     }
   },
@@ -2393,6 +2624,8 @@
       "Web"
     ],
     "guide": {
+      "example_input": "Website type: prompt library with long category pages, mostly mobile visitors.",
+      "expected_output": "Placement suggestions that keep ads away from copy buttons. Verify against current AdSense policy before applying.",
       "pro_tips": "Prioritize readable content and predictable page layout. Reserve space for ad slots, avoid placing ads where they can be mistaken for navigation or download controls, and check layout shifts and mobile usability after implementation."
     }
   },
@@ -2410,6 +2643,7 @@
     ],
     "guide": {
       "example_input": "High-fashion editorial portrait of a confident young architect in a charcoal suit, wearing tailored charcoal jacket with a simple white shirt, minimalist concrete architectural backdrop, controlled hard key light casting sculpted shadows, shot on medium format Hasselblad, 80mm lens, realistic skin pores and fabric texture, Vogue magazine aesthetic --ar 4:5 --v 6.0 --style raw",
+      "expected_output": "A magazine-style portrait with controlled light and a clean backdrop. Use an invented person or a consented photo.",
       "pro_tips": "Name the fabric and cut of the wardrobe, not only the colour. Avoid naming magazines or real models if the image is for commercial use."
     }
   },
@@ -2426,6 +2660,8 @@
       "Studio"
     ],
     "guide": {
+      "example_input": "Product: a white ceramic water bottle with a bamboo lid.",
+      "expected_output": "A clean catalogue-style shot with a soft contact shadow. Marketplace listings should still use photos of the real item.",
       "pro_tips": "Sample the background with a colour picker, because \"white\" often comes out grey. Check the marketplace's image rules before listing."
     }
   },
@@ -2443,6 +2679,7 @@
     ],
     "guide": {
       "example_input": "Breathtaking landscape photograph of a misty redwood forest at golden hour, warm sun rays piercing through morning fog, lone hiker standing on a ridge for scale, rich natural colors, shot on 16mm wide-angle lens, National Geographic style --ar 16:9 --v 6.0 --style raw",
+      "expected_output": "A layered forest view with sun rays and a small figure for scale, without claiming it shows a real place.",
       "pro_tips": "Include a small figure or tree for scale. If it shows a real place, label it AI-made so viewers do not take it for a photo."
     }
   },
@@ -2459,6 +2696,8 @@
       "SaaS"
     ],
     "guide": {
+      "example_input": "Concept: data privacy shown as a lock inside layered glass panels.",
+      "expected_output": "A wide, uncluttered illustration with room for a title and no readable text.",
       "pro_tips": "Say where the headline will sit and ask for that area to be empty. Reuse the same palette across posts so your blog looks consistent."
     }
   },
@@ -2475,6 +2714,7 @@
     ],
     "guide": {
       "example_input": "Editorial food photography of handmade mushroom ravioli with sage butter plated on a handmade dark ceramic dish, resting on a rustic dark oak table, soft directional window side lighting, subtle rising steam, fresh garnish details, shallow depth of field, 50mm f/2.0 lens, Bon Appetit magazine style --ar 4:5 --v 6.0 --style raw --no text",
+      "expected_output": "A close, warm food image for ideas. A menu or advert should show the dish you actually serve.",
       "pro_tips": "Describe the dish's actual ingredients. For a restaurant menu, use real photos so customers get what they see."
     }
   },
@@ -2492,6 +2732,7 @@
     ],
     "guide": {
       "example_input": "Epic fantasy book cover concept art of a skilled craftsperson working in a bright, carefully composed studio, dramatic chiaroscuro lighting, rich painterly textures, intricate architectural details, cinematic composition with top negative space for title --ar 2:3 --v 6.0",
+      "expected_output": "Painterly cover art with strong light and room to add a title yourself in an editor.",
       "pro_tips": "Leave space at the top and bottom for title and author name. Generate at your printer's required size and add lettering yourself."
     }
   },
@@ -2507,6 +2748,8 @@
       "Graphic Design"
     ],
     "guide": {
+      "example_input": "Niche: a neighbourhood plant nursery.",
+      "expected_output": "A grid with colour swatches, textures and sample applications to discuss before designing a logo.",
       "pro_tips": "Treat printed hex codes as unreliable and pick the colours yourself from the image. Test the chosen text and background pairs for contrast."
     }
   },
@@ -2523,6 +2766,8 @@
       "Poster"
     ],
     "guide": {
+      "example_input": "Subject: an elderly fisherman in profile, with sea waves inside the silhouette.",
+      "expected_output": "A clear outline filled with landscape on a plain ground. Regenerate if the face edge dissolves.",
       "pro_tips": "Keep the profile outline simple with a clear nose and chin, and ask for a plain background. Busy hair detail can blur the double exposure."
     }
   },
@@ -2539,6 +2784,8 @@
       "Film Still"
     ],
     "guide": {
+      "example_input": "Scene: a pastel post office counter with a clerk in a matching uniform.",
+      "expected_output": "A centred, symmetrical frame with a limited palette. Check for uneven details that break the symmetry.",
       "pro_tips": "Name the three colours and ask for a centred, front-facing view. Do not imply the image comes from a real film or director."
     }
   },
@@ -2556,6 +2803,7 @@
     ],
     "guide": {
       "example_input": "Extreme macro photography of matte black wireless headphones with a brushed-metal finish, razor-sharp focal plane, creamy bokeh background, dramatic rim light, 100mm macro lens, 8k scientific detail --ar 16:9 --v 6.0 --style raw",
+      "expected_output": "A very close view with a thin focus plane. Fine parts and logos may be invented, so compare with the real object.",
       "pro_tips": "Name the one detail that must be sharp and let the rest blur. Do not use generated nature images as scientific evidence."
     }
   },
@@ -2572,6 +2820,8 @@
       "Flux"
     ],
     "guide": {
+      "example_input": "Subject: cousins eating gola ganda at a night stall.",
+      "expected_output": "A flash-lit, grainy snapshot with warm colour. Use invented people or your own photos with permission.",
       "pro_tips": "Ask for slight blur and uneven flash so it does not look too clean. Label it AI-made if people could take it for a real memory."
     }
   },
@@ -2588,6 +2838,8 @@
       "Presentation"
     ],
     "guide": {
+      "example_input": "Show data flowing from phones through an API to a database and a dashboard.",
+      "expected_output": "An isometric illustration for mood, not an accurate diagram. Draw real architecture in a diagram tool.",
       "pro_tips": "Number the stages and keep them to about four. Add labels yourself, and check the arrows do not suggest a data flow your system lacks."
     }
   },
@@ -2603,6 +2855,8 @@
       "Branding"
     ],
     "guide": {
+      "example_input": "Show topic: stories of small business mistakes.",
+      "expected_output": "Square artwork with strong focal point. Add the show name yourself and check it at thumbnail size.",
       "pro_tips": "Keep the title to a few large words and add them yourself. Check readability at the small size used in podcast apps."
     }
   },
@@ -2619,6 +2873,8 @@
       "Minimalist"
     ],
     "guide": {
+      "example_input": "Subject: a jasmine branch beside a clay cup.",
+      "expected_output": "Soft washes with fine ink lines and paper texture, suited to cards and covers.",
       "pro_tips": "Name the plant parts you want and ask for white paper margins. Check leaf shapes against a real photo if accuracy matters."
     }
   },
@@ -2635,6 +2891,8 @@
       "3D"
     ],
     "guide": {
+      "example_input": "Vehicle: a compact two-seat electric city car.",
+      "expected_output": "A fictional concept on a studio floor. Wheels and mirrors often need a second attempt.",
       "pro_tips": "Ask for a three-quarter front view to show shape. Check that both wheels match and no real car brand's badge or signature shape appears."
     }
   },
@@ -2651,6 +2909,8 @@
       "Mobile"
     ],
     "guide": {
+      "example_input": "Use emerald and gold waves, keeping the top third dark for the clock.",
+      "expected_output": "A vertical wallpaper with calm space for icons. Preview it on your phone before sharing.",
       "pro_tips": "State your phone's aspect ratio and keep the top third quiet for the clock. Try it on the lock screen before sharing."
     }
   },
@@ -2667,6 +2927,8 @@
       "Pipeline"
     ],
     "guide": {
+      "example_input": "Notes: manager likes the demo, budget unknown, decision next month, competitor mentioned once.",
+      "expected_output": "Each MEDDIC letter rated known or unknown, biggest risks and the questions to ask next.",
       "pro_tips": "Mark each MEDDIC field as confirmed by the buyer or assumed by you. An empty Economic Buyer field is your next action, not a detail to fill in."
     }
   },
@@ -2683,6 +2945,8 @@
       "B2B"
     ],
     "guide": {
+      "example_input": "Company: a regional courier. Contact: operations manager. Notes: recently opened a second hub.",
+      "expected_output": "A one-page brief with facts separated from guesses, discovery questions and one likely objection.",
       "pro_tips": "Turn the three hypotheses into questions you can ask on the call. Drop any that the prospect's answers disprove."
     }
   },
@@ -2698,6 +2962,8 @@
       "Client Management"
     ],
     "guide": {
+      "example_input": "Request: add an online payment page. Original scope: five informational pages.",
+      "expected_output": "A friendly message confirming the request is outside scope, with price and timeline options for you to fill.",
       "pro_tips": "Quote the agreed scope line exactly, then offer two options: add the request with a price and date, or swap it for something of equal effort."
     }
   },
@@ -2714,6 +2980,8 @@
       "Retention"
     ],
     "guide": {
+      "example_input": "Old rate 12 dollars an hour, new rate 15, effective from 1 April.",
+      "expected_output": "A warm, clear email with date, reason and a way to discuss, without over-apologising.",
       "pro_tips": "Explain what is changing, when it takes effect, and which existing terms remain unchanged. Give the client reasonable notice, use a respectful tone, and avoid implying that the client has agreed before they respond."
     }
   },
@@ -2730,6 +2998,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Client: a tutoring centre. Project: admissions landing page.",
+      "expected_output": "A wrap-up with results you supply, handover items and separate gentle asks for testimonial and referral.",
       "pro_tips": "Send it while the result is still fresh. Ask permission before publishing a testimonial or the client's name, and keep the referral ask to one line."
     }
   },
@@ -2746,6 +3016,8 @@
       "Compliance"
     ],
     "guide": {
+      "example_input": "Topic: responsible use of AI tools with customer data.",
+      "expected_output": "A short policy with allowed and banned uses, examples and who to ask. Get legal review before enforcing it.",
       "pro_tips": "Write rules employees can follow in real situations, including approved tools, information that must not be entered, review responsibilities, and where to ask for help. Flag legal or regulatory provisions for review by a qualified person."
     }
   },
@@ -2762,6 +3034,8 @@
       "Reporting"
     ],
     "guide": {
+      "example_input": "Company: your startup. Month: revenue flat, one key hire, churn up.",
+      "expected_output": "An update that states bad news plainly, shows KPIs from your numbers and lists specific asks.",
       "pro_tips": "Report the same metrics every month, including bad ones. Remove confidential details before using an AI tool, and end with one clear ask."
     }
   },
@@ -2778,6 +3052,8 @@
       "CFO"
     ],
     "guide": {
+      "example_input": "Revenue: sales 500,000. Expenses: rent 90,000, salaries 180,000, stock 150,000, ads 60,000.",
+      "expected_output": "Fixed and variable split, monthly surplus of 20,000, cuts to consider and a 90-day watch list.",
       "pro_tips": "Remove account numbers and names before pasting. Total the categories yourself and confirm a subscription is unused before cancelling it."
     }
   },
@@ -2794,6 +3070,8 @@
       "Sourcing"
     ],
     "guide": {
+      "example_input": "Product: printed paper bags. Quantity tiers: 500 and 2,000.",
+      "expected_output": "A polite message asking tiered price, sample, lead time and payment terms without false competing quotes.",
       "pro_tips": "Get at least three quotes and order a sample first. Confirm what the price includes, such as packaging, shipping and duties."
     }
   },
@@ -2809,6 +3087,8 @@
       "Growth"
     ],
     "guide": {
+      "example_input": "Partner: a stationery brand. Idea: joint back-to-school guide.",
+      "expected_output": "A brief email with the benefit to them, a small first step and an easy way to say no.",
       "pro_tips": "Define the shared audience, each partner's contribution, responsibilities, timeline, costs, and success measures. Confirm permission to use each other's names or materials and agree how leads and data will be handled."
     }
   },
@@ -2824,6 +3104,8 @@
       "Communication"
     ],
     "guide": {
+      "example_input": "Message: \"Parcel late and box torn, I want money back.\" Policy: refund for damaged goods with photo. Checked: courier delay confirmed.",
+      "expected_output": "A calm reply that owns what went wrong, asks for the photo and promises only what policy allows.",
       "pro_tips": "Acknowledge the customer's specific issue, summarize what is known, and explain the next step and expected response time only when confirmed. Follow the published refund policy and escalate cases that need authorization."
     }
   },
@@ -2840,6 +3122,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Idea: a directory of verified home tutors. Industry: local education.",
+      "expected_output": "A SWOT with evidence gaps marked and a few eliminate, reduce, raise and create moves.",
       "pro_tips": "List the competitors you actually checked and their current offer. Test one removed or added feature with users before rebuilding around it."
     }
   },
@@ -2856,6 +3140,8 @@
       "Management"
     ],
     "guide": {
+      "example_input": "Role: social media executive.",
+      "expected_output": "Four competencies with rating anchors, two situational questions and a work sample scored the same way for all.",
       "pro_tips": "Agree the scoring scale before the first interview. Ask every candidate the same questions and write evidence, not impressions."
     }
   },
@@ -2872,6 +3158,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Offered 60,000, target 72,000, for a support role.",
+      "expected_output": "An email and call script with your evidence, a polite number and a fallback such as a six-month review.",
       "pro_tips": "Check salary data for your city and level first. Give one figure, explain it with your value, and get the final offer in writing."
     }
   },
@@ -2888,6 +3176,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Notes: redesigned a restaurant menu, faster ordering reported by staff.",
+      "expected_output": "A scannable case study that labels staff feedback as feedback, not measured data.",
       "pro_tips": "Get client approval before showing their work or numbers. Say which part was yours if a team delivered the project."
     }
   },
@@ -2904,6 +3194,8 @@
       "Essay"
     ],
     "guide": {
+      "example_input": "Bullets: taught younger siblings, repaired an old computer, missed a term and caught up.",
+      "expected_output": "Three story angles with why each shows something different and questions to deepen the one you pick.",
       "pro_tips": "Give small concrete moments, not only achievements. Choose the angle you can tell in your own words, and check your school's rules on AI help."
     }
   },
@@ -2919,6 +3211,8 @@
       "Software Engineer"
     ],
     "guide": {
+      "example_input": "Assignment: build a to-do API with tests. My plan: Express, in-memory storage, two tests.",
+      "expected_output": "Five likely reviewer concerns such as validation and error codes, ranked with fixes.",
       "pro_tips": "Check the company's rules on AI help first. Use the feedback to improve your own code, and be ready to explain every line in an interview."
     }
   },
@@ -2935,6 +3229,8 @@
       "Networking"
     ],
     "guide": {
+      "example_input": "Startup: one whose product you have used. Role: customer support.",
+      "expected_output": "An email under 130 words with one specific observation and one proof of your skill.",
       "pro_tips": "Try the product first and base both audit points on what you actually saw. Check the founder's name and spelling before sending."
     }
   },
@@ -2951,6 +3247,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Reason: cared for family for a year. During the gap: completed an Excel course.",
+      "expected_output": "A calm answer of about 45 seconds that states the reason briefly and moves to readiness.",
       "pro_tips": "Keep the reason to one honest sentence, then spend the rest on what you did and why this role fits. Practise until it sounds calm, not memorised."
     }
   },
@@ -2967,6 +3265,8 @@
       "Side Hustle"
     ],
     "guide": {
+      "example_input": "Service: data entry and Excel cleanup.",
+      "expected_output": "Title options, tags and three packages with clear limits. Check marketplace rules before publishing.",
       "pro_tips": "For Fiverr & Freelance Gig Title, SEO Tags & Package Planner, compare the full package and local market range, not salary alone; decide your evidence-backed target and walk-away point before negotiating."
     }
   },
@@ -2983,6 +3283,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Notes: 240 listings uploaded, courier issue pending, need approval for new template.",
+      "expected_output": "A short update with wins, blockers, decision needed and next week, numbers unchanged.",
       "pro_tips": "Lead with results, then blockers and the help you need. Remove internal details your manager's audience should not see."
     }
   },
@@ -2999,6 +3301,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Background: basic HTML and heavy daily use of AI tools.",
+      "expected_output": "A 12-week plan with weekly practice, three portfolio projects and checkpoints. Verify that course links still exist.",
       "pro_tips": "Tell it your weekly hours and budget. End each week with something you can show, and check that linked courses still exist."
     }
   },
@@ -3015,6 +3319,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Experience: five years in online marketing, runs a prompt website.",
+      "expected_output": "Three bios in third person that include only the supplied facts.",
       "pro_tips": "Say where each bio will appear and which facts must stay. Ask someone who knows you whether the speaker version sounds like you when read aloud."
     }
   },
@@ -3031,6 +3337,8 @@
       "Management"
     ],
     "guide": {
+      "example_input": "Goal: understand what is needed for a senior operator role.",
+      "expected_output": "A timed agenda with evidence of your work, direct questions and agreed follow-ups.",
       "pro_tips": "Send the agenda a day early and put your most important question first. Write down agreed actions and dates before the meeting ends."
     }
   },
@@ -3047,6 +3355,8 @@
       "Email"
     ],
     "guide": {
+      "example_input": "Interviewer: Ayesha, operations head. Discussion: backlog of unverified records. Idea: a daily sample check.",
+      "expected_output": "A brief thank-you that recalls the backlog and offers the idea without overselling.",
       "pro_tips": "Send it within a day and mention only things that were really discussed."
     }
   },
@@ -3063,6 +3373,8 @@
       "Sales"
     ],
     "guide": {
+      "example_input": "Service: websites for clinics.",
+      "expected_output": "A 20-minute script with opening, questions, budget and timeline, summary and next step.",
       "pro_tips": "Let the client talk for most of the call. Do not quote a price until you have repeated their problem back and they agree."
     }
   },
@@ -3079,6 +3391,8 @@
       "Etiquette"
     ],
     "guide": {
+      "example_input": "Role: office assistant. Last date: 30 April.",
+      "expected_output": "A warm letter with the date, thanks and a handover offer, with no complaints included.",
       "pro_tips": "Check your contract for the notice period and company property. Keep reasons brief and positive, since the letter stays on file."
     }
   },
@@ -3095,6 +3409,8 @@
       "Career"
     ],
     "guide": {
+      "example_input": "Current: full-time job, two freelance clients on weekends.",
+      "expected_output": "A checklist with savings runway, steady income threshold, health cover and a review date.",
       "pro_tips": "Count months of expenses saved and include tax and health costs. Set the income level that must be reached before you resign."
     }
   },
@@ -3111,6 +3427,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Server purpose: let an assistant search a folder of notes.",
+      "expected_output": "A TypeScript server with one or two narrow tools, input validation, path safety and setup steps. Check against current SDK docs.",
       "pro_tips": "Start with one read-only tool and test it with an MCP inspector. Never write logs to standard output on stdio transport, as this breaks the protocol."
     }
   },
@@ -3127,6 +3445,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Task: weekly competitor price summary from public pages you are allowed to read.",
+      "expected_output": "A loop with step limits, cost cap, human approval and logging, plus failure cases.",
       "pro_tips": "Set a maximum number of steps and a spending limit. Decide which actions need your approval before the loop is allowed to continue."
     }
   },
@@ -3181,6 +3501,8 @@
       "Frontend"
     ],
     "guide": {
+      "example_input": "Component: pricing toggle between monthly and yearly with two plans.",
+      "expected_output": "A responsive, keyboard-usable component. Check the yearly saving is calculated from your real prices.",
       "pro_tips": "Describe one component per request and list its states. After generating, ask for changes one at a time so working parts stay as they are."
     }
   },
@@ -3197,6 +3519,8 @@
       "2026"
     ],
     "guide": {
+      "example_input": "Goal: draft and check a weekly newsletter. Tools: web search and a document store. Limit: 20 steps.",
+      "expected_output": "Agent roles, hand-off format, stop conditions and a single-agent alternative if that is simpler.",
       "pro_tips": "Start with one agent and add more only when a test shows a clear need."
     }
   },
@@ -3213,6 +3537,8 @@
       "Backend"
     ],
     "guide": {
+      "example_input": "Page: product list updated a few times a day.",
+      "expected_output": "A data layer with tagged caching and revalidation after edits. Confirm API names against your installed Next.js version.",
       "pro_tips": "Caching defaults differ between Next.js versions, so state yours. Verify with a production build, because development mode does not cache the same way."
     }
   },
@@ -3228,6 +3554,8 @@
       "Frontend"
     ],
     "guide": {
+      "example_input": "A profile card that stacks in a narrow sidebar and goes side by side in a wide area.",
+      "expected_output": "Markup using container query variants with no viewport breakpoints needed. Resize the parent to test.",
       "pro_tips": "Resize the parent box, not only the browser window, to test it. Check that the reading order still makes sense when columns change."
     }
   },
@@ -3244,6 +3572,8 @@
       "RAG"
     ],
     "guide": {
+      "example_input": "Table of help articles with 1536-dimension embeddings.",
+      "expected_output": "A migration, an HNSW index and a similarity query with a filter, with a note to match your model's dimension.",
       "pro_tips": "Match the vector dimension and distance operator to your embedding model. Compare indexed results with an exact search to check accuracy."
     }
   },
@@ -3279,6 +3609,8 @@
       "AI"
     ],
     "guide": {
+      "example_input": "Endpoint that takes a short message and returns a suggested reply.",
+      "expected_output": "A Worker with input limits, error handling and secrets kept in bindings. Check the current model list.",
       "pro_tips": "Check which models Workers AI offers now and their limits. Add authentication and rate limiting so strangers cannot spend your quota."
     }
   },
@@ -3295,6 +3627,8 @@
       "Node.js"
     ],
     "guide": {
+      "example_input": "Meter: API calls per customer each month.",
+      "expected_output": "A script that sends meter events with unique identifiers to avoid double counting, tested in Stripe test mode.",
       "pro_tips": "Stripe's metered billing API has changed over time, so name your API version and check current docs. Test invoices in test mode with test clocks."
     }
   },
@@ -3311,6 +3645,8 @@
       "Automation"
     ],
     "guide": {
+      "example_input": "Conventional commits on main, publishing GitHub releases only.",
+      "expected_output": "A release workflow with tests first, version calculation and minimal token permissions.",
       "pro_tips": "For GitHub Actions Automated Semantic Release & Changelog, cover the main success path plus failure and boundary cases; keep test data deterministic and ensure assertions check behaviour rather than implementation details."
     }
   },
@@ -3327,6 +3663,8 @@
       "Studio"
     ],
     "guide": {
+      "example_input": "Watch with a deep blue dial on black stone with a few water beads.",
+      "expected_output": "A close-up with fine metal texture. Dial numbers often come out wrong, so inspect them.",
       "pro_tips": "Ask for one focal point, such as the dial. Watch numerals and hand positions closely, as they often come out wrong."
     }
   },
@@ -3343,6 +3681,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Use a green and white palette for a medical-style interface concept.",
+      "expected_output": "A decorative HUD graphic. Its numbers and labels are not real data.",
       "pro_tips": "Treat the numbers and code in the result as decoration, because they are usually unreadable. Add any real labels later in a design tool."
     }
   },
@@ -3359,6 +3699,8 @@
       "Photography"
     ],
     "guide": {
+      "example_input": "A single-storey cabin with a wooden deck in light snow.",
+      "expected_output": "A quiet architectural render for inspiration, not a buildable plan.",
       "pro_tips": "Name the season and time of day. Look at window reflections and roof lines, where impossible geometry usually appears."
     }
   },
@@ -3375,6 +3717,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Replace the bowler hat with a floating red kite.",
+      "expected_output": "A dreamlike painting with crisp shapes. Describe the qualities you want if the tool limits artist names.",
       "pro_tips": "Choose one impossible idea so the image reads at a glance. Describe the look rather than copying a particular painting."
     }
   },
@@ -3391,6 +3735,8 @@
       "Midjourney"
     ],
     "guide": {
+      "example_input": "Add a white porcelain mask pushed up on the forehead and teal accents.",
+      "expected_output": "A detailed portrait with rim light and rain. Check eyes, hands and blade geometry.",
       "pro_tips": "Limit the neon to two colours so the face stands out. Check that visor reflections and rain do not cover the eyes."
     }
   },
@@ -3407,6 +3753,8 @@
       "Design"
     ],
     "guide": {
+      "example_input": "A narrow brutalist library with one long skylight.",
+      "expected_output": "Strong light shapes on concrete with clear scale. Stairs and railings may need correction.",
       "pro_tips": "Describe where the sun enters, so all shadows fall the same way. Ask for straight vertical lines to avoid leaning walls."
     }
   },
@@ -3423,6 +3771,8 @@
       "Retro"
     ],
     "guide": {
+      "example_input": "A family beside a parked hatchback on a mountain road.",
+      "expected_output": "A faded, warm film look with grain. Avoid real brand badges.",
       "pro_tips": "Mention the decade's car shape, clothing and road signs. Look for modern details such as new headlights or phones."
     }
   },
@@ -3439,6 +3789,8 @@
       "Design"
     ],
     "guide": {
+      "example_input": "Use amber glass with matte black metal ribbons.",
+      "expected_output": "A glossy abstract sculpture suited to covers and backgrounds.",
       "pro_tips": "Name two or three colours for the reflections and ask for a calm background. Crop to your final ratio to see that no ribbon is cut awkwardly."
     }
   },
@@ -3455,6 +3807,8 @@
       "Concept Art"
     ],
     "guide": {
+      "example_input": "Add rope bridges and a small stream with paper boats below.",
+      "expected_output": "A storybook scene with many warm lights. Zoom in to check bridges connect sensibly.",
       "pro_tips": "Plan how the bridges link the houses and light only a few windows. Check that ladders and ropes actually attach to something."
     }
   },
@@ -3471,6 +3825,8 @@
       "Detailed"
     ],
     "guide": {
+      "example_input": "Make the heart a pocket-watch style locket, half open.",
+      "expected_output": "Dense gears and copper detail with shallow focus. Decorative only, not mechanically accurate.",
       "pro_tips": "Ask for a plain dark tray so gears stay visible. Zoom in to check that gear teeth and springs connect sensibly."
     }
   },
@@ -3487,6 +3843,8 @@
       "Storytelling"
     ],
     "guide": {
+      "example_input": "Topic: how a city's tea habit spread. Sources: your own research notes.",
+      "expected_output": "An opening of about 1,200 words with hook and open questions, with unverified facts flagged.",
       "pro_tips": "Collect your sources before writing and attach one to each claim. Do not add drama that the evidence does not support."
     }
   },
@@ -3502,6 +3860,8 @@
       "Copywriting"
     ],
     "guide": {
+      "example_input": "Text: a product page full of \"world-class\" and \"seamless\". Tone: friendly.",
+      "expected_output": "Highlighted phrases with plain replacements and reasons, keeping your meaning.",
       "pro_tips": "Accept changes one at a time so your voice stays intact."
     }
   },
@@ -3518,6 +3878,8 @@
       "Writing"
     ],
     "guide": {
+      "example_input": "Publication: Ghar Office. Niche: working from home.",
+      "expected_output": "Three emails with subject lines, one quick win, one story and one invitation to reply.",
       "pro_tips": "Send yourself all three emails and click every link. Tell readers how often you will write, and keep that promise."
     }
   },
@@ -3534,6 +3896,8 @@
       "Growth"
     ],
     "guide": {
+      "example_input": "Seed: \"AI prompts for\" a profession. Data: your prompts tagged by job.",
+      "expected_output": "Modifier lists and a matrix marking which combinations have enough unique material to deserve a page.",
       "pro_tips": "Check real search results for a few combinations before building any pages."
     }
   },
@@ -3569,6 +3933,8 @@
       "Growth"
     ],
     "guide": {
+      "example_input": "Topic: a five-step method for cleaning a contact list.",
+      "expected_output": "Ten slides of short text, one idea each, ending with a question.",
       "pro_tips": "Put one idea on each slide and check it on a phone screen. Make the first slide a claim you can defend in the comments."
     }
   },
@@ -3585,6 +3951,8 @@
       "Writing"
     ],
     "guide": {
+      "example_input": "API: your orders API with key authentication.",
+      "expected_output": "Install, authenticate, first request and common errors. Run each snippet before publishing.",
       "pro_tips": "Run the steps on a clean machine exactly as written. Use placeholder keys and state the SDK version you tested."
     }
   },
@@ -3601,6 +3969,8 @@
       "Students"
     ],
     "guide": {
+      "example_input": "Notes on four papers about remote work and output, with authors and years. Question: does flexibility help?",
+      "expected_output": "Findings grouped by theme with agreement, conflict and gaps, citing only the supplied papers.",
       "pro_tips": "Verify every finding against the original paper before citing it."
     }
   },
@@ -3617,6 +3987,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Product: a desk lamp with adjustable warmth. Audience: students.",
+      "expected_output": "A brief with hooks, shots, must-say facts, banned claims and disclosure line.",
       "pro_tips": "Give the creator the product to try and let them use their own words. Require a clear ad disclosure and agree usage rights in writing."
     }
   },
@@ -3633,6 +4005,8 @@
       "Outreach"
     ],
     "guide": {
+      "example_input": "Job title: HR manager. Company: 50-person firm. Offer: attendance software.",
+      "expected_output": "Three short emails with a personalisation slot based on a real observation and a clear opt-out.",
       "pro_tips": "Choose a trigger you can link to, such as a new hire or launch. Stop following up after a no and include an easy way to opt out."
     }
   },
@@ -3649,6 +4023,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "App: a budget tracker.",
+      "expected_output": "Five emails tied to actions, with a stop rule once the user has already done the step.",
       "pro_tips": "Send later emails based on what the user has done, not only the day number. Skip the setup reminder for people who already finished."
     }
   },
@@ -3665,6 +4041,8 @@
       "SaaS"
     ],
     "guide": {
+      "example_input": "Price 30 dollars monthly, margin 75 percent, churn 8 percent.",
+      "expected_output": "Lifetime gross profit of about 281 dollars, sample commission levels and the break-even for each.",
       "pro_tips": "Set commission rates using realistic margins, refund rates, payment costs, and the expected customer lifetime. Document attribution windows, eligibility, payout timing, and disclosure requirements before inviting partners."
     }
   },
@@ -3681,6 +4059,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Page: headline, long feature list, price hidden at the bottom, form with nine fields.",
+      "expected_output": "Five friction points with a change and test for each. It cannot see real heatmaps unless you provide data.",
       "pro_tips": "Paste the page text and describe what a phone shows before scrolling. Fix the clearest problem first and compare sign-ups before and after."
     }
   },
@@ -3697,6 +4077,8 @@
       "Marketing"
     ],
     "guide": {
+      "example_input": "Video idea: I cleaned 1,000 messy contacts.",
+      "expected_output": "Ten honest title and thumbnail pairs and a simple order for testing them.",
       "pro_tips": "For YouTube Channel Packaging & Title Test Planner, identify the audience's immediate problem and the single action you want them to take; verify every benefit claim and test one variable at a time."
     }
   },
@@ -3713,6 +4095,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Target MRR 2,000 dollars at 10 dollars a month.",
+      "expected_output": "200 subscribers needed, plus churn replacement, cost lines and runway formula using your savings.",
       "pro_tips": "Include payment fees, hosting and your own living costs. Run one case where growth is half of what you hope."
     }
   },
@@ -3729,6 +4113,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Client type: a property agency missing evening enquiries.",
+      "expected_output": "Six slides with problem, workflow, safeguards, pilot scope and price placeholder.",
       "pro_tips": "Show one workflow from the client's own day instead of a feature list. State setup cost, running cost and what a human still has to handle."
     }
   },
@@ -3745,6 +4131,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "LTD price 79 dollars, monthly price 9, server cost per user 1 dollar a month.",
+      "expected_output": "Break-even months, long-term cost risk, a sales cap suggestion and terms to state.",
       "pro_tips": "Model heavy users, not only the average, because lifetime costs never stop. Cap usage in the offer terms before selling."
     }
   },
@@ -3761,6 +4149,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "List: reply to refund request, redesign logo, renew domain, post daily, fix checkout bug.",
+      "expected_output": "Tasks in four quadrants with reasons, checkout and renewal near the top.",
       "pro_tips": "Write a deadline and effort estimate next to each task. Move no more than three items into Do First for the week."
     }
   },
@@ -3777,6 +4167,8 @@
       "Business"
     ],
     "guide": {
+      "example_input": "Team of eight across three time zones using Slack, Notion and Loom.",
+      "expected_output": "A one-page policy saying which tool for what, response windows and when to meet live.",
       "pro_tips": "Set clear expectations for response times, documentation, decision ownership, meeting use, and escalation. Include examples across time zones and distinguish urgent communication from routine updates."
     }
   },
