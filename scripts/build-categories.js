@@ -25,6 +25,19 @@ const CSS = ':root{color-scheme:dark}pre{scrollbar-width:thin;scrollbar-color:#4
 const TRACKING = '<meta name="google-adsense-account" content="ca-pub-4485609330386151"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4485609330386151" crossorigin="anonymous"></script>' +
   '<script async src="https://www.googletagmanager.com/gtag/js?id=G-9KQMHVC90N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-9KQMHVC90N");</script>';
 
+// Each category page links to the guides that fit its topic.
+const GUIDES = {
+  'image-generation': ['how-to-write-better-ai-image-generation-prompts'],
+  coding: ['ultimate-tailwind-react-component-generator-prompt', 'how-to-craft-perfect-chatgpt-system-prompts'],
+  writing: ['how-to-craft-perfect-chatgpt-system-prompts', 'how-to-fact-check-ai-answers-before-publishing'],
+  marketing: ['how-to-use-ai-for-content-creation-and-marketing'],
+  business: ['how-to-use-ai-with-private-documents-safely', 'ai-prompts-for-data-entry-and-marketplace-listings'],
+  career: ['how-to-use-ai-with-private-documents-safely', 'how-to-test-and-improve-ai-prompts']
+};
+const guideLinks = slug => (GUIDES[slug] || []).map(g => {
+  const title = read('content/blog/' + g + '.md').match(/^title:\s*["']?(.*?)["']?\s*$/m)[1];
+  return '<a href="/blog/' + g + '.html">' + esc(title) + '</a>';
+}).join('');
 const categoryLinks = slugs => slugs.map(s => '<a href="/prompts/' + s + '">' + esc(bySlug[s].category) + ' prompts</a>').join('');
 
 // A real AI reply for the prompt, with our review. Only some prompts have one.
@@ -55,7 +68,7 @@ function page(c) {
     '<main class="w"><p class="eyebrow">PromptVerse prompt library</p><h1>' + esc(c.h1) + '</h1><p class="intro">' + esc(c.intro) + '</p>' +
     '<p class="pill">' + list.length + ' practical ' + esc(c.category.toLowerCase()) + ' prompts</p><h2>Explore the ' + esc(c.category.toLowerCase()) + ' prompt collection</h2><details><summary>Jump to a prompt</summary><nav>' + list.map(p => '<a href="#prompt-' + esc(p.id) + '">' + esc(p.title) + '</a>').join('') + '</nav></details><div class="g">' + cards + '</div>' +
     '<h2>Frequently asked questions</h2>' + c.faqs.map(f => '<section class="faq"><h3>' + esc(f.q) + '</h3><p>' + esc(f.a) + '</p></section>').join('') +
-    '<h2>Keep exploring</h2><nav class="explore">' + categoryLinks(categories.map(x => x.slug).filter(s => s !== c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/prompts/new-year-2027">New Year 2027 prompts</a><a href="/prompts/ramadan-2027">Ramadan 2027 prompts</a><a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a></nav></main>' +
+    '<h2>Keep exploring</h2><nav class="explore">' + categoryLinks(categories.map(x => x.slug).filter(s => s !== c.slug)) + '<a href="/prompts/video">AI video prompts</a><a href="/prompts/new-year-2027">New Year 2027 prompts</a><a href="/prompts/ramadan-2027">Ramadan 2027 prompts</a><a href="/#prompts">Explore all AI prompts</a><a href="/blog/">Read AI guides</a>' + guideLinks(c.slug) + '</nav></main>' +
     '<footer><nav class="w"><a href="/about.html">About Us</a><a href="/editorial-policy.html">Editorial Policy</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-and-disclaimer.html">Terms &amp; Disclaimer</a><a href="/contact.html">Contact</a></nav></footer>' +
     '<script>document.addEventListener("click",function(e){var b=e.target.closest("article button");if(!b)return;navigator.clipboard.writeText(b.previousElementSibling.textContent).then(function(){b.textContent="Copied";setTimeout(function(){b.textContent="Copy prompt"},1500)})})</script></body></html>';
 }
@@ -173,7 +186,7 @@ const links = '<nav aria-label="Prompt categories" class="flex flex-wrap justify
 fs.writeFileSync(indexPath, home.replace(marker, () => links + marker));
 
 const sitemapPath = path.join(OUT, 'sitemap.xml');
-const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n' +
+const entries = categories.map(c => '  <url><loc>' + BASE + '/prompts/' + c.slug + '</loc><lastmod>2027-01-02</lastmod></url>\n').join('') + '  <url><loc>' + BASE + '/prompts/video</loc></url>\n' +
   '  <url><loc>' + BASE + '/prompts/ramadan-2027</loc><lastmod>2026-12-31</lastmod></url>\n' +
   '  <url><loc>' + BASE + '/prompts/new-year-2027</loc><lastmod>2026-12-31</lastmod></url>\n';
 fs.writeFileSync(sitemapPath, fs.readFileSync(sitemapPath, 'utf8').replace('</urlset>', () => entries + '</urlset>'));
