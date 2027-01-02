@@ -1,5 +1,192 @@
 [
   {
+    "id": 367,
+    "title": "Early-2000s CCD Flash Night Snapshot",
+    "category": "Image Generation",
+    "desc": "Turns your photo into a harsh-flash, old digital camera moment.",
+    "prompt": "Edit the attached photo so it looks like it was taken at night on an early-2000s compact digital camera. Keep my face, hairstyle and body shape unchanged. Harsh on-camera flash, slightly blown highlights on skin, dark background that falls off quickly, mild digital noise, soft focus at the edges, small orange date stamp reading [date] in the bottom corner. Setting: [place]. It should feel unposed, not like a studio shoot.",
+    "tags": [
+      "Trending",
+      "Retro",
+      "Photo Edit"
+    ],
+    "guide": {
+      "example_input": "Date: 31 12 26. Place: rooftop with string lights.",
+      "expected_output": "A flat, bright subject against a dark background with an old-camera texture and date stamp.",
+      "pro_tips": "Start from a waist-up photo with a clear face. If the skin turns plastic, ask for more grain and less smoothing."
+    }
+  },
+  {
+    "id": 368,
+    "title": "Red Safelight Portrait",
+    "category": "Image Generation",
+    "desc": "A moody portrait lit by one believable red light source.",
+    "prompt": "Using the attached photo, create a portrait lit only by [red light source]. Keep my facial features exactly as they are. The red light comes from one side and fades into deep shadow on the other, with natural reflections in the eyes. Background: [location], barely visible. Realistic photography with visible skin texture, not a red filter laid over the picture.",
+    "tags": [
+      "Trending",
+      "Portrait",
+      "Cinematic"
+    ],
+    "guide": {
+      "example_input": "Light: neon shop sign. Location: narrow street after rain.",
+      "expected_output": "A dramatic two-tone portrait where the shadow side stays dark and the light direction is consistent.",
+      "pro_tips": "Name a real light source. Asking only for \"red tint\" usually flattens the whole image."
+    }
+  },
+  {
+    "id": 369,
+    "title": "Lucky Motion Blur Phone Shot",
+    "category": "Image Generation",
+    "desc": "A candid phone photo with intentional movement and a sharp face.",
+    "prompt": "Edit my attached photo into a casual phone snapshot taken while I was [action]. Keep my face recognisable and mostly sharp, with motion blur on hands, clothing and background lights. Slightly tilted framing, natural colours, ordinary phone quality. Place: [location]. No studio lighting and no extra people in focus.",
+    "tags": [
+      "Trending",
+      "Candid",
+      "Photo Edit"
+    ],
+    "guide": {
+      "example_input": "Action: turning around and laughing. Location: evening food street.",
+      "expected_output": "An imperfect, lively frame that reads as a real moment, with blur that follows one direction.",
+      "pro_tips": "If the face smears, add \"face sharp, blur only on moving parts\" and try again."
+    }
+  },
+  {
+    "id": 370,
+    "title": "Green Night-Vision Camcorder Look",
+    "category": "Image Generation",
+    "desc": "A playful infrared camcorder frame from your own photo.",
+    "prompt": "Transform the attached photo into a still from a home camcorder in night-vision mode. Green monochrome, glowing eyes kept subtle, grain and faint scan lines, a small REC dot and timer reading [time] in the corner. Keep my face and pose the same. Scene: [funny everyday situation]. Light-hearted mood, nothing scary.",
+    "tags": [
+      "Trending",
+      "Fun",
+      "Retro"
+    ],
+    "guide": {
+      "example_input": "Time: 02:14. Scene: caught opening the fridge at night.",
+      "expected_output": "A grainy green frame with overlay text that looks like a clip from old home video.",
+      "pro_tips": "Check the timer text, since generators often misspell overlays. Add it in an editor if needed."
+    }
+  },
+  {
+    "id": 371,
+    "title": "2027 Vision Board Wallpaper",
+    "category": "Image Generation",
+    "desc": "A phone wallpaper built from your own goals for the year.",
+    "prompt": "Create a vertical phone wallpaper vision board for 2027. My three goals: [goal 1], [goal 2], [goal 3]. Show each goal as a simple realistic photo tile with a short label of no more than three words. Colour palette: [colours]. Leave the top quarter calm for the clock. Include the heading 2027 once. No brand logos and no real people.",
+    "tags": [
+      "Trending",
+      "2027",
+      "Wallpaper"
+    ],
+    "guide": {
+      "example_input": "Goals: learn Excel, save for a laptop, walk daily. Colours: sand and deep green.",
+      "expected_output": "A clean collage with one tile per goal and space for the lock-screen clock.",
+      "pro_tips": "Keep labels very short so the spelling comes out right. Three goals read better than ten."
+    }
+  },
+  {
+    "id": 372,
+    "title": "My 2027 Collector Figure Box",
+    "category": "Image Generation",
+    "desc": "You as a boxed collectible with accessories for your goals.",
+    "prompt": "Turn the attached photo into a collectible figure sealed in a clear-window toy box. Keep the face and outfit recognisable. Beside the figure, arrange [number] accessories: [list of items]. Box title: [your name], subtitle: [role] 2027 Edition. Studio product lighting, soft shadow, original packaging design with no existing toy brands.",
+    "tags": [
+      "Trending",
+      "3D",
+      "Figurine"
+    ],
+    "guide": {
+      "example_input": "Four accessories: laptop, tea cup, notebook, headphones. Role: Freelancer.",
+      "expected_output": "A front-facing boxed figure with separate accessory slots and a readable title.",
+      "pro_tips": "Use your own photo, or ask first before using someone else. Recheck the name spelling on the box."
+    }
+  },
+  {
+    "id": 373,
+    "title": "Your 2027 Movie Poster",
+    "category": "Image Generation",
+    "desc": "A film-style poster announcing your year.",
+    "prompt": "Design an original movie poster with the person in the attached photo as the lead. Title: [film title]. Tagline: [one line about your 2027 goal]. Genre: [genre]. Setting behind me: [scene]. Keep my face unchanged. Bold readable title, release line reading Coming 2027, no studio logos and no names of real films or actors.",
+    "tags": [
+      "Trending",
+      "Poster",
+      "2027"
+    ],
+    "guide": {
+      "example_input": "Title: The Comeback Year. Genre: inspiring drama. Scene: city skyline at sunrise.",
+      "expected_output": "A vertical poster with one clear hero, title, tagline and release line.",
+      "pro_tips": "If small text turns to gibberish, ask for only the title and add other lines yourself."
+    }
+  },
+  {
+    "id": 374,
+    "title": "Smooth Wink Video From Your Photo",
+    "category": "Image Generation",
+    "desc": "A short image-to-video prompt for the polished wink trend.",
+    "prompt": "Animate the attached photo of me into a 5-second vertical video. I hold eye contact, tilt my head slightly, give one natural wink and a small smile. The camera makes a slow push-in with a gentle turn to the left. Keep face, hair, clothing and background consistent in every frame. Soft [lighting] light. No lip movement and no speech.",
+    "tags": [
+      "Trending",
+      "Video",
+      "Reels"
+    ],
+    "guide": {
+      "example_input": "Lighting: warm golden hour. Photo: front-facing, shoulders visible.",
+      "expected_output": "A short clip with one clean wink and slow camera movement, ready to add music to.",
+      "pro_tips": "Use only your own photo or one with clear permission, and switch on the AI label when posting."
+    }
+  },
+  {
+    "id": 375,
+    "title": "Vintage Film Poster Portrait",
+    "category": "Image Generation",
+    "desc": "A golden-age painted poster look in traditional dress.",
+    "prompt": "Repaint the attached photo as a hand-painted 1970s South Asian film poster portrait. I wear [outfit in colour]. Golden-hour light, visible brush strokes, slightly faded paper texture, decorative border. Keep my face recognisable and age unchanged. Background: [scene]. Title area at the bottom reading [your title].",
+    "tags": [
+      "Trending",
+      "Vintage",
+      "Portrait"
+    ],
+    "guide": {
+      "example_input": "Outfit: mustard shalwar kameez with shawl. Background: old haveli courtyard. Title: Sunehri Yaadein.",
+      "expected_output": "A warm painted portrait with a poster layout and room for the title.",
+      "pro_tips": "Describe the outfit fully, including fabric and colour, so it does not change between attempts."
+    }
+  },
+  {
+    "id": 376,
+    "title": "Winter Pine Forest Walk Portrait",
+    "category": "Image Generation",
+    "desc": "A cinematic cold-weather portrait with snow and warm cabins.",
+    "prompt": "Place me from the attached photo walking along a snowy path through a pine forest at dusk, wearing [winter outfit]. Warm cottage lights far behind, light snowfall, visible breath, footprints in the snow. Keep my face and body proportions unchanged. Full-length cinematic photograph, natural colours.",
+    "tags": [
+      "Trending",
+      "Winter",
+      "Cinematic"
+    ],
+    "guide": {
+      "example_input": "Outfit: brown long coat, dark scarf and boots.",
+      "expected_output": "A full-length scene with cool blue snow against warm window light.",
+      "pro_tips": "Upload a full-body photo; a face-only picture forces the tool to invent your build."
+    }
+  },
+  {
+    "id": 377,
+    "title": "2027 One-Page Goal Planner",
+    "category": "Career",
+    "desc": "Turns vague new-year wishes into a weekly plan you can follow.",
+    "prompt": "Act as a practical planning coach. My 2027 wishes: [list them]. Free time: [hours per week]. Money available: [amount]. Last year I got stuck because: [reason]. Ask me up to three questions first. Then pick no more than three goals and give each a measurable target, a first step for this week, a monthly checkpoint and a plan for a bad week. Keep it to one page and do not promise results.",
+    "tags": [
+      "Trending",
+      "2027",
+      "Planning"
+    ],
+    "guide": {
+      "example_input": "Wishes: better English, freelance work, fitness. Time: 7 hours a week. Stuck because: started too much at once.",
+      "expected_output": "A few questions, then a one-page plan with three goals and small first actions.",
+      "pro_tips": "Review the plan on the first day of each month and drop what you are not doing."
+    }
+  },
+  {
     "id": 1,
     "title": "Ultra-Detailed Studio Portrait",
     "category": "Image Generation",
